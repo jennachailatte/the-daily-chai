@@ -1,0 +1,105 @@
+{
+  "date": "2026-11-29",
+  "quote": {
+    "text": "Our industry does not respect tradition. It only respects innovation.",
+    "who": "Satya Nadella, CEO of Microsoft (first email to employees as CEO, 2014)"
+  },
+  "term": {
+    "name": "AI gateway",
+    "def": "A checkpoint that sits between your apps and the AI models they call. It routes requests, tracks usage and costs, and enforces rules, a bit like a front desk for all your company's AI traffic."
+  },
+  "stories": [
+    {
+      "headline": "SAP confirms a cyberattack, and source code may have been exposed",
+      "date": "Nov 28",
+      "tag": "Security",
+      "source": "https://www.securityweek.com/sap-confirms-cyberattack-source-code-reportedly-compromised",
+      "summary": "Der Spiegel reported that attackers used SAP employee tokens to get into the company's GitHub code repositories. SAP told SecurityWeek it has no evidence that customer business data was accessed, and that it replaced its signing keys and paused automated development work.",
+      "takeaway": "In a breach, customers want one answer first: is my data OK? Lead with that, then explain the fixes in plain steps."
+    },
+    {
+      "headline": "Microsoft puts a price tag on its AI traffic cop",
+      "date": "Nov 29",
+      "tag": "Pricing",
+      "source": "https://riorundown.substack.com/p/ai-news-nov-29-2026-ai-infrastructure",
+      "summary": "Azure AI Gateway is now generally available as its own service, and it works with models from Azure OpenAI, OpenAI, Anthropic, Bedrock and Vertex AI. Each gateway gets 10,000 free requests a month. Paid billing starts January 1, 2027 at $500 a month for up to 10 million requests.",
+      "takeaway": "A free tier plus a far-off billing start date lets teams build the habit first. By the time the bill arrives, the product is already part of their setup."
+    },
+    {
+      "headline": "OpenAI countersues Apple, claiming it pressured suppliers",
+      "date": "Nov 27",
+      "tag": "Legal",
+      "source": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "summary": "OpenAI filed counterclaims in federal court in San Jose, accusing Apple of taking trade secrets through a former employee, pressuring hardware vendors and using employment restraints. It's a response to the lawsuit Apple filed against OpenAI in July.",
+      "takeaway": "Once a software company makes hardware, its partners and suppliers become part of the competition. Supply chain relationships are a go-to-market asset too."
+    },
+    {
+      "headline": "Only 6% of companies see real returns from AI, Aurora Mobile says",
+      "date": "Nov 27",
+      "tag": "Enterprise AI",
+      "source": "https://www.globenewswire.com/news-release/2026/11/27/3411160/0/en/aurora-mobile-opens-ai-in-action-global-roadshow-in-tokyo-tackling-the-enterprise-ai-adoption-gap.html",
+      "summary": "Aurora Mobile kicked off its \"AI in Action\" roadshow in Tokyo with a closed-door summit for Japanese tech leaders. It says 44% of enterprises are expanding AI, but only 6% report meaningful business returns, and more than 40% of agent projects stall or get cancelled. It used the stage to show off GWork, its enterprise AI workspace.",
+      "takeaway": "A scary stat about the problem is a classic way to open a pitch. Name the gap your buyer is stuck in, then show how you close it."
+    },
+    {
+      "headline": "Mistral lands a spot inside Firefox's AI assistant",
+      "date": "Nov 27",
+      "tag": "Partnership",
+      "source": "https://agentlocker.ai/news/mistral-ai-lands-its-first-big-consumer-channel-through-mozilla-s-firefox-deal",
+      "summary": "Mozilla added Mistral Small 4 as a recommended model in Firefox Smart Window, its AI browsing assistant in beta, for users in France, the US and Canada. Users can still switch to other models like Gemini and Qwen. Mistral agreed to keep zero data from those chats.",
+      "takeaway": "Distribution deals are how smaller players reach millions without a huge ad budget, and a privacy promise can be the thing that wins the deal."
+    },
+    {
+      "headline": "OpenAI brings its always-on Dots agents to ChatGPT Plus",
+      "date": "Nov 28",
+      "tag": "AI agents",
+      "source": "https://softcollie.ai/en/news/openai-opens-its-dots-to-chatgpt-plus-always-on-autonomous-agents-begin-to-reach-the-mainstream",
+      "summary": "OpenAI is expanding its Dots agents from Pro plans down to Plus subscribers. Dots run on their own virtual computer, connect to your apps and keep working while you're offline, and they can shop within limits you set using ChatGPT Wallet.",
+      "takeaway": "Launching a feature on the top plan first, then moving it down a tier, keeps the premium plan special while slowly growing the audience."
+    },
+    {
+      "headline": "An AI agent buys a Papa John's order using bank payments",
+      "date": "Nov 27",
+      "tag": "Payments",
+      "source": "https://riorundown.substack.com/p/ai-news-nov-28-2026-ai-infrastructure",
+      "summary": "TrueLayer says it completed the first agentic Pay by Bank payment to a named UK retailer, Papa John's, inside the FCA's Supercharged Sandbox with Lloyds and NatWest. Spending limits set through the bank cap the agent and turn down payments that go over.",
+      "takeaway": "A \"first ever\" with a household brand name makes a new technology feel real. Pick a pilot partner people already know."
+    },
+    {
+      "headline": "Kenya says AI agents need a human's OK before paying",
+      "date": "Nov 27",
+      "tag": "Policy",
+      "source": "https://ppc.land/kenyas-privacy-regulator-says-ai-agents-need-human-approval-before-paying/",
+      "summary": "Kenya's data protection regulator published a 56-page AI guidance note. It says AI agents shouldn't pay, move money, suspend accounts or share personal data without documented human approval, and should keep tamper-evident logs. It's guidance, not law.",
+      "takeaway": "Rules like this turn \"human approval\" and audit logs into features buyers will ask for, so build them in and say so loudly."
+    },
+    {
+      "headline": "Japan drafts tougher AI rules with penalties",
+      "date": "Nov 27",
+      "tag": "Policy",
+      "source": "https://www.nippon.com/en/articles/-/58131",
+      "summary": "A Japanese government AI panel outlined a draft bill to amend the country's AI law from May 2025. It adds penalties, gives the state more authority and requires providers of advanced AI to take steps against cyberattacks.",
+      "takeaway": "When regulation tightens in a market, compliance becomes part of the product story. Being ready early can be a reason to pick you."
+    },
+    {
+      "headline": "AWS adds Nitro Sandboxes to keep risky workloads boxed in",
+      "date": "Nov 28",
+      "tag": "Cloud",
+      "source": "https://riorundown.substack.com/p/ai-news-nov-28-2026-ai-infrastructure",
+      "summary": "Announced at KubeCon + CloudNativeCon, Nitro Sandboxes let teams isolate workloads inside a single EC2 instance using AWS's Nitro hypervisor. It also offers a confidential mode and controls on what data can leave.",
+      "takeaway": "Launching at a big developer conference puts a product right where its buyers already are. Go to the room your audience is in."
+    }
+  ],
+  "sources": [
+    { "name": "SecurityWeek: SAP confirms cyberattack (Nov 28)", "url": "https://www.securityweek.com/sap-confirms-cyberattack-source-code-reportedly-compromised" },
+    { "name": "Rio Rundown: AI News (Nov 29)", "url": "https://riorundown.substack.com/p/ai-news-nov-29-2026-ai-infrastructure" },
+    { "name": "Rio Rundown: AI News (Nov 28)", "url": "https://riorundown.substack.com/p/ai-news-nov-28-2026-ai-infrastructure" },
+    { "name": "TechCrunch: OpenAI's countersuit accuses Apple of pressuring vendors (Nov 28)", "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/" },
+    { "name": "GlobeNewswire: Aurora Mobile opens AI in Action roadshow in Tokyo (Nov 27)", "url": "https://www.globenewswire.com/news-release/2026/11/27/3411160/0/en/aurora-mobile-opens-ai-in-action-global-roadshow-in-tokyo-tackling-the-enterprise-ai-adoption-gap.html" },
+    { "name": "AgentLocker: Mistral lands Firefox deal (Nov 27)", "url": "https://agentlocker.ai/news/mistral-ai-lands-its-first-big-consumer-channel-through-mozilla-s-firefox-deal" },
+    { "name": "SoftCollie: OpenAI opens Dots to ChatGPT Plus (Nov 28)", "url": "https://softcollie.ai/en/news/openai-opens-its-dots-to-chatgpt-plus-always-on-autonomous-agents-begin-to-reach-the-mainstream" },
+    { "name": "PPC Land: Kenya's regulator on AI agents (Nov 27)", "url": "https://ppc.land/kenyas-privacy-regulator-says-ai-agents-need-human-approval-before-paying/" },
+    { "name": "Nippon.com: Japan draft AI law amendment", "url": "https://www.nippon.com/en/articles/-/58131" },
+    { "name": "Sam on AI: AI Brief (Nov 28)", "url": "https://samonai.substack.com/p/ai-brief-november-28-2026" }
+  ]
+}
