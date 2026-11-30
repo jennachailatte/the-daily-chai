@@ -1,0 +1,106 @@
+{
+  "date": "2026-11-30",
+  "quote": {
+    "text": "There is only one boss. The customer. And he can fire everybody in the company from the chairman on down, simply by spending his money somewhere else.",
+    "who": "Sam Walton, founder of Walmart"
+  },
+  "term": {
+    "name": "Proof of concept (POC)",
+    "def": "A short, free or low-cost trial where a buyer tests a product on their own real problem before signing a big contract. Think of it as a test drive, but for software."
+  },
+  "stories": [
+    {
+      "headline": "Cyber Monday could be the first $15 billion shopping day, with AI along for the ride",
+      "date": "Nov 30",
+      "tag": "Commerce",
+      "source": "https://seekingalpha.com/news/4677136-cyber-monday-ai-agents-to-star-on-the-years-biggest-shopping-day",
+      "summary": "Adobe forecasts $15.1 billion in US online sales today, up 6.2%, which would make it the first $15 billion shopping day ever. It expects traffic to stores from AI tools to jump 88%, and says those visitors converted 68% better and brought in 126% more revenue per visit. Black Friday already hit a record $13.1 billion online, per Adobe numbers reported by Reuters.",
+      "takeaway": "AI assistants are becoming a real sales channel. Ask how your product shows up when a buyer asks a chatbot for a recommendation, not just when they Google it."
+    },
+    {
+      "headline": "Banks line up $63 billion to finance Broadcom chips for Anthropic",
+      "date": "Nov 29",
+      "tag": "Funding",
+      "source": "https://www.theindextoday.com/broadcom-said-to-line-up-63-billion-in-financing-tied-to-anthropic-chip-orders/",
+      "summary": "Bank of America, Citigroup and Morgan Stanley are reportedly arranging the debt, with Blackstone funding a new company that buys Broadcom AI chips and networking gear and leases them to Anthropic. Deliveries are expected to start in 2027.",
+      "takeaway": "Big AI deals are often about financing as much as technology. Making a huge purchase easier to pay for can be what closes the sale."
+    },
+    {
+      "headline": "Gemini 4 Carbon's launch discount ends today, and prices double",
+      "date": "Nov 30",
+      "tag": "Pricing",
+      "source": "https://letsdatascience.com/news/google-rolls-out-gemini-4-carbon-to-general-public-9b41bcb4",
+      "summary": "Google opened Gemini 4 Carbon, which it calls its strongest model, to paying developers and businesses on November 10 at an introductory $2 per million input tokens and $10 per million output tokens. That intro period ends November 30, and the price moves to $4 and $20.",
+      "takeaway": "A launch price with a clear end date pulls people in early and creates urgency. Just make sure the product is sticky before the real price kicks in."
+    },
+    {
+      "headline": "Nuvia's founders are back with a CPU startup now valued at $2.2 billion",
+      "date": "Nov 30",
+      "tag": "Funding",
+      "source": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
+      "summary": "Nuvacore, which designs CPU cores for AI data centers, is finalizing a Series A of more than $200 million led by Coatue, with Arm planning a strategic investment. The company is about eight months old and was started by the team that sold Nuvia to Qualcomm for $1.4 billion in 2021.",
+      "takeaway": "A founding team's track record is a story in itself. \"We've done this before\" can be the strongest line in an early pitch."
+    },
+    {
+      "headline": "Exa adds a $1,000-a-month Growth plan between Developer and Enterprise",
+      "date": "Nov 29",
+      "tag": "Pricing",
+      "source": "https://pricingsaas.com/companies/exa/diffs/2026W49",
+      "summary": "AI search company Exa launched a Growth plan for growing teams, billed annually as prepaid credits. It moves zero data retention down from Enterprise into this plan, raises the speed limit from 25 to 50 queries per second, and swaps the old $12,000 annual commitment for prepaid credits.",
+      "takeaway": "A middle tier catches customers who've outgrown self-serve but aren't ready for an enterprise contract. Give them one big reason to upgrade, like a privacy feature."
+    },
+    {
+      "headline": "IOMETE drops its free tier and goes big-contract only",
+      "date": "Nov 29",
+      "tag": "Pricing",
+      "source": "https://pricingsaas.com/companies/iomete/diffs/2026W49",
+      "summary": "Data platform IOMETE replaced its free tier and per-CPU Enterprise pricing with a 60-day free proof-of-concept trial and custom-quote annual plans starting at $100,000 (Enterprise) and $500,000 (Business Critical). It also added onboarding, migration and training services.",
+      "takeaway": "Moving upmarket changes the whole buying journey. A guided trial with real support replaces the free plan as the way people try you out."
+    },
+    {
+      "headline": "Ataccama and Deloitte package data cleanup kits for AI on AWS",
+      "date": "Nov 30",
+      "tag": "Partnership",
+      "source": "https://www.globenewswire.com/news-release/2026/11/30/3411982/0/en/ataccama-and-deloitte-central-europe-launch-accelerators-running-on-aws-to-help-enterprises-make-data-ai-ready-from-day-one.html",
+      "summary": "Ataccama and Deloitte Central Europe launched two ready-made \"accelerators\" running on AWS, one for clinical trial data in life sciences and one for supplier and product data in manufacturing. Ataccama's CEO said more are coming for banking and insurance by Q2 2027. The news landed on the first day of AWS re:Invent.",
+      "takeaway": "Packaging your product for one industry problem, with a consulting partner and a cloud marketplace behind it, makes it far easier for big companies to say yes."
+    },
+    {
+      "headline": "Cursor lets whole teams steer the same coding agent from Slack",
+      "date": "Nov 28",
+      "tag": "AI agents",
+      "source": "https://cursor.com/changelog",
+      "summary": "Cursor shipped updates on November 27 and 28 so teammates can guide the same cloud agent from Slack, Microsoft Teams, Jira, Linear and GitHub. Shared agents run under a team-owned account, and admins got new rate limits and token controls.",
+      "takeaway": "Meeting users inside the tools they already live in beats asking them to open yet another app. Integrations are a growth feature, not just plumbing."
+    },
+    {
+      "headline": "Alike raises $5.5 million to get AI coding agents working as a team",
+      "date": "Nov 30",
+      "tag": "Funding",
+      "source": "https://techstartups.com/2026/11/30/startup-funding-news-today-november-30-2026-astrobase-allink-biotherapeutics-ripik-ai-ziina-more/",
+      "summary": "Alike raised a $5.5 million seed round from Andreessen Horowitz's Speedrun program and Heartcore Capital. It coordinates multiple AI coding agents across engineering teams and plugs into the coding assistants teams already use.",
+      "takeaway": "When everyone has the same new tool, the next product is often the one that manages all of them. Look for the mess a trend leaves behind."
+    },
+    {
+      "headline": "Ripik.ai raises a $14 million Series B for AI that watches factories",
+      "date": "Nov 30",
+      "tag": "Funding",
+      "source": "https://techstartups.com/2026/11/30/startup-funding-news-today-november-30-2026-astrobase-allink-biotherapeutics-ripik-ai-ziina-more/",
+      "summary": "Indian startup Ripik.ai raised $14 million led by Gaja Capital, with Accel and Force Ventures joining again. It uses computer vision for heavy industries like steel, cement and mining, and says it has more than 250 deployments across 40 customers.",
+      "takeaway": "Not every AI win is a chatbot. Picking a specific, unglamorous industry can make your message sharper and your competition thinner."
+    }
+  ],
+  "sources": [
+    { "name": "Seeking Alpha: Cyber Monday, AI agents to star (Nov 30)", "url": "https://seekingalpha.com/news/4677136-cyber-monday-ai-agents-to-star-on-the-years-biggest-shopping-day" },
+    { "name": "QUE.com: Record $13.1 billion Black Friday (Nov 29)", "url": "https://que.com/cyber-monday-2026-after-a-record-13-1-billion-black-friday-the-biggest-online-shopping-day-ever-is-hours-away/" },
+    { "name": "The Index Today: Broadcom $63 billion financing tied to Anthropic (Nov 29)", "url": "https://www.theindextoday.com/broadcom-said-to-line-up-63-billion-in-financing-tied-to-anthropic-chip-orders/" },
+    { "name": "Let's Data Science: Gemini 4 Carbon public rollout", "url": "https://letsdatascience.com/news/google-rolls-out-gemini-4-carbon-to-general-public-9b41bcb4" },
+    { "name": "TechCrunch: Nuvacore hits $2.2B valuation (Nov 30)", "url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/" },
+    { "name": "PricingSaaS Pulse: Exa (Nov 30)", "url": "https://pricingsaas.com/companies/exa/diffs/2026W49" },
+    { "name": "PricingSaaS Pulse: IOMETE (Nov 30)", "url": "https://pricingsaas.com/companies/iomete/diffs/2026W49" },
+    { "name": "GlobeNewswire: Ataccama and Deloitte Central Europe accelerators (Nov 30)", "url": "https://www.globenewswire.com/news-release/2026/11/30/3411982/0/en/ataccama-and-deloitte-central-europe-launch-accelerators-running-on-aws-to-help-enterprises-make-data-ai-ready-from-day-one.html" },
+    { "name": "Cursor changelog", "url": "https://cursor.com/changelog" },
+    { "name": "Tech Startups: Startup funding news (Nov 30)", "url": "https://techstartups.com/2026/11/30/startup-funding-news-today-november-30-2026-astrobase-allink-biotherapeutics-ripik-ai-ziina-more/" },
+    { "name": "AI Daily Digest, Nov 30 (dev.to)", "url": "https://dev.to/hiroki-ii-ai/ai-daily-digest-november-30-2026-gemini-4-carbon-opens-wide-cursor-agents-go-multiplayer-and-1d1k" }
+  ]
+}
