@@ -1,0 +1,102 @@
+{
+  "date": "2026-12-01",
+  "quote": {
+    "text": "Do things that don't scale.",
+    "who": "Paul Graham, co-founder of Y Combinator (2013 essay)"
+  },
+  "term": {
+    "name": "Outcome-based pricing",
+    "def": "Customers pay when the product actually gets the job done, like a support ticket solved or a threat caught, instead of paying per seat or per month. No result, no bill."
+  },
+  "stories": [
+    {
+      "headline": "AWS takes a swing at Microsoft Office with Quick Docs, Sheets and Slides",
+      "date": "Nov 30",
+      "tag": "Launch",
+      "source": "https://www.thestack.technology/re-invent-day-1-aws-wants-a-bite-of-microsoft-office-neptune-gives-agents-baby-graphs-and-more/",
+      "summary": "At re:Invent in Las Vegas, AWS unveiled 'AI-native' docs, spreadsheets and slides built for people and AI agents to work on together. Docs goes into preview this month and Sheets and Slides in January 2027, with live links to company data in places like Amazon S3. HP plans to put Quick on some of its AI PCs in 2027, and AWS hasn't shared pricing yet.",
+      "takeaway": "When you take on a giant, don't pitch 'same thing, cheaper.' Pick the one angle the incumbent wasn't built for, here 'made for AI agents from day one,' and lead with it."
+    },
+    {
+      "headline": "AI agents can now shop for software on AWS Marketplace, with a human signing off",
+      "date": "Nov 30",
+      "tag": "Go-to-market",
+      "source": "https://www.thestack.technology/re-invent-day-1-aws-wants-a-bite-of-microsoft-office-neptune-gives-agents-baby-graphs-and-more/",
+      "summary": "AWS says agents can now find, vet and buy software on its Marketplace while staying inside budget and compliance rules. Some products can be paid for with the x402 payment protocol under spending limits the customer sets. Every purchase is logged, and a person still has to confirm each one.",
+      "takeaway": "Your next buyer might be a bot doing the shortlist. Clear pricing, clean product listings and easy-to-check security info will matter more than a flashy demo."
+    },
+    {
+      "headline": "F5 is reportedly in talks to buy AI security startup Zenity for about $1 billion",
+      "date": "Nov 30",
+      "tag": "Acquisition",
+      "source": "https://www.calcalistech.com/ctechnews/article/p8fg4zedh",
+      "summary": "Calcalist reports that F5 is negotiating to buy Zenity, an Israeli startup that secures AI agents, for roughly $1 billion in cash and stock. These are talks, not a signed deal, so the terms could still change.",
+      "takeaway": "Securing AI agents is one of the hottest categories of the year. Big vendors would rather buy a ready-made product and its story than build one from scratch."
+    },
+    {
+      "headline": "Anthropic pushes back its next AI model by six weeks for safety work",
+      "date": "Nov 30",
+      "tag": "AI",
+      "source": "https://www.capitalbrief.com/briefing/anthropic-delays-next-ai-model-six-weeks-to-strengthen-safeguards-d58a4a79-8638-45bd-b6f2-4c230e55c791/",
+      "summary": "CEO Dario Amodei said the company delayed its next-generation model by about six weeks to strengthen its safeguards. He also called for the US government to have the power to temporarily pause advanced AI development on safety grounds.",
+      "takeaway": "A delay can be part of the brand story. When trust is your selling point, explaining why you waited can win more buyers than shipping first."
+    },
+    {
+      "headline": "Stripe buys ArchAstro, an AI startup started by two of its own alumni",
+      "date": "Nov 30",
+      "tag": "Acquisition",
+      "source": "https://pulseaugur.com/cluster/380913-stripe-acquires-ai-startup-archastro-founded-by-former-executives",
+      "summary": "Stripe has acquired ArchAstro, a Seattle AI startup founded earlier this year by former Stripe revenue lead Vivek Sharma and engineering VP Calvin Gru. The terms weren't shared.",
+      "takeaway": "Your old colleagues are a network that keeps paying off. 'Boomerang' founders already know the culture, which makes a deal like this an easy yes."
+    },
+    {
+      "headline": "Amazon Connect says it can predict why a customer is about to call",
+      "date": "Nov 30",
+      "tag": "Launch",
+      "source": "https://www.thestack.technology/re-invent-day-1-aws-wants-a-bite-of-microsoft-office-neptune-gives-agents-baby-graphs-and-more/",
+      "summary": "AWS added 'predictive insights' to its contact center software and claims more than 90% accuracy at spotting why someone is about to get in touch, though it didn't say how it measured that. A new Resolutions feature follows an issue across teams and only brings in a person when judgment is needed.",
+      "takeaway": "A big accuracy number grabs attention, but savvy buyers will ask 'measured how?' Have the proof ready before you put a stat in the headline."
+    },
+    {
+      "headline": "AWS rebuilds Amplify with a free plan and flat pricing from about $20 a month",
+      "date": "Nov 30",
+      "tag": "Pricing",
+      "source": "https://nglobenews.com/en/article/aws-reinvent-2026-amplify-kiro-crews-project-c2-2026-12-01",
+      "summary": "The new Amplify bundles hosting, a database and sign-in in one place, and AWS says an app can be live in under a minute. There's a free Basic plan and flat-rate plans starting at about $20 a month. AWS also launched Kiro Crews, an open-source space where a whole team shares one crew of AI coding agents.",
+      "takeaway": "Flat, predictable pricing is a feature in itself. Developers who fear a surprise cloud bill will pick the plan they can understand in five seconds."
+    },
+    {
+      "headline": "Model ML raises $250 million for AI agents that work like a banker's assistant",
+      "date": "Nov 30",
+      "tag": "Funding",
+      "source": "https://theaiinsider.tech/2026/11/30/the-ai-insider-funding-pulse-4/",
+      "summary": "London-based Model ML raised a $250 million Series B co-led by General Atlantic and QED Investors at a $1.5 billion valuation. It builds personal AI agents for bankers, consultants and investors that run on their firm's own systems, and says yearly recurring revenue grew 12x in Q3.",
+      "takeaway": "Going deep on one kind of buyer beats 'AI for everyone.' Speaking a banker's language makes the sale feel made-to-measure."
+    },
+    {
+      "headline": "Payhawk raises $280 million at a $2 billion valuation and turns cash-flow positive",
+      "date": "Nov 30",
+      "tag": "Funding",
+      "source": "https://theaiinsider.tech/2026/11/30/the-ai-insider-funding-pulse-4/",
+      "summary": "Finance platform Payhawk raised a $280 million Series C led by Goldman Sachs Alternatives' growth equity team. It says it hit positive cash flow in Q3 and operates in 33 countries, and it's leaning into AI agents for finance teams.",
+      "takeaway": "'We make money' is back in style. Pairing growth with profitability is a story that lands with investors and nervous CFO buyers alike."
+    },
+    {
+      "headline": "Rival Security raises $10 million for cyber agents you only pay when they deliver",
+      "date": "Nov 30",
+      "tag": "Funding",
+      "source": "https://www.unite.ai/rival-security-10m-seed-pay-per-success-cybersecurity-agents/",
+      "summary": "Rival Security raised a $10 million seed round with backing from CRV and Vercel founder Guillermo Rauch. Its AI security agents use pay-per-success pricing, so customers pay only when an agent finishes the task.",
+      "takeaway": "Outcome-based pricing takes the risk off the buyer, which shortens the 'let me think about it' phase. Just be sure you can define success clearly."
+    }
+  ],
+  "sources": [
+    {"name": "The Stack", "url": "https://www.thestack.technology/re-invent-day-1-aws-wants-a-bite-of-microsoft-office-neptune-gives-agents-baby-graphs-and-more/"},
+    {"name": "Calcalist", "url": "https://www.calcalistech.com/ctechnews/article/p8fg4zedh"},
+    {"name": "Capital Brief", "url": "https://www.capitalbrief.com/briefing/anthropic-delays-next-ai-model-six-weeks-to-strengthen-safeguards-d58a4a79-8638-45bd-b6f2-4c230e55c791/"},
+    {"name": "PulseAugur", "url": "https://pulseaugur.com/cluster/380913-stripe-acquires-ai-startup-archastro-founded-by-former-executives"},
+    {"name": "N Globe News", "url": "https://nglobenews.com/en/article/aws-reinvent-2026-amplify-kiro-crews-project-c2-2026-12-01"},
+    {"name": "The AI Insider", "url": "https://theaiinsider.tech/2026/11/30/the-ai-insider-funding-pulse-4/"},
+    {"name": "Unite.AI", "url": "https://www.unite.ai/rival-security-10m-seed-pay-per-success-cybersecurity-agents/"}
+  ]
+}
