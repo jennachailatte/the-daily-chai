@@ -1,0 +1,102 @@
+{
+  "date": "2026-12-02",
+  "quote": {
+    "text": "Competition is for losers.",
+    "who": "Peter Thiel, co-founder of PayPal and investor (Wall Street Journal essay, 2014)"
+  },
+  "term": {
+    "name": "Sovereign AI",
+    "def": "AI that a country or company can run and control on its own turf, with its own data staying at home, instead of renting it from a foreign tech giant."
+  },
+  "stories": [
+    {
+      "headline": "AWS gives companies a leash and a budget for their AI agents",
+      "date": "Dec 1",
+      "tag": "Launch",
+      "source": "https://tbreak.com/aws-reinvent-2026-keynote-announcements-matt-garman/",
+      "summary": "In Matt Garman's re:Invent keynote, AWS previewed Greenlight, which turns rules written in plain English into strict checks that sit outside the agent. Delta Air Lines plans to use it, and Salesforce and ServiceNow are hooking it into their own agent products. AWS also previewed Bedrock Gateway, which sets dollar spending limits per user or team, plus smart routing that AWS says cuts model costs by 40% to 50% at similar quality.",
+      "takeaway": "As agents go mainstream, the buyer's worry shifts from 'can it do the job?' to 'can I keep it in line and on budget?' Control and cost caps are now headline features, not fine print."
+    },
+    {
+      "headline": "MongoDB beats on revenue, reveals it bought Firebolt, and its stock still slips",
+      "date": "Dec 1",
+      "tag": "Acquisition",
+      "source": "https://dealannouncements.com/articles/mongodb-beats-q3-estimates-buys-firebolt-for-164-million",
+      "summary": "MongoDB reported $781.7 million in quarterly revenue, up 24% from a year ago, and raised its full-year forecast. It also disclosed that it bought cloud data warehouse company Firebolt for about $164 million in net cash, a deal that closed in November. Even so, shares fell about 8.6% in after-hours trading.",
+      "takeaway": "Tucking a deal into an earnings report keeps the spotlight on the numbers, but if the market wanted more, even good news can land flat. Timing and framing matter as much as the facts."
+    },
+    {
+      "headline": "OpenAI lets companies try ChatGPT Enterprise free until mid-January",
+      "date": "Dec 2",
+      "tag": "Pricing",
+      "source": "https://cryptobriefing.com/openai-chatgpt-enterprise-free-trial-2027",
+      "summary": "Organizations can use ChatGPT Enterprise free through January 13, 2027, with billing starting the next day. OpenAI still doesn't publish an Enterprise price, so it stays a talk-to-sales product. Smaller Business workspaces get their own trial and year-end credit deals.",
+      "takeaway": "A free trial that runs over the holidays gets teams hooked during the slow season, so by January the question is 'how many seats?' instead of 'should we?'"
+    },
+    {
+      "headline": "Kernel raises $60 million to run web browsers for AI agents",
+      "date": "Dec 1",
+      "tag": "Funding",
+      "source": "https://dealannouncements.com/articles/lightspeed-leads-60m-series-b-into-kernel-at-600m-valuation",
+      "summary": "Kernel raised a $60 million Series B led by Lightspeed at a $600 million valuation. It runs cloud browsers that AI agents use to get around the web, and says it has created more than 200 million browsers for over 4,000 company customers, including Vercel, Vanta and Cash App.",
+      "takeaway": "Selling 'picks and shovels' to the agent gold rush is a strong spot. When every AI company needs your plumbing, a long customer logo list is your best pitch."
+    },
+    {
+      "headline": "Amazon Athena gets a DuckDB engine and promises up to half the cost",
+      "date": "Dec 1",
+      "tag": "Partnership",
+      "source": "https://tbreak.com/aws-reinvent-2026-keynote-announcements-matt-garman/",
+      "summary": "AWS previewed a version of its Athena query service powered by DuckDB, the popular open-source database, and says it runs up to 2x faster and up to 50% cheaper on big jobs, though it hasn't published the benchmark. DuckDB's SQL will become the common language across AWS analytics, coming to EMR and Redshift too.",
+      "takeaway": "When developers already love an open-source tool, embracing it beats fighting it. AWS is borrowing DuckDB's fan base instead of trying to win it over from scratch."
+    },
+    {
+      "headline": "Claude Managed Agents arrive on Amazon Bedrock with no extra platform fee",
+      "date": "Dec 2",
+      "tag": "AI",
+      "source": "https://cryptobriefing.com/claude-managed-agents-amazon-bedrock",
+      "summary": "Anthropic's Claude Managed Agents are now in public preview on Amazon Bedrock across 14 AWS regions. Customers pay only for Claude usage and the AWS resources they use, with no added platform fee. Early users include Ripple, Nomura Research Institute and KnowBe4.",
+      "takeaway": "Showing up inside the cloud your buyer already pays for removes a whole procurement step. Sometimes the best channel is someone else's marketplace."
+    },
+    {
+      "headline": "OpenAI's GPT-6 Cyber lands on Bedrock with up to $25 million in AWS credits",
+      "date": "Dec 1",
+      "tag": "Partnership",
+      "source": "https://www.itpro.com/it-infrastructure/live/aws-re-invent-2026-all-the-news-updates-and-announcements-from-the-day-one-keynote",
+      "summary": "Sam Altman joined Matt Garman on stage as AWS and OpenAI expanded their partnership. OpenAI's GPT-6 Cyber security model is now on Bedrock, eligible customers can get up to $25 million in AWS credits, and the two are offering joint engineers who work directly with customers.",
+      "takeaway": "Credits are a sales tool in disguise. Covering the cost of a first big project is how platforms make sure that project gets built on them."
+    },
+    {
+      "headline": "Acast is buying podcast host Libsyn for $103 million",
+      "date": "Dec 1",
+      "tag": "Acquisition",
+      "source": "https://finance.yahoo.com/media-advertising/articles/libsyn-announces-agreement-acquired-acast-175000948.html",
+      "summary": "Podcast company Acast agreed to buy Libsyn, a Dallas podcast hosting and ad platform founded in 2004, at an enterprise value of $103 million. Libsyn hosts more than 60,000 podcasts and works with over 4,000 advertisers. The deal is expected to close this month.",
+      "takeaway": "Buying a platform means buying its audience and its advertiser list at once. In ad-driven businesses, scale on both sides is the real prize."
+    },
+    {
+      "headline": "FPT and Cohere team up to sell 'sovereign AI' to big companies",
+      "date": "Dec 1",
+      "tag": "Partnership",
+      "source": "https://dealannouncements.com/articles/fpt-and-cohere-sign-mou-to-build-sovereign-ai-for-enterprise-markets",
+      "summary": "Vietnam's FPT and Canada's Cohere signed an early agreement to build and sell sovereign AI for banks, manufacturers, carmakers and airlines, starting in Vietnam, Japan, Singapore and Canada. FPT plans a center in Hanoi plus a support hub for Cohere customers worldwide. No money figures were shared.",
+      "takeaway": "A local partner gives a global vendor trust and reach it can't buy with ads. 'Your data stays home' is a message that lands hardest when a local name says it."
+    },
+    {
+      "headline": "India's government leads a $27 million round for AI startup Soket",
+      "date": "Dec 1",
+      "tag": "Funding",
+      "source": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
+      "summary": "Bengaluru's Soket AI raised a $27 million seed round, about $21 million of it from India's government as computing power, storage and some cash. The 20-person team has released an open model called Eka-1 but has no paying customers yet, and its CEO says many investors told him he was 'in the wrong game.'",
+      "takeaway": "Your first big backer doesn't have to be a VC. Matching your story to a buyer's bigger mission, here national AI independence, can open doors that a pitch deck can't."
+    }
+  ],
+  "sources": [
+    {"name": "tbreak", "url": "https://tbreak.com/aws-reinvent-2026-keynote-announcements-matt-garman/"},
+    {"name": "ITPro", "url": "https://www.itpro.com/it-infrastructure/live/aws-re-invent-2026-all-the-news-updates-and-announcements-from-the-day-one-keynote"},
+    {"name": "Deal Announcements", "url": "https://dealannouncements.com/"},
+    {"name": "Crypto Briefing", "url": "https://cryptobriefing.com/openai-chatgpt-enterprise-free-trial-2027"},
+    {"name": "Crypto Briefing", "url": "https://cryptobriefing.com/claude-managed-agents-amazon-bedrock"},
+    {"name": "Yahoo Finance", "url": "https://finance.yahoo.com/media-advertising/articles/libsyn-announces-agreement-acquired-acast-175000948.html"},
+    {"name": "TechCrunch", "url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/"}
+  ]
+}
