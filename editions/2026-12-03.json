@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-03",
+  "quote": {
+    "text": "Success breeds complacency. Complacency breeds failure. Only the paranoid survive.",
+    "who": "Andy Grove, co-founder and former CEO of Intel (Only the Paranoid Survive, 1996)"
+  },
+  "term": {
+    "name": "Usage-based pricing",
+    "def": "You pay for how much you actually use, like credits, steps or tasks done, instead of one flat price per person. Think electricity bill, not gym membership."
+  },
+  "stories": [
+    {
+      "headline": "Salesforce grows 13% and shows off Claudeforce and its own CRM reasoning model",
+      "date": "Dec 2",
+      "tag": "Earnings",
+      "source": "https://investor.salesforce.com/news/news-details/2026/Salesforce-Delivers-Record-Third-Quarter-Fiscal-2027-Results/default.aspx",
+      "summary": "Salesforce reported $11.6 billion in quarterly revenue, up 13% from a year ago, with its future contracted revenue (cRPO) up 14% to $33.6 billion. It counted 7.2 billion 'Agentic Work Units' this quarter alone and said Slackbot now has over two million monthly users. It also announced Claudeforce, a Salesforce integration for Claude with ready-made sales skills, and Koa, which it calls the first CRM reasoning model, built with NVIDIA.",
+      "takeaway": "Salesforce invented a new unit, 'Agentic Work Units,' to prove AI is getting used. When old metrics don't tell your story, creating your own scoreboard is a bold (and very marketing) move."
+    },
+    {
+      "headline": "Atlassian starts charging for heavy AI use, starting today",
+      "date": "Dec 3",
+      "tag": "Pricing",
+      "source": "https://www.atlassian.com/blog/company-news/expanded-usage-based-pricing",
+      "summary": "As of December 3, Atlassian begins billing for three meters: Rovo credits for deeper AI work like Rovo Chat and the Jira Coding Agent, automation steps, and AI agent resolutions, where an agent finishes a request without a human. Quick in-line summaries, rewrites and Rovo Search stay free. Most paid cloud plans include an allowance, and beyond that teams can upgrade, prepay for credits or pay as they go.",
+      "takeaway": "Keep the everyday AI free so people get hooked, then charge for the heavy lifting. Where you draw the free line is one of the biggest product marketing calls you can make."
+    },
+    {
+      "headline": "OpenAI and Salesforce bring CRM work right into ChatGPT",
+      "date": "Dec 2",
+      "tag": "Partnership",
+      "source": "https://openai.com/index/expanding-our-salesforce-partnership/",
+      "summary": "An upgraded Salesforce plugin, now in beta in ChatGPT, adds Marketing Cloud and Revenue Cloud workflows plus new Sales Cloud skills, and lets teams talk through customer info by voice. Salesforce will also roll out ChatGPT Enterprise and Codex to all of its developers and knowledge workers. A Tableau plugin is already live in ChatGPT.",
+      "takeaway": "Go where your users already spend their day. If people live in ChatGPT, your product needs a front door there too, even if it means sharing the spotlight."
+    },
+    {
+      "headline": "Jeff Dean's new AI startup raises a $1.2 billion seed round",
+      "date": "Dec 2",
+      "tag": "Funding",
+      "source": "https://www.bnnbloomberg.ca/business/company-news/2026/12/02/ex-google-chief-scientist-jeff-deans-ai-startup-discovery-loop-raises-us12-billion-in-seed-round/",
+      "summary": "Discovery Loop, co-founded by former Google chief scientist Jeff Dean, raised a $1.2 billion seed round led by Radical Ventures and Khosla Ventures, with Lightspeed, Kleiner Perkins and Alphabet joining. The 43-person team builds AI for machine learning, science and engineering, and says it has run more than 5,000 loops where AI agents improve its own models. It has started sharing early results with a small group of companies.",
+      "takeaway": "A founder's track record can be the whole pitch. In B2B, borrowed credibility from people, logos and partners often sells before the product does."
+    },
+    {
+      "headline": "Claude can now run inside a company's own data center through AWS",
+      "date": "Dec 2",
+      "tag": "AI",
+      "source": "https://siliconangle.com/2026/12/02/aws-and-anthropic-bring-frontier-ai-to-customers-on-premises-environments/",
+      "summary": "AWS and Anthropic announced a way to run Claude models on-premises through AWS AI Factories, where AWS operates hardware sitting in the customer's own data center. At launch it supports Claude Code, Claude Cowork and the Claude chatbot, and the companies say data stays inside the customer's walls and isn't used for training. Turkish bank Akbank is already using it, and Petrobras is exploring it.",
+      "takeaway": "For banks and governments, 'where does my data live?' can block a deal before price even comes up. Answering the scariest objection head-on opens doors that features can't."
+    },
+    {
+      "headline": "Accenture and Jio put $240 million each into a new AI business",
+      "date": "Dec 2",
+      "tag": "Partnership",
+      "source": "https://newsroom.accenture.com/news/2026/accenture-and-jio-to-establish-a-new-business-to-bring-autonomy-to-enterprises-worldwide",
+      "summary": "Accenture and India's Jio Platforms are creating a new business, owned equally, to help companies run more of their work on autopilot with AI. Each will put in $240 million to start. It should be up and running in mid-to-late 2027, first serving the US and Europe in telecom, retail and energy.",
+      "takeaway": "Joint ventures let each side bring what the other lacks, here Accenture's client list and Jio's tech at scale. Partnerships are a go-to-market strategy, not just a press release."
+    },
+    {
+      "headline": "Okta grows 12% and its future bookings jump 17%",
+      "date": "Dec 1",
+      "tag": "Earnings",
+      "source": "https://investor.okta.com/news-and-events/news-releases/news-details/2026/Okta-Announces-Third-Quarter-Fiscal-Year-2027-Financial-Results/default.aspx",
+      "summary": "Identity company Okta reported $834 million in quarterly revenue, up 12%. Its remaining performance obligations, money customers have signed up to pay later, rose 17% to about $5.02 billion. Free cash flow came in at $225 million, or 27% of revenue.",
+      "takeaway": "When bookings grow faster than revenue, it's a sign customers are signing bigger or longer deals. That's a confidence story worth telling, even when headline growth looks steady."
+    },
+    {
+      "headline": "AWS gives AI agents their own copy of the database to play in",
+      "date": "Dec 2",
+      "tag": "Launch",
+      "source": "https://www.itpro.com/it-infrastructure/live/aws-re-invent-2026-all-the-news-updates-and-announcements-from-the-day-one-keynote",
+      "summary": "At re:Invent's data and AI keynote, AWS announced database branching for Amazon Aurora. Each agent gets its own separate version of the production database, so it can work on real data without touching the live system or tripping over other agents. AWS also showed S3 System Tables with built-in Apache Iceberg support for analytics.",
+      "takeaway": "'Agent-ready' is the new label every product wants. Showing how you make AI safe to try, like a sandbox, can be more persuasive than promising what it can do."
+    },
+    {
+      "headline": "Akamai launches a security guard for AI agents",
+      "date": "Dec 1",
+      "tag": "Security",
+      "source": "https://www.akamai.com/newsroom/press-release/akamai-helps-safeguard-enterprise-ai-agents-with-new-agent-security-solution",
+      "summary": "Akamai's new Agent Security finds, governs and protects a company's AI agents, whether built in-house or bought, across AWS Bedrock, Microsoft Foundry, Google Vertex AI and Salesforce. It flags agents with too much access, detects attacks and can block them. It should be available to buy in early 2027.",
+      "takeaway": "Working across every big platform is a selling point on its own. Buyers using many clouds want one tool that sees everything, not four that each see a slice."
+    },
+    {
+      "headline": "Netcore launches Zeno and leans into paying for results",
+      "date": "Dec 2",
+      "tag": "Launch",
+      "source": "https://www.prnewswire.com/apac/news-releases/netcore-launches-zeno---an-ai-super-agent-decisioning-engine-and-content-agent-to-personalise--build-11-content-across-all-channels-302955049.html",
+      "summary": "Marketing tech company Netcore launched Zeno, an AI platform with an engine that decides on its own what each customer should see, plus a Brand Studio for making content. Netcore is also expanding outcome-based pricing, where customers pay based on results.",
+      "takeaway": "Pricing on outcomes says 'we're so sure this works, we'll bet our revenue on it.' It's a confident message, but you have to agree up front on what counts as a win."
+    }
+  ],
+  "sources": [
+    {"name": "Salesforce Investor Relations", "url": "https://investor.salesforce.com/news/news-details/2026/Salesforce-Delivers-Record-Third-Quarter-Fiscal-2027-Results/default.aspx"},
+    {"name": "Atlassian", "url": "https://www.atlassian.com/blog/company-news/expanded-usage-based-pricing"},
+    {"name": "OpenAI", "url": "https://openai.com/index/expanding-our-salesforce-partnership/"},
+    {"name": "BNN Bloomberg (Reuters)", "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/02/ex-google-chief-scientist-jeff-deans-ai-startup-discovery-loop-raises-us12-billion-in-seed-round/"},
+    {"name": "SiliconANGLE", "url": "https://siliconangle.com/2026/12/02/aws-and-anthropic-bring-frontier-ai-to-customers-on-premises-environments/"},
+    {"name": "Accenture Newsroom", "url": "https://newsroom.accenture.com/news/2026/accenture-and-jio-to-establish-a-new-business-to-bring-autonomy-to-enterprises-worldwide"},
+    {"name": "Okta Investor Relations", "url": "https://investor.okta.com/news-and-events/news-releases/news-details/2026/Okta-Announces-Third-Quarter-Fiscal-Year-2027-Financial-Results/default.aspx"},
+    {"name": "ITPro", "url": "https://www.itpro.com/it-infrastructure/live/aws-re-invent-2026-all-the-news-updates-and-announcements-from-the-day-one-keynote"},
+    {"name": "Akamai", "url": "https://www.akamai.com/newsroom/press-release/akamai-helps-safeguard-enterprise-ai-agents-with-new-agent-security-solution"},
+    {"name": "PR Newswire", "url": "https://www.prnewswire.com/apac/news-releases/netcore-launches-zeno---an-ai-super-agent-decisioning-engine-and-content-agent-to-personalise--build-11-content-across-all-channels-302955049.html"},
+    {"name": "The CODEW", "url": "https://www.thecodew.com/2026/12/enterprise-software-watch-december-3.html"},
+    {"name": "TravelyData", "url": "https://travelydata.com/news/tech-news-2026-12-03/"}
+  ]
+}
