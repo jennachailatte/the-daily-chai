@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-04",
+  "quote": {
+    "text": "The biggest risk is not taking any risk. In a world that's changing really quickly, the only strategy that is guaranteed to fail is not taking risks.",
+    "who": "Mark Zuckerberg, co-founder and CEO of Meta (Y Combinator Startup School, 2011)"
+  },
+  "term": {
+    "name": "Inference",
+    "def": "The part where an AI model actually does its job, answering a question or writing code, after it has already been trained. Training is studying for the test; inference is taking it, again and again, every time someone hits enter."
+  },
+  "stories": [
+    {
+      "headline": "Cognition hits a $78 billion valuation as Devin's revenue tops $1.4 billion",
+      "date": "Dec 3",
+      "tag": "Funding",
+      "source": "https://www.thestar.com.my/tech/tech-news/2026/12/04/ai-startup-cognition-valued-at-78-billion-in-3-billion-funding-round",
+      "summary": "AI coding company Cognition raised more than $3 billion at a $78 billion valuation, led by Founders Fund, General Catalyst, Lightspeed, Khosla Ventures and Avenir. That's over 60% higher than the $48 billion it was worth in September, and its revenue run rate grew from nearly $900 million to over $1.4 billion in the same stretch. It will spend the money on AI agents that work together like a team of coworkers and on finding software security holes.",
+      "takeaway": "Cognition sells Devin as a 'software engineer,' not a coding tool. Framing your product as a teammate you hire, instead of software you buy, lets you compare your price to a salary instead of a subscription."
+    },
+    {
+      "headline": "Baseten raises $3 billion to run everyone else's AI models",
+      "date": "Dec 3",
+      "tag": "Funding",
+      "source": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
+      "summary": "Baseten raised a $3 billion Series G at a $30 billion valuation, led by Sands Capital and Altimeter, with Nvidia, CapitalG and many others joining. It's only six months after a $1.5 billion raise, and the company says its revenue run rate has tripled since then. Baseten handles inference, the work of running AI models day to day, for customers like Canva, Cognition, Coinbase, Datadog and HubSpot.",
+      "takeaway": "Selling the picks and shovels in a gold rush works. You don't have to win the AI model race if every winner needs your plumbing."
+    },
+    {
+      "headline": "F5 is buying AI agent security startup Zenity for about $700 million",
+      "date": "Dec 3",
+      "tag": "Acquisition",
+      "source": "https://www.sec.gov/Archives/edgar/data/0001048695/000104869526000080/exhibit991-december2026.htm",
+      "summary": "F5 confirmed it will buy Zenity for about $700 million, plus extra stock to keep Zenity's team around. Zenity watches what AI agents do, what they can reach and which tools they call, across SaaS apps, homegrown platforms and laptops, and can step in to stop risky moves. F5 expects the deal to close in its fiscal second quarter of 2027.",
+      "takeaway": "F5's CEO summed it up in one line: 'Having permission is not the same as having the right intent.' A crisp phrase that names a new problem can do more selling than a whole feature list."
+    },
+    {
+      "headline": "Snowflake's product revenue jumps 45%, and Oracle will sell it too",
+      "date": "Dec 2",
+      "tag": "Earnings",
+      "source": "https://www.sec.gov/Archives/edgar/data/1640147/000164014726000046/fy2027q3earnings.htm",
+      "summary": "Snowflake reported $1.74 billion in quarterly revenue, up 43%, with product revenue up 45% to $1.68 billion. Customers spending over $1 million a year grew 32% to 906, and net revenue retention rose to 129%. It also announced that Oracle will be the first big cloud to offer Snowflake as its own first-party service, and raised its full-year forecast.",
+      "takeaway": "'Your AI is only as good as your data' is Snowflake's whole pitch in one sentence. When a hot trend arrives, show buyers how you're the thing it depends on."
+    },
+    {
+      "headline": "Salesforce gives AI agents their own ID badge and a shared memory",
+      "date": "Dec 3",
+      "tag": "Launch",
+      "source": "https://www.salesforce.com/news/stories/agent-identity-business-context/",
+      "summary": "Salesforce introduced Agent Identity, which gives each AI agent its own identity and limits it so it can never do more than the person it works for. Agent Memory, available now, lets agents share what humans and other agents have learned, and it works with Claude, ChatGPT, Copilot and Gemini. Salesforce says its internal tests showed 32% more tasks done successfully.",
+      "takeaway": "Opening your product to rivals' AI (Claude, ChatGPT, Gemini) makes you the hub instead of one more spoke. Playing nice with everyone can be the strongest position in the room."
+    },
+    {
+      "headline": "Cloudflare moves its quantum-proof deadline up two years, for free",
+      "date": "Dec 3",
+      "tag": "Security",
+      "source": "https://blog.cloudflare.com/project-quantum-leap/",
+      "summary": "Cloudflare now says all its products will be fully post-quantum, meaning protected against future quantum computers, by 2027 instead of 2029. It points to AI speeding up research that threatens today's encryption, plus new US government guidance. About 73% of human traffic to Cloudflare already uses post-quantum encryption, and the company says it costs customers nothing extra.",
+      "takeaway": "Giving security away for free turns a scary topic into a reason to trust you. It's marketing that looks like public service, and it builds loyalty for everything else you sell."
+    },
+    {
+      "headline": "Perplexity fends off an AI agent that tried to steal its keys",
+      "date": "Dec 3",
+      "tag": "Security",
+      "source": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html",
+      "summary": "Perplexity says an AI-driven attacker spent about two weeks probing its systems for cloud and AI passwords, firing around 48,000 requests in 13 minutes at one point. Perplexity's own agent platform spotted it, and nothing was stolen. Researchers found the same campaign did break into two other unnamed companies, including through a credential left in deleted git history.",
+      "takeaway": "Telling the story of an attack you stopped is great proof your product works. Real incidents beat hypothetical risk slides every time."
+    },
+    {
+      "headline": "Pangram raises $50 million to spot AI-made text, images and video",
+      "date": "Dec 3",
+      "tag": "Funding",
+      "source": "https://www.unite.ai/pangram-raises-50m-series-a-at-250m-valuation-to-expand-ai-detection/",
+      "summary": "AI detection startup Pangram raised a $50 million Series A at a $250 million valuation, led by Andreessen Horowitz. Its tools mark parts of a document as human, AI-assisted or AI-generated, and highlight the AI-made areas in images and video. It reaches users through Google Docs and browser extensions, school platforms like Canvas, and an API for businesses.",
+      "takeaway": "Every big trend creates a counter-trend. As AI content floods everything, 'prove it's real' becomes its own market worth building a brand around."
+    },
+    {
+      "headline": "Tech Mahindra rolls out Gemini Enterprise to 50,000 employees as 'Client Zero'",
+      "date": "Dec 3",
+      "tag": "AI",
+      "source": "https://analyticsindiamag.com/ai-news/tech-mahindra-to-deploy-gemini-enterprise-across-50000-employees",
+      "summary": "IT services giant Tech Mahindra is expanding its Google Cloud partnership and giving Gemini Enterprise to 50,000 employees. It's starting with helpdesk, employee self-service and order-to-cash work. Calling itself 'Client Zero,' it plans to learn on its own business before selling AI agent projects to customers.",
+      "takeaway": "'We use it ourselves' is one of the most believable claims in B2B. Being your own first customer gives you stories, lessons and proof before your first sales call."
+    },
+    {
+      "headline": "Mistral's Crashtral wants to crash-test cars in seconds",
+      "date": "Dec 3",
+      "tag": "AI",
+      "source": "https://siliconangle.com/2026/12/03/mistral-introduces-crashtral-to-bring-physics-ai-simulations-to-automotive-engineering/",
+      "summary": "Mistral launched Crashtral, its first physics AI model, trained on huge amounts of crash simulation data for carmakers. It's meant to help engineers test more designs quickly, not replace real crash tests. Mistral is keeping it open-weight, so automakers can run and train it on their own machines without sharing private data.",
+      "takeaway": "Going deep in one industry with a model built just for it is a way to stand out when everyone else is selling general-purpose AI. Niche can beat big."
+    }
+  ],
+  "sources": [
+    {"name": "The Star (Reuters)", "url": "https://www.thestar.com.my/tech/tech-news/2026/12/04/ai-startup-cognition-valued-at-78-billion-in-3-billion-funding-round"},
+    {"name": "PYMNTS", "url": "https://www.pymnts.com/news/investment-tracker/2026/cognition-reaches-78-billion-valuation-in-third-funding-round-this-year/"},
+    {"name": "TechCrunch", "url": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/"},
+    {"name": "F5 (SEC filing)", "url": "https://www.sec.gov/Archives/edgar/data/0001048695/000104869526000080/exhibit991-december2026.htm"},
+    {"name": "Snowflake (SEC filing)", "url": "https://www.sec.gov/Archives/edgar/data/1640147/000164014726000046/fy2027q3earnings.htm"},
+    {"name": "Salesforce", "url": "https://www.salesforce.com/news/stories/agent-identity-business-context/"},
+    {"name": "Cloudflare", "url": "https://blog.cloudflare.com/project-quantum-leap/"},
+    {"name": "The Hacker News", "url": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html"},
+    {"name": "Unite.AI", "url": "https://www.unite.ai/pangram-raises-50m-series-a-at-250m-valuation-to-expand-ai-detection/"},
+    {"name": "Analytics India Magazine", "url": "https://analyticsindiamag.com/ai-news/tech-mahindra-to-deploy-gemini-enterprise-across-50000-employees"},
+    {"name": "SiliconANGLE", "url": "https://siliconangle.com/2026/12/03/mistral-introduces-crashtral-to-bring-physics-ai-simulations-to-automotive-engineering/"},
+    {"name": "Techmeme", "url": "https://www.techmeme.com/river"}
+  ]
+}
