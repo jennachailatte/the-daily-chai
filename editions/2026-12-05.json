@@ -1,0 +1,108 @@
+{
+  "date": "2026-12-05",
+  "quote": {
+    "text": "The happiest and most successful people I know don't just love what they do, they're obsessed with solving an important problem, something that matters to them. They remind me of a dog chasing a tennis ball.",
+    "who": "Drew Houston, co-founder and CEO of Dropbox (MIT commencement speech, 2013)"
+  },
+  "term": {
+    "name": "Prompt caching",
+    "def": "When an AI service remembers the part of your request it has already read, like a long instruction manual, so it doesn't charge full price to read it again. Same answer, much smaller bill, which is why AI pricing pages now list a separate 'cached' price."
+  },
+  "stories": [
+    {
+      "headline": "OpenAI's revenue stalls around $50 billion, but its ads are taking off",
+      "date": "Dec 4",
+      "tag": "Money",
+      "source": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "summary": "OpenAI ended November at about $50 billion in annualized revenue, roughly where it was two months earlier and short of its own projections for the quarter, according to the Wall Street Journal. Its new models launched November 17 didn't give it an immediate bump. Meanwhile, its CFO said ads hit a $3 billion run rate, up from $2 billion less than a month before, though that was based on a single day: Cyber Monday.",
+      "takeaway": "A shiny launch doesn't automatically turn into revenue. Product marketing's real job starts after launch day, turning 'new' into 'worth paying for.'"
+    },
+    {
+      "headline": "AWS says its newest customers aren't people, they're AI agents",
+      "date": "Dec 4",
+      "tag": "Launch",
+      "source": "https://siliconangle.com/2026/12/04/aws-reinvents-the-cloud-for-its-newest-customers-ai-agents/",
+      "summary": "At re:Invent, AWS CEO Matt Garman framed AI agents as a big new category of cloud users. AWS launched Greenlight, a preview service that uses math-based checks to keep agents on task and inside their limits, plus Ergo, an open-weight model for coding and complex work. Analysts say companies are still stuck in pilot mode until they can prove their agents stay under control.",
+      "takeaway": "When buyers hesitate, find the fear that's blocking them and sell the fix. For AI agents right now, 'provably safe' is a stronger message than 'more powerful.'"
+    },
+    {
+      "headline": "Aikido Security quadruples its value to $4 billion in ten months",
+      "date": "Dec 3",
+      "tag": "Funding",
+      "source": "https://www.aikido.dev/blog/funding-series-c",
+      "summary": "Belgian security startup Aikido raised a $370 million Series C at a $4 billion valuation, led by PSG, just ten months after hitting $1 billion. Its platform finds security problems in code and cloud setups and then fixes them automatically. It plans to grow from about 400 people to more than 700 next year.",
+      "takeaway": "Aikido's line is 'the new unit of value in security is fixed.' Promising the outcome (problems fixed) instead of the activity (problems found) is a sharper pitch in any crowded market."
+    },
+    {
+      "headline": "Method Security raises $140 million to bring AI cyber defense to secretive places",
+      "date": "Dec 3",
+      "tag": "Funding",
+      "source": "https://www.helpnetsecurity.com/2026/12/04/method-140-million-funding/",
+      "summary": "Method Security, started in 2023 by former Palantir cyber leaders, raised a $140 million Series B at a $1.4 billion valuation, led by Thrive Capital and Elad Gil. Its platform lets organizations use AI agents to test their defenses using their own data, even in locked-down or offline environments. Customers include Blackstone, US Cyber Command and the US Space Force.",
+      "takeaway": "Method is spending the money on 'forward-deployed' teams who sit with customers. For complex, high-stakes buyers, people on site can be the product's best sales tool."
+    },
+    {
+      "headline": "Alibaba's new Qwen model does the job for about one-sixth the price",
+      "date": "Dec 4",
+      "tag": "AI",
+      "source": "https://the-decoder.com/alibabas-new-open-qwen-model-runs-tasks-for-0-55-roughly-6x-cheaper-than-its-predecessor/",
+      "summary": "Alibaba released Qwen4-35B-A3B, a small open-weight model that only switches on 3 billion of its 35 billion parameters at a time, so it can even run on a regular laptop. Artificial Analysis ranked it the smartest model in its size class. It cost about $0.55 per task in testing, versus $3.53 for the older Qwen model it replaces.",
+      "takeaway": "'Good enough and way cheaper' is a classic way to win buyers. Not every customer needs the fanciest model; many just want the job done for less."
+    },
+    {
+      "headline": "MiniMax's new M4 model skips Nvidia chips and undercuts on price",
+      "date": "Dec 3",
+      "tag": "Pricing",
+      "source": "https://venturebeat.com/technology/minimax-m4-is-here-a-new-frontier-model-optimized-for-non-nvidia-chips-with-open-weights-to-come",
+      "summary": "Shanghai's MiniMax launched M4, a huge AI model built to run on Huawei and Alibaba chips instead of Nvidia's. It charges $3.10 per million output tokens, which VentureBeat says is 3.2 times cheaper than GPT-6.2 Sol and 12.9 times cheaper than Claude Fable 5.2. It also sells yearly plans from $220 to $2,000 and promises open weights 'soon.'",
+      "takeaway": "Putting your price right next to the market leader's makes the comparison for the buyer. Just be ready to back up the quality, too."
+    },
+    {
+      "headline": "A test of 9 AI models finds the cheapest win can be the smartest buy",
+      "date": "Dec 4",
+      "tag": "AI",
+      "source": "https://venturebeat.com/technology/we-tested-9-frontier-ai-models-on-real-world-debugging-gemini-4-neon-leads-amazon-ergo-undercuts-qwen-by-6-5x-and-every-model-missed-the-same-trap",
+      "summary": "VentureBeat had nine AI models fix real bugs. Google's Gemini 4 Neon passed the most (10 of 15), at $4.91 per success, while Amazon's new Ergo passed 6 but cost just $1.17 per success. Every single model missed the same tricky case, and prompt caching made a huge difference in the final bills.",
+      "takeaway": "'Cost per success' is a smarter metric than sticker price. If you can frame your product's value per result, buyers can compare apples to apples."
+    },
+    {
+      "headline": "Want the newest Nvidia chips? Sign for two years and pay 25-30% up front",
+      "date": "Dec 4",
+      "tag": "Pricing",
+      "source": "https://siliconangle.com/2026/12/04/new-price-gpu-access-two-year-terms-upfront-awsreinvent/",
+      "summary": "Getting Nvidia's B300 chips in the cloud now takes a two-year commitment, a minimum spend and 25% to 30% paid up front, according to Archera CEO Aran Khanna. Some providers want a one-year commitment just to get access. Archera sells a kind of insurance that covers the cost if customers don't use what they committed to.",
+      "takeaway": "When supply is tight, sellers set the terms. And when buyers are nervous about big commitments, there's a business in taking that risk off their plate."
+    },
+    {
+      "headline": "Chrome will warn visitors away from some websites starting March 2027",
+      "date": "Dec 3",
+      "tag": "Security",
+      "source": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+      "summary": "Starting March 15, 2027, Chrome will stop trusting security certificates from authorities that use a common type of encryption key called ECDSA P-256. Sites that rely on them will show visitors a full-page warning. Google says it's speeding up the move to quantum-proof security and has already told the affected certificate companies.",
+      "takeaway": "A hard deadline from a giant like Google creates instant demand. Security and hosting companies with an 'we'll handle it for you' offer have a ready-made campaign."
+    },
+    {
+      "headline": "TSMC adds another $100 billion to its Arizona chip campus",
+      "date": "Dec 4",
+      "tag": "Chips",
+      "source": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+      "summary": "TSMC will invest another $100 billion in Arizona, bringing the project to $265 billion, up from $12 billion when it picked Phoenix in 2020. It announced the news at a groundbreaking for another chip factory. Apple's Tim Cook, AMD's Lisa Su, Broadcom's Hock Tan and Qualcomm's Cristiano Amon all spoke on stage.",
+      "takeaway": "Putting your biggest customers on stage says more than any press release. Customer voices are the most convincing proof you have."
+    }
+  ],
+  "sources": [
+    {"name": "TechCrunch", "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"},
+    {"name": "SiliconANGLE", "url": "https://siliconangle.com/2026/12/04/aws-reinvents-the-cloud-for-its-newest-customers-ai-agents/"},
+    {"name": "SiliconANGLE (theCUBE)", "url": "https://siliconangle.com/2026/12/04/aws-re-invent-takeaways-provable-security-could-unlock-agents-awsreinvent/"},
+    {"name": "Aikido", "url": "https://www.aikido.dev/blog/funding-series-c"},
+    {"name": "Help Net Security", "url": "https://www.helpnetsecurity.com/2026/12/04/method-140-million-funding/"},
+    {"name": "Method Security", "url": "https://www.method.security/blog/series-b"},
+    {"name": "The Decoder", "url": "https://the-decoder.com/alibabas-new-open-qwen-model-runs-tasks-for-0-55-roughly-6x-cheaper-than-its-predecessor/"},
+    {"name": "VentureBeat (MiniMax M4)", "url": "https://venturebeat.com/technology/minimax-m4-is-here-a-new-frontier-model-optimized-for-non-nvidia-chips-with-open-weights-to-come"},
+    {"name": "VentureBeat (debugging test)", "url": "https://venturebeat.com/technology/we-tested-9-frontier-ai-models-on-real-world-debugging-gemini-4-neon-leads-amazon-ergo-undercuts-qwen-by-6-5x-and-every-model-missed-the-same-trap"},
+    {"name": "SiliconANGLE (GPU terms)", "url": "https://siliconangle.com/2026/12/04/new-price-gpu-access-two-year-terms-upfront-awsreinvent/"},
+    {"name": "Google", "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/"},
+    {"name": "TechCrunch (TSMC)", "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/"},
+    {"name": "Techmeme", "url": "https://www.techmeme.com/river"}
+  ]
+}
