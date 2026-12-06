@@ -1,0 +1,106 @@
+{
+  "date": "2026-12-06",
+  "quote": {
+    "text": "Don't be intimidated by what you don't know. That can be your greatest strength and ensure that you do things differently from everyone else.",
+    "who": "Sara Blakely, founder of Spanx"
+  },
+  "term": {
+    "name": "Agent experience (AX)",
+    "def": "Like user experience (UX), but for AI agents. It's how easy your website or product is for an AI assistant to read and use, so it can book, buy or sign up on a person's behalf without getting lost."
+  },
+  "stories": [
+    {
+      "headline": "Databricks is reportedly raising again, now at a $232 billion valuation",
+      "date": "Dec 3",
+      "tag": "Funding",
+      "source": "https://techfundingnews.com/databricks-in-talks-to-raise-up-to-3b-led-by-tpg-at-232b-pre-money-valuation-report/",
+      "summary": "Data and AI company Databricks is in talks to raise $2 to $3 billion led by TPG at a $232 billion pre-money valuation, Bloomberg reports. That's just four months after it raised $5 billion at $190 billion. The company says it's above a $7 billion revenue run rate, growing more than 80% a year.",
+      "takeaway": "Databricks sells itself as the place where a company's data and its AI meet. When every buyer wants AI, owning the data story makes you the default stop on the shopping trip."
+    },
+    {
+      "headline": "Tractian ditches its own maintenance software to plug into everyone else's",
+      "date": "Dec 3",
+      "tag": "Strategy",
+      "source": "https://www.prnewswire.com/news-releases/tractian-connects-multimodal-asset-health-monitoring-to-the-cmms-and-eam-systems-teams-already-use-302957342.html",
+      "summary": "Industrial AI company Tractian stopped selling its standalone maintenance management system (CMMS). Instead, its sensors and AI now feed machine-health alerts into the tools factories already use, like SAP, IBM Maximo and Oracle. Its CEO now calls those former competitors 'partners.'",
+      "takeaway": "Sometimes the smartest positioning move is to stop competing where you're average and integrate there instead, so you can focus your message on the one thing you do best."
+    },
+    {
+      "headline": "OpenAI drops the per-seat fee for California government agencies",
+      "date": "Dec 4",
+      "tag": "Pricing",
+      "source": "https://openai.com/index/expanding-ai-access-california-government",
+      "summary": "Under a new statewide contract, eligible California state and local agencies get ChatGPT Enterprise with no monthly per-user fee and 50% off usage. There's no minimum seat count or spending commitment. OpenAI is running a webinar on December 10 to walk agencies through pricing.",
+      "takeaway": "Government buying is slow and paperwork-heavy. Getting onto a pre-approved statewide contract with zero commitment removes the biggest blockers, so every agency can try it without a fight."
+    },
+    {
+      "headline": "GitHub's Copilot Fusion tops a coding agent leaderboard by mixing everyone's models",
+      "date": "Dec 4",
+      "tag": "Launch",
+      "source": "https://daily.dev/posts/github-debuts-copilot-fusion-a-new-model-selection-orchestration-system-that-beats-claude-code-fo-m63q8tcsg",
+      "summary": "GitHub's new Copilot Fusion picks the best model for each coding task, routing work across models from Anthropic, OpenAI and others. It ranked first on the Artificial Analysis Coding Agent Index with a score of 60, one point ahead of the runner-up. GitHub claims the Max version cuts API costs by 72%, though that's GitHub's own number.",
+      "takeaway": "You don't have to build the best model to win. 'We pick the best one for you' is a strong message when buyers are overwhelmed by choices."
+    },
+    {
+      "headline": "Ora raises $75 million to make websites easy for AI agents to use",
+      "date": "Dec 4",
+      "tag": "Funding",
+      "source": "https://thetopvoices.com/news/ora-raises-75m-agentic-web-infrastructure",
+      "summary": "Ora, based in San Francisco and Tel Aviv, raised $75 million across a seed round co-led by Sequoia and Index and a Series A led by Bessemer. It helps companies build 'agent experience' so AI assistants can book, buy and request service on their sites. Ora says over 200,000 companies use its free tool that scores how agent-ready a website is.",
+      "takeaway": "A free scoring tool that tells you how you rank is classic lead generation. Show people a gap, then sell them the fix."
+    },
+    {
+      "headline": "Wiz moves from finding cloud problems to fixing them",
+      "date": "Dec 4",
+      "tag": "Launch",
+      "source": "https://www.wiz.io/blog/wiz-cloud-remediation-and-response-generally-available",
+      "summary": "Wiz made its Cloud Remediation and Response feature generally available across all major clouds. It can take actions like isolating a hacked server or shutting off public access to a database, with optional human approval. Reversible actions take a snapshot first, so changes can be undone.",
+      "takeaway": "Same theme as Aikido yesterday: security buyers want problems fixed, not just flagged. Built-in 'undo' is the trust-builder that gets nervous teams to say yes."
+    },
+    {
+      "headline": "DoorDash says hackers used AI tools to get at user data",
+      "date": "Dec 3",
+      "tag": "Security",
+      "source": "https://bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack",
+      "summary": "DoorDash disclosed that attackers used automated AI tools to exploit a vulnerability and access mostly contact info like names, emails, phone numbers and delivery addresses. Passwords, bank details and card data weren't exposed. It hasn't said how many people were affected.",
+      "takeaway": "'AI-powered attacks' just became a real headline, not a hypothetical. Expect every security vendor's messaging to lean on it next week, and look for who does it without fearmongering."
+    },
+    {
+      "headline": "Salesforce releases a free voice model that can update your CRM when you talk",
+      "date": "Dec 3",
+      "tag": "Launch",
+      "source": "https://huggingface.co/blog/salesforce-sovereign-intelligence/sov-omni-1-mini",
+      "summary": "Salesforce released SOV-Omni-1-Mini, an open-weight model that listens to spoken requests and either answers in text or takes actions, like updating a CRM record. It's free to download on Hugging Face. For now it only works in English and can't handle being interrupted.",
+      "takeaway": "Giving away a model builds developer goodwill and shows off expertise. The real sale is still the CRM it's designed to update."
+    },
+    {
+      "headline": "Google Meet now makes AI-narrated video recaps of your meetings",
+      "date": "Dec 4",
+      "tag": "Launch",
+      "source": "https://workspaceupdates.googleblog.com/2026/12/catch-up-on-missed-meetings-with-video-recaps-in-Google-Meet.html",
+      "summary": "Google Meet can now create short narrated video recaps that combine meeting notes with the recording, using Google Vids. It's rolling out to many paid Workspace plans for English meetings. Recaps are on by default when recording and note-taking are both on.",
+      "takeaway": "Turning features on by default is how big platforms drive adoption. It also quietly introduces people to a second product, here Google Vids."
+    },
+    {
+      "headline": "New US law makes data centers pay for their own power",
+      "date": "Dec 3",
+      "tag": "Policy",
+      "source": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-trump-signs-bipartisan-american-affordability-and-jobs-act-into-law/",
+      "summary": "President Trump signed the bipartisan American Affordability and Jobs Act, which requires data center developers to pay for the power generation and transmission they need. It also speeds up permits for energy and infrastructure projects. Critics say a protection for residents in neighboring states was removed.",
+      "takeaway": "AI's costs don't stay inside tech. Energy bills and local politics now shape where and how fast the cloud can grow, which eventually shows up in AI pricing."
+    }
+  ],
+  "sources": [
+    {"name": "Tech Funding News (citing Bloomberg)", "url": "https://techfundingnews.com/databricks-in-talks-to-raise-up-to-3b-led-by-tpg-at-232b-pre-money-valuation-report/"},
+    {"name": "PR Newswire (Tractian)", "url": "https://www.prnewswire.com/news-releases/tractian-connects-multimodal-asset-health-monitoring-to-the-cmms-and-eam-systems-teams-already-use-302957342.html"},
+    {"name": "OpenAI", "url": "https://openai.com/index/expanding-ai-access-california-government"},
+    {"name": "daily.dev (The New Stack)", "url": "https://daily.dev/posts/github-debuts-copilot-fusion-a-new-model-selection-orchestration-system-that-beats-claude-code-fo-m63q8tcsg"},
+    {"name": "The Top Voices", "url": "https://thetopvoices.com/news/ora-raises-75m-agentic-web-infrastructure"},
+    {"name": "Wiz", "url": "https://www.wiz.io/blog/wiz-cloud-remediation-and-response-generally-available"},
+    {"name": "BleepingComputer", "url": "https://bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack"},
+    {"name": "Hugging Face (Salesforce)", "url": "https://huggingface.co/blog/salesforce-sovereign-intelligence/sov-omni-1-mini"},
+    {"name": "Google Workspace Updates", "url": "https://workspaceupdates.googleblog.com/2026/12/catch-up-on-missed-meetings-with-video-recaps-in-Google-Meet.html"},
+    {"name": "The White House", "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-trump-signs-bipartisan-american-affordability-and-jobs-act-into-law/"},
+    {"name": "AI.info Daily", "url": "https://ai.info/daily/2026-12-05"}
+  ]
+}
