@@ -1,0 +1,106 @@
+{
+  "date": "2026-12-07",
+  "quote": {
+    "text": "No business plan survives first contact with customers.",
+    "who": "Steve Blank, serial entrepreneur and author of The Four Steps to the Epiphany"
+  },
+  "term": {
+    "name": "Attribution",
+    "def": "Figuring out which ads, searches or touchpoints actually led someone to buy. It's how marketers decide what's working and where the next dollar goes."
+  },
+  "stories": [
+    {
+      "headline": "OpenAI and Anthropic team up to rush a fix for the internet's encryption",
+      "date": "Dec 6",
+      "tag": "Security",
+      "source": "https://finance.yahoo.com/technology/ai/articles/severe-encryption-risks-spur-rare-040007296.html",
+      "summary": "In a rare joint statement, OpenAI and Anthropic said their researchers found weaknesses in internet cryptography and plan to roll out stronger encryption within seven months, years ahead of their old timeline, Bloomberg reports. Reuters reported the NSA is weighing security clearances for some AI crypto research. Bitcoin fell nearly 30% over four days before steadying.",
+      "takeaway": "When rivals speak with one voice, the market listens. Expect 'quantum-safe' and 'post-quantum ready' to show up on a lot of security vendors' homepages very soon."
+    },
+    {
+      "headline": "ServiceNow's CEO says AI saved it from hiring about 9,500 people this year",
+      "date": "Dec 3",
+      "tag": "Strategy",
+      "source": "https://www.itpro.com/artificial-intelligence/agentic-ai/ai-let-servicenow-reduce-headcount-but-ceo-still-wants-a-kill-switch",
+      "summary": "Bill McDermott said ServiceNow kept headcount flat while revenue grew, and would otherwise have added about 6,000 hires plus 3,500 from acquisitions. He claimed about a 'billion in value' saved and predicted the average Fortune 500 company will have 2.5 AI agents per employee within about two years. He also wants a kill switch for agents that break the rules.",
+      "takeaway": "The CEO is the best case study. 'We did it ourselves' is far more convincing to buyers than any slide about what AI could do."
+    },
+    {
+      "headline": "Kora Security raises $20 million and charges per security job, not per seat",
+      "date": "Dec 7",
+      "tag": "Pricing",
+      "source": "https://unite.ai/kora-security-raises-20m-to-bring-applied-ai-to-security-teams",
+      "summary": "Kora builds managed AI agents for security chores like access reviews, phishing triage and fixing vulnerabilities. Team8 and others led the round, with backing from the CEOs of Palo Alto Networks, Wiz and Cyera. Instead of hours or licenses, Kora charges a predictable yearly price per security process and says it takes on the build risk.",
+      "takeaway": "'We price the job, not the software' is easy for a buyer to say yes to, because the budget line maps straight to a problem they already have."
+    },
+    {
+      "headline": "The New York Times is buying Letterboxd for $330 million",
+      "date": "Dec 7",
+      "tag": "Acquisition",
+      "source": "https://thewrap.com/media-platforms/journalism/new-york-times-letterboxd-acquisition-330-million",
+      "summary": "The Times is paying $330 million in cash for Letterboxd, the social app where about 35 million members log and review films. It wants to grow digital advertising beyond news, and Letterboxd will stay free. The deal should close in early 2027.",
+      "takeaway": "Buying a loyal, engaged community is a shortcut to a new audience. In marketing, attention that people give freely every week is the asset."
+    },
+    {
+      "headline": "Saviynt gives AI agents an ID check that traces back to a human",
+      "date": "Dec 7",
+      "tag": "Launch",
+      "source": "https://wisevoter.com/world/us/2026/12/07/saviynt-agent-identity-authority-ai-agents",
+      "summary": "Identity company Saviynt made Agent Identity Authority generally available. It gives each AI agent a verifiable identity tied to the person or system that authorized it, even as tasks hop between agents. A new Identity Trust Center scores agent risk across six areas, including cost and compliance.",
+      "takeaway": "'Every AI agent is acting on someone's authority' is a crisp one-line message. Agent identity is now a crowded category (Salesforce, Okta, Saviynt), so the sharpest line wins."
+    },
+    {
+      "headline": "Advertisers say AI chatbots are breaking their tracking",
+      "date": "Dec 3",
+      "tag": "Marketing",
+      "source": "https://www.prnewswire.com/news-releases/ai-is-disrupting-the-path-to-purchase-39-of-advertisers-report-losing-search-query-data-the-largest-signal-loss-new-iab-research-finds-302956113.html",
+      "summary": "An IAB survey of 350 US ad decision makers found 78% see at least some disruption in tracking how people get to a purchase because of AI chat discovery. 39% have lost search query data, the biggest gap. Still, 65% call AI discovery an opportunity, and only 7% call it a major disruption.",
+      "takeaway": "If buyers research inside a chatbot, your dashboards miss part of the story. Asking 'how did you hear about us?' is suddenly a lot more valuable."
+    },
+    {
+      "headline": "UiPath nears $2 billion in recurring revenue and tries per-document pricing",
+      "date": "Dec 3",
+      "tag": "Earnings",
+      "source": "https://thenextweb.com/news/uipath-q3-fy27-arr-2-billion-results",
+      "summary": "Automation company UiPath grew revenue 12% to $461 million and reached $1.998 billion in annual recurring revenue. It launched Cartographer, which maps how a company's processes actually run, and added AI agents to its testing product. New source-to-pay agents are priced per document.",
+      "takeaway": "Pricing per document ties the bill to work the buyer can count, which makes the ROI math easy to put on a slide."
+    },
+    {
+      "headline": "Genesys Cloud hits $3 billion ARR, and AI is now a quarter of new deals",
+      "date": "Dec 3",
+      "tag": "Earnings",
+      "source": "https://cxtoday.com/in-brief/genesys-cloud-hits-3bn-arr-as-ai-nears-a-quarter-of-new-business",
+      "summary": "Contact center software maker Genesys said Genesys Cloud reached $3 billion in annual recurring revenue, up more than 25%. AI revenue passed $500 million and grew more than 50%. Its Agent Copilot gave 450 million real-time tips to call center reps in the quarter.",
+      "takeaway": "Usage stats like '450 million recommendations' prove people actually use the AI, which is much stronger than just saying you have it."
+    },
+    {
+      "headline": "Apple might build a whole App Store just for AI agents",
+      "date": "Dec 6",
+      "tag": "Rumor",
+      "source": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+      "summary": "Bloomberg's Mark Gurman reports Apple is turning Siri into a more agentic assistant that works with third-party services. Earlier talk was that those add-ons would get their own App Store section, and the newer report suggests Apple may go further. Nothing is announced yet.",
+      "takeaway": "Whoever owns the store owns the distribution. If agents get their own marketplace, 'how do we get listed?' becomes a go-to-market question for every app company."
+    },
+    {
+      "headline": "Rocket Software brings AI agents to old-school mainframes",
+      "date": "Dec 7",
+      "tag": "Launch",
+      "source": "https://www.blocksandfiles.com/ai-ml/2026/12/07/rocket-sw-launches-upgraded-agentic-ai-mainframe-system-data-access/5314977",
+      "summary": "Rocket launched EVA.Next, which uses AI agents to investigate mainframe problems and recommend fixes, with humans approving any action. Data stays on the mainframe, and it plugs into ServiceNow, Jira, GitHub and Teams. Rocket says it was shaped by over 500 hours of meetings with Fortune 500 companies.",
+      "takeaway": "'Shaped by 500 hours with Fortune 500 teams' is a smart proof point. Showing you listened before you built earns trust with cautious enterprise buyers."
+    }
+  ],
+  "sources": [
+    {"name": "Bloomberg via Yahoo Finance", "url": "https://finance.yahoo.com/technology/ai/articles/severe-encryption-risks-spur-rare-040007296.html"},
+    {"name": "ITPro", "url": "https://www.itpro.com/artificial-intelligence/agentic-ai/ai-let-servicenow-reduce-headcount-but-ceo-still-wants-a-kill-switch"},
+    {"name": "Unite.AI", "url": "https://unite.ai/kora-security-raises-20m-to-bring-applied-ai-to-security-teams"},
+    {"name": "TheWrap", "url": "https://thewrap.com/media-platforms/journalism/new-york-times-letterboxd-acquisition-330-million"},
+    {"name": "Wisevoter", "url": "https://wisevoter.com/world/us/2026/12/07/saviynt-agent-identity-authority-ai-agents"},
+    {"name": "PR Newswire (IAB)", "url": "https://www.prnewswire.com/news-releases/ai-is-disrupting-the-path-to-purchase-39-of-advertisers-report-losing-search-query-data-the-largest-signal-loss-new-iab-research-finds-302956113.html"},
+    {"name": "The Next Web", "url": "https://thenextweb.com/news/uipath-q3-fy27-arr-2-billion-results"},
+    {"name": "CX Today", "url": "https://cxtoday.com/in-brief/genesys-cloud-hits-3bn-arr-as-ai-nears-a-quarter-of-new-business"},
+    {"name": "The Verge", "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store"},
+    {"name": "Blocks & Files", "url": "https://www.blocksandfiles.com/ai-ml/2026/12/07/rocket-sw-launches-upgraded-agentic-ai-mainframe-system-data-access/5314977"},
+    {"name": "The CODEW Enterprise Software Watch", "url": "https://www.thecodew.com/2026/12/enterprise-software-watch-december-7.html"}
+  ]
+}
