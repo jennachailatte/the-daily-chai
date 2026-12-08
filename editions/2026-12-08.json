@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-08",
+  "quote": {
+    "text": "Take care of the people, the products, and the profits, in that order.",
+    "who": "Ben Horowitz, co-founder of Andreessen Horowitz (The Hard Thing About Hard Things, 2014)"
+  },
+  "term": {
+    "name": "Generative search",
+    "def": "Search where an AI writes the answer for you instead of just listing links. Think Google's AI Overviews or asking ChatGPT. Brands now have to work to show up inside that answer."
+  },
+  "stories": [
+    {
+      "headline": "Securonix is buying Webroot, Carbonite and more from OpenText for $800 million",
+      "date": "Dec 7",
+      "tag": "Acquisition",
+      "source": "https://finance.yahoo.com/technology/ai/articles/securonix-acquire-opentext-cybersecurity-small-140000622.html",
+      "summary": "Security company Securonix agreed to buy OpenText's small business and consumer security unit, which includes Webroot, Carbonite, Zix and BrightCloud, for an $800 million base price. The plan is to pair Securonix's AI-driven security operations with OpenText's endpoint, email and backup tools. The deal should close in the first half of 2027.",
+      "takeaway": "Buying well-known brands is a fast way into a new market. Securonix suddenly has a route to small businesses and consumers, not just big enterprises."
+    },
+    {
+      "headline": "AI search ads are set to more than double next year, WPP Media says",
+      "date": "Dec 7",
+      "tag": "Marketing",
+      "source": "https://www.wppmedia.com/is/news/report-this-year-next-year-end-of-year-2026",
+      "summary": "WPP Media raised its 2026 global ad growth forecast to 11%, up from 8.9%, and now expects 8.5% growth in 2027. Ads in generative search are projected to jump from $9.8 billion this year to $22.9 billion in 2027, and pass $120 billion by 2030. Commerce and retail media are expected to grow 11.9% to $201.3 billion.",
+      "takeaway": "The money follows the eyeballs. If buyers ask AI instead of scrolling links, marketers need a plan for showing up inside those answers."
+    },
+    {
+      "headline": "15% of Americans now get news from AI chatbots, up from 9% last year",
+      "date": "Dec 7",
+      "tag": "Research",
+      "source": "https://www.pewresearch.org/short-reads/2026/12/07/the-share-of-americans-who-get-news-from-ai-chatbots-has-ticked-up-since-2025/",
+      "summary": "A Pew survey of 5,166 US adults found 15% get news from AI chatbots at least sometimes, up from 9% in 2025. Of those users, 57% say they at least sometimes see news they think is inaccurate. Search is still the top source, with 70% getting news from Google and other search engines.",
+      "takeaway": "Chatbots are growing fast but trust is shaky. Content that's clearly sourced and easy to fact-check has an edge when AI is the middleman."
+    },
+    {
+      "headline": "Viktor raises $100 million at a $2 billion valuation for its AI coworker",
+      "date": "Dec 8",
+      "tag": "Funding",
+      "source": "https://techstartups.com/2026/12/08/startup-funding-news-today-december-8-2026-viktor-navi-georgiamune-kora-security-nox-metals-rayneo-more/",
+      "summary": "Warsaw-based Viktor raised a $100 million Series B led by DST Global, just months after a $75 million Series A in May. Its shared AI assistant plugs into a company's existing tools and does work across marketing, engineering and operations. It's also launching Viktor Jobs for longer-running assignments.",
+      "takeaway": "'Works inside the tools you already use' removes the biggest objection to new software: nobody has to learn another app."
+    },
+    {
+      "headline": "DatologyAI hits a $1 billion valuation helping companies build their own models",
+      "date": "Dec 7",
+      "tag": "Funding",
+      "source": "https://www.investing.com/news/stock-market-news/ai-data-startup-datology-raises-100-million-at-1-billion-valuation-5070305",
+      "summary": "DatologyAI raised $100 million co-led by Bain Capital Ventures and NEA. It curates and creates training data inside a customer's own cloud, so companies can build models they control instead of leaning on OpenAI or Anthropic. Customers include Thomson Reuters and two unnamed 'Magnificent Seven' tech giants.",
+      "takeaway": "'You keep control' is a powerful pitch for big companies that are nervous about handing their data and future to one AI vendor."
+    },
+    {
+      "headline": "An AI agent took over a test company network in under 12 minutes",
+      "date": "Dec 7",
+      "tag": "Security",
+      "source": "https://www.silverfort.com/the-ai-attack-lab-report/",
+      "summary": "Identity security firm Silverfort ran an AI agent through more than 200 attack runs in a lab built to look like a real company. Working on its own, the agent took full control in a median of 11 minutes 38 seconds, and with a human-written plan it took about 4 minutes 40 seconds. A successful run cost under $20.",
+      "takeaway": "Original research with a jaw-dropping number is great marketing. 'Under 12 minutes for under $20' makes the problem impossible to ignore, and Silverfort sells the fix."
+    },
+    {
+      "headline": "Guidewire launches AI agents that take insurance claims in 35 languages",
+      "date": "Dec 7",
+      "tag": "Launch",
+      "source": "https://docs.guidewire.com/cloud/revelstoke/whatsnew/topics/guidewire-concierge.html",
+      "summary": "Insurance software maker Guidewire introduced Concierge, AI agents that let policyholders report car and home claims by voice or chat. They verify the caller, check for existing claims and file the claim in the same conversation, and people can switch to a human at any time. It's in restricted availability for now.",
+      "takeaway": "Industry-specific AI that plugs into the system customers already run is easier to sell than a general chatbot. Guidewire is selling to a crowd it already knows."
+    },
+    {
+      "headline": "Clarivate pipes its patent and trademark data straight into Harvey",
+      "date": "Dec 7",
+      "tag": "Partnership",
+      "source": "https://www.prnewswire.com/news-releases/clarivates-ipone-connects-derwent-patent-compumark-trademark-and-darts-ip-litigation-to-harvey-302958529.html",
+      "summary": "Clarivate made its Derwent patent, CompuMark trademark and Darts-ip litigation data available inside Harvey, the legal AI tool, so lawyers can ask questions in plain English. The connection uses MCP, an open standard for linking AI tools to data. Clarivate connected the same data to Claude in November.",
+      "takeaway": "Data companies are now marketing where AI users already are. Being a plug-in inside the popular AI tools is the new shelf space."
+    },
+    {
+      "headline": "Crystil raises $6 million to show companies where their AI money goes",
+      "date": "Dec 8",
+      "tag": "Funding",
+      "source": "https://www.cfodive.com/news/ai-cost-management-startup-crystil-raises-6m/876647/",
+      "summary": "Austin startup Crystil raised a $6 million seed round led by Moonshots Capital, with G2's CEO among the angels. It tracks AI spending by customer, team, workflow or model, and can block prompts with restricted data before they reach an AI model. The money goes toward go-to-market and compliance features.",
+      "takeaway": "Every hot spending trend creates a second market for tools that control the spending. Finance teams are the buyer here, so the pitch is about budgets, not tech."
+    },
+    {
+      "headline": "QIZ Security raises $19 million to help companies swap out old encryption",
+      "date": "Dec 8",
+      "tag": "Funding",
+      "source": "https://techstartups.com/2026/12/08/startup-funding-news-today-december-8-2026-viktor-navi-georgiamune-kora-security-nox-metals-rayneo-more/",
+      "summary": "QIZ Security raised a $19 million Series A led by Team8, bringing its total to $36 million after a $17 million seed in July. Its software finds all the encryption a company uses so it can move to stronger algorithms. It says it supports migrations at more than 25 enterprises.",
+      "takeaway": "Timing is marketing. A week after big headlines about encryption risks, 'we help you upgrade' lands with buyers who suddenly care."
+    }
+  ],
+  "sources": [
+    {"name": "Business Wire via Yahoo Finance", "url": "https://finance.yahoo.com/technology/ai/articles/securonix-acquire-opentext-cybersecurity-small-140000622.html"},
+    {"name": "WPP Media", "url": "https://www.wppmedia.com/is/news/report-this-year-next-year-end-of-year-2026"},
+    {"name": "Pew Research Center", "url": "https://www.pewresearch.org/short-reads/2026/12/07/the-share-of-americans-who-get-news-from-ai-chatbots-has-ticked-up-since-2025/"},
+    {"name": "Tech Startups", "url": "https://techstartups.com/2026/12/08/startup-funding-news-today-december-8-2026-viktor-navi-georgiamune-kora-security-nox-metals-rayneo-more/"},
+    {"name": "Reuters via Investing.com", "url": "https://www.investing.com/news/stock-market-news/ai-data-startup-datology-raises-100-million-at-1-billion-valuation-5070305"},
+    {"name": "Silverfort", "url": "https://www.silverfort.com/the-ai-attack-lab-report/"},
+    {"name": "Guidewire", "url": "https://docs.guidewire.com/cloud/revelstoke/whatsnew/topics/guidewire-concierge.html"},
+    {"name": "PR Newswire (Clarivate)", "url": "https://www.prnewswire.com/news-releases/clarivates-ipone-connects-derwent-patent-compumark-trademark-and-darts-ip-litigation-to-harvey-302958529.html"},
+    {"name": "CFO Dive", "url": "https://www.cfodive.com/news/ai-cost-management-startup-crystil-raises-6m/876647/"},
+    {"name": "AI.info", "url": "https://ai.info/daily/2026-12-08"}
+  ]
+}
