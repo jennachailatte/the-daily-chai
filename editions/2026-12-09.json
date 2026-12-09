@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-09",
+  "quote": {
+    "text": "Build something 100 people love, not something 1 million people kind of like.",
+    "who": "Brian Chesky, co-founder and CEO of Airbnb (Masters of Scale podcast, 2017)"
+  },
+  "term": {
+    "name": "Model-agnostic",
+    "def": "A product that isn't tied to one AI model. It can swap between Gemini, Claude, GPT and others, picking whichever fits the job best. Buyers love it because they aren't locked in."
+  },
+  "stories": [
+    {
+      "headline": "Google's Gemini agent will now run on OpenAI and Anthropic models too",
+      "date": "Dec 9",
+      "tag": "Platform",
+      "source": "https://wisevoter.com/world/us/2026/12/09/google-gemini-agent-openai-anthropic-models",
+      "summary": "Google is letting its Gemini work agent pick models from rivals OpenAI and Anthropic, not just its own Gemini, Axios reports. OpenAI models are set to arrive in preview on Dec. 16, and Google is also launching small task-specific 'minis'. Businesses can pay as they go or buy subscriptions with pooled AI usage and team limits.",
+      "takeaway": "Even Google is selling the agent, not the model. When the tech underneath becomes interchangeable, the product experience and the workflow become the thing you market."
+    },
+    {
+      "headline": "LiteLLM raises $24.7 million after its open-source AI gateway hits $25 million ARR",
+      "date": "Dec 8",
+      "tag": "Funding",
+      "source": "https://www.prnewswire.com/news-releases/litellm-raises-24-7m-led-by-kleiner-perkins-to-become-the-control-layer-for-enterprise-ai-302960566.html",
+      "summary": "LiteLLM gives companies one switchboard for 140+ AI providers, so they can set budgets, control which teams use which models, and fail over when a provider goes down. Kleiner Perkins led the round. The company says it passed $25 million in annual recurring revenue, up 6x in a year, with 60,000+ GitHub stars and customers like Okta, NVIDIA and Pfizer.",
+      "takeaway": "Open source can be a killer top of funnel. Give developers the free tool, then sell the controls and budgets that the finance and security teams need."
+    },
+    {
+      "headline": "Navan grows 40% and books its first-ever operating profit",
+      "date": "Dec 8",
+      "tag": "Earnings",
+      "source": "https://www.gurufocus.com/news/9246262/navan-navn-posts-q3-fy2027-revenue-of-273m-and-first-gaap-operating-profit",
+      "summary": "The business travel and expense company reported $273.5 million in quarterly revenue, up 40% from last year, and its first positive GAAP operating income. Gross bookings rose 46% to $3.8 billion, and it added six S&P 500 customers. Navan raised its full-year revenue forecast to $963-965 million, and shares jumped about 15% after hours.",
+      "takeaway": "Growth plus profit is the combo Wall Street wants right now. Name-dropping big new logos like S&P 500 customers is proof that sells the next deal."
+    },
+    {
+      "headline": "Brain Co. raises $150 million at a $1 billion valuation to make companies 'AI-first'",
+      "date": "Dec 8",
+      "tag": "Funding",
+      "source": "https://brain.co/blog/brain-co-raises-150-million-series-b",
+      "summary": "Kleiner Perkins led the Series B for the two-year-old startup, with Bezos Expeditions and others joining. Brain Co. starts with one workflow, like insurance claims, underwriting or government permitting, and gets AI agents into production in weeks. It sells to insurers, banks, real estate firms and state and local governments.",
+      "takeaway": "'Start with one workflow' is a smart land-and-expand pitch. A small, specific first win is easier to buy than a giant AI transformation."
+    },
+    {
+      "headline": "SailPoint jumps 11% after hitting its AI revenue goal early",
+      "date": "Dec 8",
+      "tag": "Earnings",
+      "source": "https://247wallst.com/investing/etf/2026/12/08/sailpoint-jumps-11-after-hitting-its-ai-revenue-target-early-and-bug-holders-own-a-piece-of-it/",
+      "summary": "The identity security company said its AI-driven recurring revenue passed $120 million, up from $70 million a quarter earlier and ahead of its $100 million year-end target. Total subscription ARR rose 24% to $1.30 billion. The stock rose about 11% and lifted other cybersecurity names with it.",
+      "takeaway": "Setting a public AI revenue target, then beating it, turns a buzzword into a believable story. Investors and buyers trust numbers over hype."
+    },
+    {
+      "headline": "Zeta Global closes its Tealium deal, adding about $170 million in revenue",
+      "date": "Dec 8",
+      "tag": "Acquisition",
+      "source": "https://www.sec.gov/Archives/edgar/data/0001851003/000119312526491004/zeta-ex99_1.htm",
+      "summary": "Marketing tech company Zeta finished buying Tealium, which helps businesses collect customer data in real time and manage identity and consent. Tealium brings about $170 million in mostly recurring revenue. Zeta's CEO said the deal meets all five of its acquisition criteria.",
+      "takeaway": "Clean, consented customer data is the fuel for AI marketing. Martech players are racing to own that data layer, not just the campaigns on top."
+    },
+    {
+      "headline": "Formal raises $35 million to keep AI agents on a short leash",
+      "date": "Dec 8",
+      "tag": "Security",
+      "source": "https://www.prnewswire.com/news-releases/formal-raises-35-million-series-a-led-by-a16z-to-secure-ai-agents-access-to-enterprise-data-302960681.html",
+      "summary": "Andreessen Horowitz led the Series A for Formal, which controls what AI agents and people can access, down to specific records and fields. It can also mask sensitive data and spot AI tools employees are using without approval. Customers include Cursor, Notion, Asana and Mercury.",
+      "takeaway": "Every new AI capability creates a new worry, and every worry is a market. 'Let your team use AI safely' is a message security buyers can say yes to."
+    },
+    {
+      "headline": "Sonera lands $126 million to keep sales calls and texts out of legal trouble",
+      "date": "Dec 7",
+      "tag": "Funding",
+      "source": "https://www.businesswire.com/news/home/20261207307380/en/Sonera-Raises-%24126-Million-from-Silversmith-to-Lead-Compliant-Outbound-Engagement-in-the-AI-Era",
+      "summary": "Growth investor Silversmith put $126 million into Sonera, which checks phone numbers and consent against Do Not Call lists and makes sure calls aren't labeled spam. It screens about 4.5 billion numbers a month for 1,800+ customers, including Dish and Dialpad. Former Databricks and Salesforce exec Chris Hecht is the new CEO.",
+      "takeaway": "As AI makes outreach cheap, getting it delivered and staying compliant gets valuable. Reaching the inbox or phone is half the battle in go-to-market."
+    },
+    {
+      "headline": "Data giant LSEG leads a $52 million round in AI research startup Reflexivity",
+      "date": "Dec 8",
+      "tag": "Funding",
+      "source": "https://www.globenewswire.com/news-release/2026/12/08/3416937/0/en/reflexivity-raises-52-million-series-c-led-by-lseg.html",
+      "summary": "Reflexivity builds an AI analyst called Alfred that helps hedge funds, banks and asset managers research markets. The London Stock Exchange Group led the Series C, building on an existing partnership. Its customers manage more than $325 billion in combined assets.",
+      "takeaway": "When a big industry player invests, it's a vote of confidence and often a distribution partner. Strategic investors can open doors cold emails can't."
+    },
+    {
+      "headline": "Cohere's new speech-to-text model is small enough to run on your laptop",
+      "date": "Dec 7",
+      "tag": "AI",
+      "source": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+      "summary": "Cohere released Transcribe 2, an open model it says tops Hugging Face's open speech-recognition leaderboard and beats ElevenLabs' closed Scribe v3. A new Nano version has 450 million parameters and can run on consumer devices. New features include word-level timestamps and automatic language detection.",
+      "takeaway": "Benchmarks are marketing ammo. Claiming 'beats a named rival' gives buyers a quick reason to try you, as long as you can back it up."
+    }
+  ],
+  "sources": [
+    {"name": "Wise Voter (Axios report)", "url": "https://wisevoter.com/world/us/2026/12/09/google-gemini-agent-openai-anthropic-models"},
+    {"name": "PR Newswire: LiteLLM", "url": "https://www.prnewswire.com/news-releases/litellm-raises-24-7m-led-by-kleiner-perkins-to-become-the-control-layer-for-enterprise-ai-302960566.html"},
+    {"name": "GuruFocus: Navan", "url": "https://www.gurufocus.com/news/9246262/navan-navn-posts-q3-fy2027-revenue-of-273m-and-first-gaap-operating-profit"},
+    {"name": "Brain Co.", "url": "https://brain.co/blog/brain-co-raises-150-million-series-b"},
+    {"name": "24/7 Wall St.: SailPoint", "url": "https://247wallst.com/investing/etf/2026/12/08/sailpoint-jumps-11-after-hitting-its-ai-revenue-target-early-and-bug-holders-own-a-piece-of-it/"},
+    {"name": "Zeta Global (SEC filing)", "url": "https://www.sec.gov/Archives/edgar/data/0001851003/000119312526491004/zeta-ex99_1.htm"},
+    {"name": "PR Newswire: Formal", "url": "https://www.prnewswire.com/news-releases/formal-raises-35-million-series-a-led-by-a16z-to-secure-ai-agents-access-to-enterprise-data-302960681.html"},
+    {"name": "Business Wire: Sonera", "url": "https://www.businesswire.com/news/home/20261207307380/en/Sonera-Raises-%24126-Million-from-Silversmith-to-Lead-Compliant-Outbound-Engagement-in-the-AI-Era"},
+    {"name": "GlobeNewswire: Reflexivity", "url": "https://www.globenewswire.com/news-release/2026/12/08/3416937/0/en/reflexivity-raises-52-million-series-c-led-by-lseg.html"},
+    {"name": "TechCrunch: Cohere", "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/"}
+  ]
+}
