@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-10",
+  "quote": {
+    "text": "We are not in the coffee business serving people, we are in the people business serving coffee.",
+    "who": "Howard Schultz, former chairman and CEO of Starbucks (Pour Your Heart Into It, 1997)"
+  },
+  "term": {
+    "name": "Vendor lock-in",
+    "def": "When switching away from a product is so painful (your data, settings and habits are stuck in it) that customers stay even if they'd rather leave. Regulators hate it, and buyers increasingly ask how easy it is to leave before they sign."
+  },
+  "stories": [
+    {
+      "headline": "Adobe beats its numbers, but the stock slides on a slow-growth outlook",
+      "date": "Dec 9",
+      "tag": "Earnings",
+      "source": "https://ca.finance.yahoo.com/news/adobe-closes-fy26-record-revenue-210500304.html",
+      "summary": "Adobe posted record yearly revenue of $26.64 billion, up 12%, and its AI-first products more than tripled to over $450 million. But it only expects about 3% growth in recurring revenue next year and a roughly flat Creativity business, so shares fell about 6% after hours. Adobe says it's moving toward consumption-based, outcome-based and shorter-term plans, like week-to-week options for individuals.",
+      "takeaway": "Beating the quarter isn't enough if the story about next year is weak. Guidance is marketing too, and a cautious forecast can outshout a record."
+    },
+    {
+      "headline": "Exa raises $500 million to be the search engine for AI agents, not people",
+      "date": "Dec 9",
+      "tag": "Funding",
+      "source": "https://fortune.com/2026/12/09/exclusive-exa-search-engine-built-for-ai-agents-raises-500-million-series-d",
+      "summary": "Menlo Ventures led the Series D, valuing Exa at $7 billion, more than triple its value seven months ago. Exa built its own search index and models so AI agents can grab fast, high-quality data. It has 7,000+ customers, including AWS, Cognition, Vercel and Mercor.",
+      "takeaway": "'Google was built for humans, we're built for agents' is a crisp positioning line. Picking a brand-new kind of customer lets a startup avoid fighting the giant head on."
+    },
+    {
+      "headline": "Europe labels AWS and Microsoft Azure as cloud 'gatekeepers'",
+      "date": "Dec 8",
+      "tag": "Policy",
+      "source": "https://digital-strategy.ec.europa.eu/en/news/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act",
+      "summary": "The European Commission made AWS and Azure the first cloud services covered by its Digital Markets Act. Regulators said proprietary features make it hard for customers to switch providers, and that big AI spending makes that worse. Both companies have six months to comply with the new rules.",
+      "takeaway": "'Easy to leave' is becoming a selling point and a legal requirement. Smaller clouds can now market openness and portability as an advantage."
+    },
+    {
+      "headline": "Claude can now do your bookkeeping in QuickBooks, with you approving each change",
+      "date": "Dec 9",
+      "tag": "Partnership",
+      "source": "https://claude.com/resources/articles/intuit-quickbooks-in-claude",
+      "summary": "Intuit and Anthropic released a QuickBooks plugin that lets Claude categorize transactions, reconcile accounts and draft overdue-invoice reminders. Every change is shown for review before it's saved, and the books stay in QuickBooks. Anthropic says 85,000+ businesses already found the earlier connector on their own, with 80% coming back again.",
+      "takeaway": "For money stuff, trust is the feature. Leading with 'you approve every change' answers the buyer's biggest fear before they even ask."
+    },
+    {
+      "headline": "OpenAI, Microsoft, Nvidia and Notion promise your AI context can travel with you",
+      "date": "Dec 8",
+      "tag": "AI",
+      "source": "https://interoperable-context.org/letter",
+      "summary": "The four companies signed an 'Interoperable Context' letter pledging support for standards that let customers reuse instructions, skills and preferences across different AI agents. They formed a working group and pointed to existing standards like MCP and AGENTS.md. Private stuff like chat histories and memories can still stay inside each platform.",
+      "takeaway": "Promising 'no lock-in' is a way to win buyers who are scared of picking the wrong AI vendor. Openness can be a sales pitch, not just a principle."
+    },
+    {
+      "headline": "AI agents now burn 79% of the tokens on OpenRouter, up from 19% a year ago",
+      "date": "Dec 8",
+      "tag": "Data",
+      "source": "https://openrouter.ai/state-of-ai/2026",
+      "summary": "OpenRouter's State of AI report looked at 3.13 quadrillion tokens sent through its platform over the past year. Agent-like usage drove 79% of tokens in November, and the average price per token fell 84% this year. Open-weight models handled 78% of tokens in late November, though closed models still got most of the spending.",
+      "takeaway": "Your next big customer might be software, not a person. Pricing and docs that work for agents (cheap, predictable, cache-friendly) are becoming a growth lever."
+    },
+    {
+      "headline": "Cognition launches Devin Red Teaming and gives everyone one free hack attempt",
+      "date": "Dec 9",
+      "tag": "Security",
+      "source": "https://devin.ai/blog/red-teaming",
+      "summary": "Cognition made Devin Red Teaming generally available. Its AI agents attack a company's own live systems, find weak spots and suggest fixes. Each organization gets one free full test through January 2027, part of what Cognition calls more than $100 million in free scans.",
+      "takeaway": "A free first test is a classic 'show, don't tell' move. Finding a real problem in a prospect's own system makes a far better sales pitch than any slide."
+    },
+    {
+      "headline": "Hedge fund Millennium signs a multiyear deal for ChatGPT, Codex and OpenAI engineers",
+      "date": "Dec 8",
+      "tag": "Partnership",
+      "source": "https://openai.com/index/millennium-expands-openai-access",
+      "summary": "Investment firm Millennium is expanding its use of ChatGPT and Codex under a multiyear agreement. OpenAI's applied AI engineers will work with Millennium's teams to find where the tools can help most. OpenAI also name-checked other finance customers like JPMorgan Chase and Morgan Stanley.",
+      "takeaway": "Bundling people with the product (engineers who help you succeed) makes big deals stickier. Plus, a famous logo in a tough industry recruits the next one."
+    },
+    {
+      "headline": "Deel adds a $99-per-hire recruiting plan",
+      "date": "Dec 10",
+      "tag": "Pricing",
+      "source": "https://pricingsaas.com/companies/deel/diffs/2026D344",
+      "summary": "HR and payroll company Deel added a Talent plan 'starting at $99 per hire' to its pricing page. It includes specialist recruiters, a database of 1.5 million+ candidates and a 90-day replacement guarantee. Deel also added more contractor payment options, including stablecoins.",
+      "takeaway": "Charging per hire instead of per seat ties the price to the result the buyer wants. A guarantee on top lowers the risk of saying yes."
+    },
+    {
+      "headline": "AMD buys Robotec.ai to help robots practice in simulations",
+      "date": "Dec 7",
+      "tag": "Acquisition",
+      "source": "https://newsroom.amd.com/news/amd-deal-advances-physical-ai-robotics-simulation/",
+      "summary": "AMD bought Robotec.ai, which builds software that connects simulation tools for robots and self-driving vehicles, including digital twins and physics-based testing. Terms weren't disclosed. It's part of AMD's push into 'physical AI', meaning AI that runs machines in the real world.",
+      "takeaway": "Chipmakers buy software to make their hardware the easy choice. The tools developers use every day often decide which chip wins."
+    }
+  ],
+  "sources": [
+    {"name": "Yahoo Finance: Adobe", "url": "https://ca.finance.yahoo.com/news/adobe-closes-fy26-record-revenue-210500304.html"},
+    {"name": "Investing.com: Adobe earnings call", "url": "https://www.investing.com/news/transcripts/earnings-call-transcript-adobe-beats-q4-2026-estimates-but-stock-falls-93CH-5077800"},
+    {"name": "Fortune: Exa", "url": "https://fortune.com/2026/12/09/exclusive-exa-search-engine-built-for-ai-agents-raises-500-million-series-d"},
+    {"name": "European Commission: cloud gatekeepers", "url": "https://digital-strategy.ec.europa.eu/en/news/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act"},
+    {"name": "Anthropic: QuickBooks in Claude", "url": "https://claude.com/resources/articles/intuit-quickbooks-in-claude"},
+    {"name": "Interoperable Context letter", "url": "https://interoperable-context.org/letter"},
+    {"name": "OpenRouter: State of AI 2026", "url": "https://openrouter.ai/state-of-ai/2026"},
+    {"name": "Cognition: Devin Red Teaming", "url": "https://devin.ai/blog/red-teaming"},
+    {"name": "OpenAI: Millennium", "url": "https://openai.com/index/millennium-expands-openai-access"},
+    {"name": "PricingSaaS Pulse: Deel", "url": "https://pricingsaas.com/companies/deel/diffs/2026D344"},
+    {"name": "AMD newsroom: Robotec.ai", "url": "https://newsroom.amd.com/news/amd-deal-advances-physical-ai-robotics-simulation/"},
+    {"name": "AI.info daily roundup", "url": "https://ai.info/daily/2026-12-09"}
+  ]
+}
