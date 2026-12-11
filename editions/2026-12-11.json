@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-11",
+  "quote": {
+    "text": "Clients do not come first. Employees come first. If you take care of your employees, they will take care of the clients.",
+    "who": "Richard Branson, founder of Virgin Group"
+  },
+  "term": {
+    "name": "Shadow AI",
+    "def": "AI tools and agents that employees use at work without IT knowing or approving them. It's the new 'shadow IT', and a whole crop of startups now sell the flashlight that finds it."
+  },
+  "stories": [
+    {
+      "headline": "Broadcom's AI chip sales more than triple, and VMware software grows 28%",
+      "date": "Dec 9",
+      "tag": "Earnings",
+      "source": "https://stockanalysis.com/news/avgo-q4-fy2026-earnings-beat/",
+      "summary": "Broadcom's quarterly revenue nearly doubled to $35.44 billion, with AI chip sales up 245% to $22.3 billion. Its infrastructure software business, mostly VMware, grew 28% to $8.91 billion. It expects about $38.7 billion next quarter, above what analysts wanted, but the stock barely moved after hours.",
+      "takeaway": "Even a blowout quarter can get a shrug when everyone already expects big AI numbers. Expectations are part of the story you're competing with."
+    },
+    {
+      "headline": "Anthropic's Claude Duet, an agent that starts work without being asked, opens to everyone",
+      "date": "Dec 10",
+      "tag": "AI",
+      "source": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
+      "summary": "Claude Duet left research preview with no waitlist in 150+ countries on Pro, Max, Ultra and Team plans. It checks your email, calendar and other tools, then starts tasks on its own using its own cloud computer and browser. Anthropic says it now asks for check-ins about a third less often, and you can set standing rules for what it may do without asking.",
+      "takeaway": "Selling an agent is really selling trust in steps: start with 'it asks first', then let customers dial up how much it does on its own."
+    },
+    {
+      "headline": "Rogo raises $400 million as its AI for bankers passes $100 million in recurring revenue",
+      "date": "Dec 10",
+      "tag": "Funding",
+      "source": "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/",
+      "summary": "Rogo, which builds AI financial analysis tools for investment banks, raised a $400 million Series E at a $3.75 billion valuation, co-led by Bessemer and General Catalyst. That's up from a reported $2 billion in April. It says it has 500+ customers, including Lazard and Jefferies, and that its recurring revenue grew nearly 6x since January.",
+      "takeaway": "Going deep on one picky industry (bankers) can beat going broad. 'Built for your job' is a powerful message when the buyer is demanding."
+    },
+    {
+      "headline": "Databricks puts a price on its marketing data product: from $0.35 per unit",
+      "date": "Dec 9",
+      "tag": "Pricing",
+      "source": "https://pricingsaas.com/companies/databricks/diffs/2026D343",
+      "summary": "Databricks added CustomerLake, its AI-powered customer data platform (CDP), to its public pricing page, starting at $0.35 per DBU (its unit of computing). CustomerLake, first shown in June, lets AI agents build audiences and run campaigns on top of a company's own data. It's priced by usage instead of a classic software license.",
+      "takeaway": "A data giant walking into martech is a big deal for marketers. Watch how standalone CDPs reposition when the data platform they sit on starts competing with them."
+    },
+    {
+      "headline": "Conduct hits a $1.35 billion valuation by mapping old enterprise software before anyone codes",
+      "date": "Dec 10",
+      "tag": "Funding",
+      "source": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss",
+      "summary": "Conduct, started by three ex-Palantir employees, raised $100 million led by ICONIQ, less than six months after a $60 million Series A. It connects to systems like SAP, Oracle and Salesforce and uses AI to map how a business actually runs, which helps with upgrades. Customers include DHL, Rio Tinto and Daimler Truck.",
+      "takeaway": "'We do what the AI coding tools miss' is smart positioning. Defining yourself against a hot category borrows its attention without fighting it."
+    },
+    {
+      "headline": "Runlayer raises $90 million to keep an eye on every AI agent at work",
+      "date": "Dec 10",
+      "tag": "Funding",
+      "source": "https://finance.yahoo.com/technology/ai/articles/runlayer-control-layer-enterprise-ai-160000886.html",
+      "summary": "Runlayer, a 'control layer' for company AI, raised a $90 million Series B led by ICONIQ, its third round in 12 months. It shows companies which AI agents and tools are in use (including unapproved 'shadow AI'), blocks attacks and tracks cost and ROI. Backers include Satya Nadella, and customers include Klaviyo, Gusto and PagerDuty.",
+      "takeaway": "Every new tech wave creates a 'keep it safe and measured' product right behind it. The buyer there is IT and security, not the end user."
+    },
+    {
+      "headline": "Meta's business agent Muse now plugs into HubSpot, Adobe, Zendesk and more",
+      "date": "Dec 10",
+      "tag": "Partnership",
+      "source": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
+      "summary": "Meta added Adobe, Airtable, Gusto, Hootsuite, HubSpot, Xero and Zendesk to Muse, its AI agent for businesses. Meta promises that 'nothing publishes, sends, or spends without your approval.' Muse is free to start, and Meta will test it in Meta One professional plans from $14.99 a month.",
+      "takeaway": "Integrations are distribution. Each new 'works with' logo is a way into a crowd of customers who already live in that tool."
+    },
+    {
+      "headline": "Clay adds a $50 'Flex' plan between free and paid",
+      "date": "Dec 9",
+      "tag": "Pricing",
+      "source": "https://pricingsaas.com/companies/clay/diffs/2026D343",
+      "summary": "Sales data tool Clay added a Flex plan at $50 a month with 3,000 actions and 500 data credits. It sits between the Free plan and the Launch plan. PricingSaaS spotted the change on Clay's pricing page.",
+      "takeaway": "A small in-between plan makes the jump from free to paid feel less scary. The goal is to get that first credit card on file."
+    },
+    {
+      "headline": "OpenAI hires a new chief marketing officer from Uber",
+      "date": "Dec 10",
+      "tag": "People",
+      "source": "https://www.adweek.com/brand-marketing/openai-hires-uber-georgie-jeffreys-cmo/",
+      "summary": "OpenAI named Uber veteran Georgie Jeffreys as its CMO, Adweek reports. She'll report to Jill Hazelbaker, another longtime Uber executive who just joined OpenAI. Greg Brockman said closing 'the gap between what AI is capable of and what people are actually doing with it' is one of the company's biggest challenges.",
+      "takeaway": "Even the hottest AI company has an adoption problem, and that's a marketing job. Showing people what to actually do with a product is half the battle."
+    },
+    {
+      "headline": "Tacit Labs raises $48 million to make AI models better at drug development",
+      "date": "Dec 10",
+      "tag": "Funding",
+      "source": "https://fortune.com/2026/12/10/exclusive-tacit-labs-lands-48-million-series-a-led-by-a16z-and-sequoia/",
+      "summary": "Tacit Labs raised a $48 million Series A led by Sequoia and a16z. Instead of building its own AI models, it works with labs like OpenAI and Anthropic to make their models better at drug discovery tasks. Earlier this year it published a benchmark with OpenAI to measure how well AI handles that work.",
+      "takeaway": "Publishing a benchmark is a sneaky-good marketing move. If you define how 'good' gets measured, you become the expert everyone quotes."
+    }
+  ],
+  "sources": [
+    {"name": "StockAnalysis: Broadcom Q4", "url": "https://stockanalysis.com/news/avgo-q4-fy2026-earnings-beat/"},
+    {"name": "Anthropic: Claude Duet", "url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted"},
+    {"name": "TechCrunch: Rogo", "url": "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/"},
+    {"name": "PricingSaaS Pulse: Databricks", "url": "https://pricingsaas.com/companies/databricks/diffs/2026D343"},
+    {"name": "Databricks: CustomerLake launch", "url": "https://www.databricks.com/company/newsroom/press-releases/databricks-enters-marketing-industry-customerlake-agentic-customer"},
+    {"name": "TechCrunch: Conduct", "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss"},
+    {"name": "Yahoo Finance: Runlayer", "url": "https://finance.yahoo.com/technology/ai/articles/runlayer-control-layer-enterprise-ai-160000886.html"},
+    {"name": "TechCrunch: Meta Muse", "url": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/"},
+    {"name": "PricingSaaS Pulse: Clay", "url": "https://pricingsaas.com/companies/clay/diffs/2026D343"},
+    {"name": "Adweek: OpenAI CMO", "url": "https://www.adweek.com/brand-marketing/openai-hires-uber-georgie-jeffreys-cmo/"},
+    {"name": "Fortune: Tacit Labs", "url": "https://fortune.com/2026/12/10/exclusive-tacit-labs-lands-48-million-series-a-led-by-a16z-and-sequoia/"},
+    {"name": "Techmeme", "url": "https://www.techmeme.com/river"}
+  ]
+}
