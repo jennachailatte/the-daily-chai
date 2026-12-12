@@ -1,0 +1,106 @@
+{
+  "date": "2026-12-12",
+  "quote": {
+    "text": "Let everyone else call your idea crazy... just keep going. Don't stop. Don't even think about stopping until you get there, and don't give much thought to where 'there' is.",
+    "who": "Phil Knight, co-founder of Nike (Shoe Dog, 2016)"
+  },
+  "term": {
+    "name": "Generative engine optimization (GEO)",
+    "def": "Making your content easy for AI assistants like ChatGPT or Claude to find, trust and recommend. Think SEO, but the 'search engine' is now a chatbot answering a buyer's question."
+  },
+  "stories": [
+    {
+      "headline": "OpenAI launches GPT-6.3 Astra: same price, triple the usage",
+      "date": "Dec 11",
+      "tag": "AI",
+      "source": "https://fortune.com/2026/12/11/openai-launches-new-frontier-model-gpt-6-3-ceo-sam-altman-says-it-is-not/",
+      "summary": "OpenAI rolled out GPT-6.3 Astra in ChatGPT, Codex and its API. API prices stay at $8 per million input tokens and $40 per million output tokens, while Plus, Pro and Business users get three times as much included usage. Sam Altman admitted 'there was stuff people didn't like about 6.2' and called safety 'a commercial differentiator.'",
+      "takeaway": "Owning up to what customers disliked in the last version, then shipping more for the same price, is a launch story that builds trust fast."
+    },
+    {
+      "headline": "Nvidia will lease, not sell, its AI systems to overseas cloud providers",
+      "date": "Dec 10",
+      "tag": "Strategy",
+      "source": "https://axios.com/2026/12/10/nvidia-jensen-huang-congress-chip-diversion",
+      "summary": "Jensen Huang told a House intelligence committee hearing that Nvidia will stop selling chips through equipment makers to overseas regional cloud providers. Instead it will lease complete systems, keep ownership for their whole useful life, and track where each one is. Providers will have to tell Nvidia who their end users are.",
+      "takeaway": "Switching from 'sell it' to 'rent it' changes the whole relationship: you keep control, get recurring revenue, and can prove where your product ends up."
+    },
+    {
+      "headline": "ZoomInfo buys Lavender because nobody reads AI sales emails anymore",
+      "date": "Dec 10",
+      "tag": "Acquisition",
+      "source": "https://thenextweb.com/news/zoominfo-acquires-lavender-ai-sales-email",
+      "summary": "ZoomInfo bought Lavender, an AI coach trained on more than 2 billion emails to predict which ones get opened and answered, for an undisclosed sum. Lavender won't stay a separate product; its models will power ZoomInfo's sales platform and the data layer outside AI agents use. It's ZoomInfo's second AI agent deal in about ten weeks.",
+      "takeaway": "CEO Henry Schuck nailed the pitch in one line: 'Every agent can write an email. What matters is whether anyone reads it.' Sell the outcome, not the output."
+    },
+    {
+      "headline": "Curium raises $9 million to get brands recommended by AI chatbots",
+      "date": "Dec 9",
+      "tag": "Funding",
+      "source": "https://www.businesswire.com/news/home/20261209443834/en/Curium-Emerges-from-Stealth-with-%249M-from-General-Catalyst-and-Nexus-to-Help-Brands-Win-Buying-Decisions-Made-on-AI",
+      "summary": "Curium came out of stealth with a $9 million seed round led by General Catalyst. Its founders co-wrote the 2023 Princeton paper that coined 'generative engine optimization,' and the platform creates content meant to get brands named by ChatGPT, Google AI and Claude. It says it signed 20 enterprise customers in six months, including HelloFresh and NYSE.",
+      "takeaway": "If buyers ask a chatbot before they ever visit your site, being the brand the AI names first is the new top of the funnel."
+    },
+    {
+      "headline": "Attio gives every salesperson an always-on CRM agent",
+      "date": "Dec 9",
+      "tag": "AI",
+      "source": "https://www.globenewswire.com/news-release/2026/12/09/3418393/0/en/attio-launches-always-on-agents-to-keep-deals-moving-all-day.html",
+      "summary": "Attio launched 'always-on agents' that run in the background and react to new emails or finished calls by updating records, drafting replies and suggesting tasks. Everything goes to the person for approval first. Attio says its own team accepted over 10,000 agent updates with 90% accuracy; it's in early access for Attio Ultra customers.",
+      "takeaway": "'Suggest, then you approve' is a smart way to launch an agent: buyers get the time savings without feeling like they've handed over the keys."
+    },
+    {
+      "headline": "Optimizely tunes a Microsoft model for marketing and cuts costs about 15x",
+      "date": "Dec 9",
+      "tag": "AI",
+      "source": "https://www.prnewswire.com/news-releases/shaping-ai-for-marketing-optimizely-tunes-microsoft-ai-model-to-deliver-frontier-quality-at-15x-lower-cost-302962245.html",
+      "summary": "Optimizely fine-tuned a Microsoft AI model to power its agent that builds A/B test variations from plain-language requests. On Optimizely's own marketing benchmark it scored 68.4% versus 61.2% for GPT-6.1 Sol. The cost per task dropped from about $0.65 to just under $0.05.",
+      "takeaway": "'Every domain deserves its own model' is a strong position: a specialist that's cheaper and better at your one job beats a pricey generalist."
+    },
+    {
+      "headline": "Salesloft brings your deals and call notes right into ChatGPT",
+      "date": "Dec 8",
+      "tag": "Partnership",
+      "source": "https://www.salesloft.com/company/newsroom/salesloft-chatgpt-plugin-announcement",
+      "summary": "Salesloft upgraded its ChatGPT plugin with a side panel that shows deals, buying groups and past conversations next to ChatGPT's analysis. It runs on Salesloft's MCP server and needs ChatGPT Business or Enterprise. Next up is letting AI agents write back, like creating cadences and adding contacts.",
+      "takeaway": "When customers live in ChatGPT, showing up inside it beats asking them to open one more tab."
+    },
+    {
+      "headline": "Gojiberry raises $4 million after its AI sales agent sold itself to $5 million ARR",
+      "date": "Dec 9",
+      "tag": "Funding",
+      "source": "https://www.globenewswire.com/news-release/2026/12/09/3418166/0/en/gojiberry-raises-4m-after-using-its-own-ai-sales-agent-to-hit-5m-arr-and-4-000-customers-in-its-first-year.html",
+      "summary": "Paris-based Gojiberry, whose AI agent finds prospects through buying signals like website visits and job changes, raised a $4 million seed led by Y Combinator and Rebel Fund. It hit $5 million ARR and more than 4,000 customers in 12 months, about 55% of them in the US. It says it used its own agent to win those US customers.",
+      "takeaway": "Using your own product to grow is the best demo there is. 'We sold this with our tool' is proof no case study can match."
+    },
+    {
+      "headline": "AgentPhone raises $4.5 million to give AI agents their own phone numbers",
+      "date": "Dec 9",
+      "tag": "Funding",
+      "source": "https://mediasat.info/en/2026/12/11/agentphone-raises-4-5m-as-it-gives-ai-agents-phone-numbers/",
+      "summary": "AgentPhone lets AI agents make calls and send texts over SMS, RCS, iMessage and WhatsApp. It raised a $4.5 million seed from investors including Robinhood Ventures and Y Combinator. It has about 7,500 customers, roughly a quarter of them paying, and charges by messages and call minutes.",
+      "takeaway": "Your next customer might be an AI agent, not a person. Pricing per message or minute fits buyers whose usage is all over the place."
+    },
+    {
+      "headline": "Survey: 90% of software buyers renegotiated major contracts this year",
+      "date": "Dec 11",
+      "tag": "Research",
+      "source": "https://ai2roi.substack.com/p/ai-to-roi-news-and-analysis-december-c7b",
+      "summary": "A West Monroe survey of about 300 US executives found 90% of buyers renegotiated major IT or software contracts, and 74% now put 11% or more of their IT budget into AI. Buyers still prefer subscriptions and usage-based pricing, while sellers expect hybrid pricing to win. Only 21% of buyers plan to invest in agents and workflow automation, versus 37% of sellers who expect them to.",
+      "takeaway": "Sellers are more excited about agents than buyers are. Check your messaging against what customers actually want to buy, not what you're excited to sell."
+    }
+  ],
+  "sources": [
+    {"name": "Fortune: GPT-6.3 Astra", "url": "https://fortune.com/2026/12/11/openai-launches-new-frontier-model-gpt-6-3-ceo-sam-altman-says-it-is-not/"},
+    {"name": "Axios: Nvidia chip leasing plan", "url": "https://axios.com/2026/12/10/nvidia-jensen-huang-congress-chip-diversion"},
+    {"name": "The Next Web: ZoomInfo buys Lavender", "url": "https://thenextweb.com/news/zoominfo-acquires-lavender-ai-sales-email"},
+    {"name": "Business Wire: Curium seed round", "url": "https://www.businesswire.com/news/home/20261209443834/en/Curium-Emerges-from-Stealth-with-%249M-from-General-Catalyst-and-Nexus-to-Help-Brands-Win-Buying-Decisions-Made-on-AI"},
+    {"name": "GlobeNewswire: Attio always-on agents", "url": "https://www.globenewswire.com/news-release/2026/12/09/3418393/0/en/attio-launches-always-on-agents-to-keep-deals-moving-all-day.html"},
+    {"name": "PR Newswire: Optimizely and Microsoft", "url": "https://www.prnewswire.com/news-releases/shaping-ai-for-marketing-optimizely-tunes-microsoft-ai-model-to-deliver-frontier-quality-at-15x-lower-cost-302962245.html"},
+    {"name": "Salesloft: ChatGPT plugin", "url": "https://www.salesloft.com/company/newsroom/salesloft-chatgpt-plugin-announcement"},
+    {"name": "GlobeNewswire: Gojiberry seed", "url": "https://www.globenewswire.com/news-release/2026/12/09/3418166/0/en/gojiberry-raises-4m-after-using-its-own-ai-sales-agent-to-hit-5m-arr-and-4-000-customers-in-its-first-year.html"},
+    {"name": "Mediasat: AgentPhone seed", "url": "https://mediasat.info/en/2026/12/11/agentphone-raises-4-5m-as-it-gives-ai-agents-phone-numbers/"},
+    {"name": "AI to ROI: West Monroe survey", "url": "https://ai2roi.substack.com/p/ai-to-roi-news-and-analysis-december-c7b"},
+    {"name": "West Monroe: Enterprise software and AI spend", "url": "https://www.westmonroe.com/insights/enterprise-software-ai-spend"}
+  ]
+}
