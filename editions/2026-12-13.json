@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-13",
+  "quote": {
+    "text": "The consumer isn't a moron; she is your wife. You insult her intelligence if you assume that a mere slogan and a few vapid adjectives will persuade her to buy anything.",
+    "who": "David Ogilvy, founder of Ogilvy & Mather (Confessions of an Advertising Man, 1963)"
+  },
+  "term": {
+    "name": "Pricing power",
+    "def": "How much you can raise prices before customers walk away. When demand beats supply, like hard drives or AI chips right now, sellers get a lot of it."
+  },
+  "stories": [
+    {
+      "headline": "Salesforce is reportedly in talks to buy AI security startup Noma for up to $1.7 billion",
+      "date": "Dec 10",
+      "tag": "Acquisition",
+      "source": "https://www.calcalistech.com/ctechnews/article/ankmtuatz",
+      "summary": "Salesforce is negotiating to buy Noma Security, an Israeli startup that helps companies find their AI systems and agents, spot security holes and manage what those agents are allowed to do. The price is estimated at about $1.6 to $1.7 billion, though no deal is signed yet. Noma was founded in 2023, has raised about $132 million, and says its recurring revenue grew more than 1,300% in a year.",
+      "takeaway": "When you sell AI agents to big companies, 'is it safe?' becomes part of the product, so expect the sellers to start buying the security."
+    },
+    {
+      "headline": "PostHog says a hacker grabbed 329 AI keys customers had pasted into its tools",
+      "date": "Dec 12",
+      "tag": "Security",
+      "source": "https://posthog.com/blog/posthog-attack-dec-2026",
+      "summary": "Between December 6 and 8, an attacker chained several bugs in PostHog, starting with its MCP server, and took 329 AI provider keys that customers had pasted into prompts, setup wizards or traces. They also saw names and emails of 321 customers, and PostHog says fewer than 0.5% of organizations were affected. The company published a detailed timeline, revoked the keys with providers, signed everyone out and paused feature work to harden its systems.",
+      "takeaway": "A fast, specific, no-spin breach post (what happened, who's affected, what we fixed) protects trust far better than a vague 'security incident' notice."
+    },
+    {
+      "headline": "Seagate has sold out next year's hard drives and keeps nudging prices up",
+      "date": "Dec 12",
+      "tag": "Pricing",
+      "source": "https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage",
+      "summary": "Seagate's CFO said the company has committed all the hard drive supply it can make for 2027, thanks to AI data center demand. Any extra drives go out at a higher price, partly to test how far customers will go: 'so far, we have not achieved that peak.' Its gross margin has climbed from about 20% to about 60% during a 14-quarter shortage.",
+      "takeaway": "Small, steady price bumps are a live experiment: each one tells you how much customers really value what you sell."
+    },
+    {
+      "headline": "Google reportedly pauses work with AI data labeler Mercor",
+      "date": "Dec 11",
+      "tag": "Partnership",
+      "source": "http://www.forbes.com/sites/rashishrivastava/2026/12/11/google-pauses-work-with-ai-data-labeler-mercor/",
+      "summary": "Google, one of Mercor's biggest customers, has suspended work with the startup, according to two sources who spoke to Forbes. The reason isn't clear, and it came days after a public fight over whether Mercor supplied training data to Chinese AI labs. Mercor has a $3 billion revenue run rate and a $20 billion valuation.",
+      "takeaway": "Leaning on a few giant customers is great until one hits pause, so a diverse customer list is part of your story to investors and buyers."
+    },
+    {
+      "headline": "Amazon lets AI agents answer the replies to your 'no-reply' emails",
+      "date": "Dec 10",
+      "tag": "Product",
+      "source": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-autonomous-replies/",
+      "summary": "Amazon SES, AWS's email-sending service, launched Autonomous Replies, so customers can reply to emails like order confirmations and get an answer from an AI agent. It also handles emails people send to addresses like support or booking. SES manages the threading and history, and the guided setup comes with its Essentials, Pro and Enterprise plans.",
+      "takeaway": "Turning a one-way message into a two-way conversation is a whole new feature hiding inside something customers already use."
+    },
+    {
+      "headline": "GitHub Copilot adds 'decision models' that answer yes/no questions with odds",
+      "date": "Dec 12",
+      "tag": "AI",
+      "source": "https://github.blog/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/",
+      "summary": "GitHub launched decision models in public preview: small, fast models that answer yes/no, multiple-choice or scoring questions and give a probability for each answer. Developers can ask up to 32 questions in one request, for jobs like deciding whether an issue needs escalating. They're on all Copilot plans for automated use but don't show up in the chat model picker.",
+      "takeaway": "Not every AI feature needs to be a chatbot; packaging a narrow job (just decide this) can be easier to sell and trust."
+    },
+    {
+      "headline": "Setpoint lands about $330 million from Hg to bring its lending platform to Europe",
+      "date": "Dec 10",
+      "tag": "Funding",
+      "source": "https://fintech.global/2026/12/10/setpoint-lands-330m-to-take-abf-verification-to-europe/",
+      "summary": "Setpoint, an AI platform that helps lenders and borrowers share and check data on asset-backed loans, got about $330 million in growth equity from software investor Hg. It has more than 230 customers and supports over $550 billion a year in transactions. The money goes to expanding in Europe and adding agent features for manual tasks.",
+      "takeaway": "'Boring' back-office workflows with huge dollar volumes behind them can make some of the most valuable B2B products."
+    },
+    {
+      "headline": "Black Forest Labs, the AI image company, buys a robotics startup",
+      "date": "Dec 10",
+      "tag": "Acquisition",
+      "source": "https://bfl.ai/blog/black-forest-labs-acquires-mimic-robotics",
+      "summary": "Black Forest Labs, maker of the FLUX image models, acquired mimic robotics, a Zurich startup spun out of ETH Zurich, for undisclosed terms. Its 60+ people become Black Forest Labs Robotics, which will sell full robot systems to manufacturers and offer its models to robotics companies through open weights, an API and an enterprise tier. Mimic's CEO said 'the smartest play in robotics today is to own frontier intelligence.'",
+      "takeaway": "Offering the same tech three ways (free open version, pay-as-you-go API, enterprise deal) lets you reach hobbyists and big buyers at once."
+    },
+    {
+      "headline": "Karman raises $320 million to cool AI data centers without water",
+      "date": "Dec 11",
+      "tag": "Funding",
+      "source": "https://siliconangle.com/2026/12/11/data-center-cooling-startup-karman-industries-closes-320m-round-backed-by-google-microsoft/",
+      "summary": "Karman Industries, which makes data center cooling units that use carbon dioxide instead of water, raised a $320 million Series B at a $1.6 billion valuation, with Google and Microsoft joining. It says one unit does the work of five traditional chillers and that it has orders for more than 3 gigawatts. One investor said demand 'materialized in months' rather than years.",
+      "takeaway": "When your customers are also your investors, that's about the strongest proof of demand you can put in a pitch."
+    },
+    {
+      "headline": "Huawei says it shipped over 1 million AI chips this year, and still can't make enough",
+      "date": "Dec 12",
+      "tag": "Strategy",
+      "source": "https://aiweekly.co/alerts/huawei-says-ascend-chip-shipments-topped-1-million-in-2026",
+      "summary": "Huawei's rotating chairman Eric Xu said 2026 shipments of its Ascend AI chips topped 1 million, beating its own forecast, and that revenue should pass 1 trillion yuan for the first time. He expects Ascend sales to grow about tenfold over five years. But he said supply, not demand, is the main thing holding Huawei back.",
+      "takeaway": "'We can't make enough' is a great problem to announce, because it tells buyers the product is in demand and nudges them to commit early."
+    }
+  ],
+  "sources": [
+    {"name": "CTech: Salesforce in talks for Noma Security", "url": "https://www.calcalistech.com/ctechnews/article/ankmtuatz"},
+    {"name": "PostHog: December 2026 attack", "url": "https://posthog.com/blog/posthog-attack-dec-2026"},
+    {"name": "Tom's Hardware: Seagate sold out for 2027", "url": "https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage"},
+    {"name": "Forbes: Google pauses work with Mercor", "url": "http://www.forbes.com/sites/rashishrivastava/2026/12/11/google-pauses-work-with-ai-data-labeler-mercor/"},
+    {"name": "AWS: Amazon SES Autonomous Replies", "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-autonomous-replies/"},
+    {"name": "GitHub Changelog: decision models", "url": "https://github.blog/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/"},
+    {"name": "FinTech Global: Setpoint raises $330M", "url": "https://fintech.global/2026/12/10/setpoint-lands-330m-to-take-abf-verification-to-europe/"},
+    {"name": "Black Forest Labs: acquires mimic robotics", "url": "https://bfl.ai/blog/black-forest-labs-acquires-mimic-robotics"},
+    {"name": "SiliconANGLE: Karman Industries raises $320M", "url": "https://siliconangle.com/2026/12/11/data-center-cooling-startup-karman-industries-closes-320m-round-backed-by-google-microsoft/"},
+    {"name": "AI Weekly: Huawei Ascend shipments", "url": "https://aiweekly.co/alerts/huawei-says-ascend-chip-shipments-topped-1-million-in-2026"}
+  ]
+}
