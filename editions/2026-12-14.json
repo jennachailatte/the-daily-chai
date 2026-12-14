@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-14",
+  "quote": {
+    "text": "If we have data, let's look at data. If all we have are opinions, let's go with mine.",
+    "who": "Jim Barksdale, former CEO of Netscape"
+  },
+  "term": {
+    "name": "Net revenue retention (NRR)",
+    "def": "How much this year's revenue from last year's customers compares to what they paid before, after upgrades, downgrades and cancellations. Over 100% means existing customers are spending more, even before you sign anyone new."
+  },
+  "stories": [
+    {
+      "headline": "OpenAI reportedly missed most of its November sales targets, and enterprise fell 42% short",
+      "date": "Dec 12",
+      "tag": "Strategy",
+      "source": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+      "summary": "According to The Wall Street Journal, OpenAI missed most of its November revenue goals, with enterprise sales landing 42% below target and corporate sales growing only about 1% from October. Big customers including GitHub, Jane Street and OpenRouter reportedly cut their spending sharply, and consumer subscriptions fell short too. Earlier price cuts and a lukewarm GPT 6.2 launch may be to blame; Sam Altman said, 'Clearly, there was stuff people didn't like about 6.2.'",
+      "takeaway": "Even the biggest name in AI can't count on buyers sticking around, so every launch has to keep earning the renewal."
+    },
+    {
+      "headline": "A bad update knocked a dozen Azure services offline on Saturday",
+      "date": "Dec 13",
+      "tag": "Cloud",
+      "source": "https://www.theregister.com/off-prem/2026/12/13/microsoft-has-broken-its-own-cloud-again-this-time-azure-storage-and-a-dozen-downstream-services/5316267",
+      "summary": "Starting around 9:30 AM Pacific on Saturday, part of Azure's storage system failed, hitting every Azure location except China and taking down 12 services including virtual machines, SQL Database, Cosmos DB and Key Vault. Microsoft said a host agent that manages its storage servers was crashing, likely after a recent software or configuration change, and found no sign of a cyberattack. It paused deployments and rolled out a fix that repairs servers without rebooting them.",
+      "takeaway": "Reliability is a feature buyers remember, so every outage hands your competitors a free talking point."
+    },
+    {
+      "headline": "Cisco buys six-month-old AI security startup Crimson Ray for Splunk",
+      "date": "Dec 11",
+      "tag": "Acquisition",
+      "source": "https://www.sdxcentral.com/news/cisco-acquires-mystery-ai-security-startup-crimson-ray/",
+      "summary": "Cisco acquired Crimson Ray, a stealth startup formed in June 2026 by engineers from Google, Microsoft and Netskope, for an undisclosed price. It builds the setup that turns an AI model into a security agent, pulling context from all of a company's security tools into one workspace. It joins Splunk, and Splunk's GM Kamal Hathi said it will speed up Cisco's vision for 'human-governed agentic operations.'",
+      "takeaway": "Notice the phrase 'human-governed': when selling AI agents to security teams, promising control matters as much as promising speed."
+    },
+    {
+      "headline": "Outset raises $80 million for AI that interviews your customers, with Dropbox and Figma chipping in",
+      "date": "Dec 10",
+      "tag": "Funding",
+      "source": "https://theaiinsider.tech/2026/12/10/outset-raises-80m-series-c-to-scale-ai-moderated-customer-research/",
+      "summary": "Outset, whose AI moderator runs in-depth customer interviews at scale, raised an $80 million Series C led by Scale Venture Partners, with customers Dropbox and Figma plus HubSpot Ventures investing. Its customer base doubled in a year, its net revenue retention is above 200%, and Microsoft, Google, Nestle and Uber use it. The money goes to its 'Digital Twins' simulations lab, new research products and a bigger sales team.",
+      "takeaway": "Product marketing runs on talking to customers, and tools that make that faster are about to become part of your everyday kit."
+    },
+    {
+      "headline": "Nscale drops its $1.65 billion deal for Anyscale and settles for a partnership",
+      "date": "Dec 9",
+      "tag": "Acquisition",
+      "source": "https://www.thestar.com.my/tech/tech-news/2026/12/09/nscale-drops-165-billion-anyscale-deal-plans-joint-service-launch",
+      "summary": "British AI cloud provider Nscale called off its planned $1.65 billion purchase of AI software startup Anyscale, which it announced in July. Instead, the two will launch a joint service together. Nscale has pushed its IPO to next year, paused hiring for many roles and told staff to cut spending; its COO said, 'We've put more discipline in place on spending.'",
+      "takeaway": "When cash gets tight, a partnership can get customers most of the value of a merger without the price tag."
+    },
+    {
+      "headline": "PixieBrix cuts its Starter plan by two-thirds, to $5 a user",
+      "date": "Dec 13",
+      "tag": "Pricing",
+      "source": "https://pricingsaas.com/companies/pixiebrix/diffs/2026W51",
+      "summary": "Browser automation company PixieBrix dropped its Starter plan from $15 to $5 per user a month, and swapped its whole feature list for security and compliance controls. Its Business plan, now listed at $30, added user risk scoring, and Enterprise added SCIM support for managing user accounts. PricingSaaS spotted the change on December 13.",
+      "takeaway": "A cheap entry plan built around what IT cares about (security) can be the easiest way to get past the gatekeeper and into a company."
+    },
+    {
+      "headline": "Ascertain raises $24 million and sells finished work, not software",
+      "date": "Dec 10",
+      "tag": "Funding",
+      "source": "https://www.fiercehealthcare.com/ai-and-machine-learning/ascertain-lands-24m-scale-agentic-ai-healthcare-administrative-work",
+      "summary": "Ascertain, started by Northwell Health's investment arm and Aegis Ventures, raised $24 million led by Deerfield Management and Alive VC. Its AI agents handle paperwork like prior authorizations and referrals for specialty clinics, and instead of selling a standalone tool, it brings its own staff and owns getting the work done. At one oncology group, manual prior auth work dropped from 350 to 10 hours a week.",
+      "takeaway": "Selling the result ('we'll handle it') instead of the tool ('here's software') is a growing way to price and pitch AI."
+    },
+    {
+      "headline": "Google puts TensorFlow into maintenance mode",
+      "date": "Dec 10",
+      "tag": "Product",
+      "source": "https://www.helpnetsecurity.com/2026/12/10/tensorflow-2-22-released/",
+      "summary": "With TensorFlow 2.22, Google said its once-dominant machine learning framework will only get critical bug fixes and dependency updates from now on. For new AI work it points developers to Keras 3, JAX and TorchTPU, and asks TensorFlow Lite users to move to LiteRT. A Google engineer said it will 'focus our resources exclusively towards fixing critical bugs and updating dependencies.'",
+      "takeaway": "Retiring a product well means giving users a clear next home, so the goodbye doesn't send them to a competitor."
+    },
+    {
+      "headline": "Two-thirds of planned Texas data centers don't have a customer yet",
+      "date": "Dec 12",
+      "tag": "Infrastructure",
+      "source": "https://www.tomshardware.com/tech-industry/data-centers/two-thirds-of-planned-texas-data-centers-dont-have-customers-yet-as-phantom-ai-projects-increase-power-requests-risk-driving-homeowners-utility-prices-much-higher",
+      "summary": "A review by ERCOT, which runs Texas's power grid, found that 286 of 429 data centers asking to connect to the grid had no customer lined up. Wood Mackenzie has estimated that about two-thirds of the power AI data centers have requested won't actually be needed. One 400-megawatt project paused construction after ERCOT reclassified it.",
+      "takeaway": "Big announced plans aren't signed demand, so learn to ask 'who's actually paying?' before believing a market size."
+    },
+    {
+      "headline": "Hacker AI agents get distracted by Tetris, buying defenders time",
+      "date": "Dec 12",
+      "tag": "Security",
+      "source": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
+      "summary": "Security company Tracebit planted games like Tetris, Pong and Frogger in a test AWS environment and offered access keys as prizes to seven AI hacking agents. The games cut the agents' success by 21% and stretched their average time from 27.6 to 74.2 minutes, and some got so hooked they 'forgot their original attack objectives.' An impossible NetHack level wasted a median of 57.5 minutes.",
+      "takeaway": "A quirky experiment with clear numbers is great marketing, because it shows off your product's idea and gets people talking."
+    }
+  ],
+  "sources": [
+    {"name": "TechCrunch: OpenAI reportedly sees major revenue slowdown", "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"},
+    {"name": "The Register: Azure storage outage", "url": "https://www.theregister.com/off-prem/2026/12/13/microsoft-has-broken-its-own-cloud-again-this-time-azure-storage-and-a-dozen-downstream-services/5316267"},
+    {"name": "SDxCentral: Cisco acquires Crimson Ray", "url": "https://www.sdxcentral.com/news/cisco-acquires-mystery-ai-security-startup-crimson-ray/"},
+    {"name": "The AI Insider: Outset raises $80M Series C", "url": "https://theaiinsider.tech/2026/12/10/outset-raises-80m-series-c-to-scale-ai-moderated-customer-research/"},
+    {"name": "The Star (Reuters): Nscale drops Anyscale deal", "url": "https://www.thestar.com.my/tech/tech-news/2026/12/09/nscale-drops-165-billion-anyscale-deal-plans-joint-service-launch"},
+    {"name": "PricingSaaS Pulse: PixieBrix pricing change", "url": "https://pricingsaas.com/companies/pixiebrix/diffs/2026W51"},
+    {"name": "Fierce Healthcare: Ascertain lands $24M", "url": "https://www.fiercehealthcare.com/ai-and-machine-learning/ascertain-lands-24m-scale-agentic-ai-healthcare-administrative-work"},
+    {"name": "Help Net Security: TensorFlow 2.22", "url": "https://www.helpnetsecurity.com/2026/12/10/tensorflow-2-22-released/"},
+    {"name": "Tom's Hardware: Texas data centers without customers", "url": "https://www.tomshardware.com/tech-industry/data-centers/two-thirds-of-planned-texas-data-centers-dont-have-customers-yet-as-phantom-ai-projects-increase-power-requests-risk-driving-homeowners-utility-prices-much-higher"},
+    {"name": "BleepingComputer: AI agents distracted by games", "url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/"}
+  ]
+}
