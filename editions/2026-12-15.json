@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-15",
+  "quote": {
+    "text": "Customers first, employees second, shareholders third.",
+    "who": "Jack Ma, co-founder of Alibaba"
+  },
+  "term": {
+    "name": "Usage-based pricing",
+    "def": "Charging customers for how much they actually use (per review, per task, per gigabyte) instead of a flat fee per person. It's becoming the go-to model for AI products, where one 'seat' might do a little or a lot of work."
+  },
+  "stories": [
+    {
+      "headline": "Cloudflare signs an $8.6 billion deal to give one AI company its computers",
+      "date": "Dec 14",
+      "tag": "Partnership",
+      "source": "https://thenextweb.com/news/cloudflare-8-6b-cpu-deal-unnamed-ai-company",
+      "summary": "Cloudflare signed a seven-year deal worth more than $8.6 billion with an unnamed leading US AI company: $7.9 billion for CPU compute plus over $750 million in cloud services. It's Cloudflare's first time dedicating hardware to a single customer, and it averages over $1.2 billion a year, roughly 40% of Cloudflare's expected 2026 revenue. Cloudflare's bet is that AI agents run on regular CPUs, not just pricey GPUs, and it estimates agents will outnumber humans online 1,000 to 1 within five years.",
+      "takeaway": "A company best known for protecting websites just repositioned itself as AI agent infrastructure, proof that a fresh story about who your product is for can open a giant new market."
+    },
+    {
+      "headline": "Perplexity hits a $35 billion valuation, and businesses now bring in nearly half its money",
+      "date": "Dec 14",
+      "tag": "Funding",
+      "source": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+      "summary": "AI search company Perplexity closed a round at a $35 billion valuation with 'substantial backing from Nvidia,' up from $20 billion in September 2025; CEO Aravind Srinivas didn't share how much it raised. He said enterprise is now 48% of revenue, 'including 52 of F100.' He also said 74% of the more than 1 quadrillion tokens it has processed this year were agent tasks in its Computer and Teammates products.",
+      "takeaway": "Many 'consumer' AI brands are quietly becoming B2B companies, because business customers are where the steady money is."
+    },
+    {
+      "headline": "ClickHouse raises $500 million at a $25 billion valuation",
+      "date": "Dec 14",
+      "tag": "Funding",
+      "source": "https://www.unite.ai/clickhouse-raises-500m-series-e-at-25b-valuation-to-scale-data-platform/",
+      "summary": "Database company ClickHouse raised a $500 million Series E led by Goldman Sachs Alternatives, at $25 billion, up from $15 billion in January. It has more than 5,000 customers including Tesla, Meta and Visa, and Palo Alto Networks CEO Nikesh Arora joined its board. The money goes to product work and a bigger enterprise sales push, pitching one engine for analytics, Postgres, observability and AI workloads.",
+      "takeaway": "Notice the pitch: 'put everything on one engine' is a classic consolidation message that speaks straight to buyers tired of paying for too many tools."
+    },
+    {
+      "headline": "CodeRabbit ditches per-seat pricing and now charges $1 per code review",
+      "date": "Dec 14",
+      "tag": "Pricing",
+      "source": "https://pricingsaas.com/companies/coderabbit/diffs/2026W51",
+      "summary": "AI code review tool CodeRabbit swapped its $24, $48 and $72 per-developer monthly plans for credits called 'Carrots,' where one Carrot equals $1. A review on Essentials costs 1 Carrot and on Advanced costs 3, and the Team plan was folded into Essentials. Existing seat-based customers keep their old prices, and a new agentic QA product called Verify was added too.",
+      "takeaway": "Letting current customers keep their old price is a smart way to change your pricing model without sparking a revolt."
+    },
+    {
+      "headline": "UK regulator tells Meta to let rival AI agents back onto WhatsApp",
+      "date": "Dec 14",
+      "tag": "Regulation",
+      "source": "https://thenextweb.com/news/cma-orders-meta-whatsapp-rival-ai-agents-interim-measures",
+      "summary": "The UK's Competition and Markets Authority ordered Meta to let rival AI agents keep running on WhatsApp on the terms that applied before it opened an investigation on December 9. The CMA wants to stop Meta 'stifling competition to its Muse agent,' on the same day Meta began removing assistants like Instinct from WhatsApp in most countries. Meta rejects the case and argues WhatsApp's business tools aren't a key channel for these chatbots.",
+      "takeaway": "If your go-to-market depends on someone else's platform, the platform owner can shut the door, so always have a second channel."
+    },
+    {
+      "headline": "Google's new Gemini agent reads your inbox and calls repair shops for you, for free",
+      "date": "Dec 14",
+      "tag": "Product",
+      "source": "https://siliconangle.com/2026/12/14/google-releases-new-gemini-agent-major-gemini-live-upgrade/",
+      "summary": "Google added an 'Agent' tab to the Gemini app that gives a morning rundown of important emails, to-dos and scheduling conflicts, and can act on its own, like flagging a double-booked flight. It can use Google apps and other services, pull logins from Google Passwords and pay with Google Pay, and it asks for one-tap or voice approval on important actions. It's free and rolling out first in the US, Canada, Australia and South Korea.",
+      "takeaway": "When a giant gives something away free, startups selling the same thing need a sharper answer to 'why pay you?'"
+    },
+    {
+      "headline": "OpenAI's Skydive lets you run your computer by talking to it",
+      "date": "Dec 15",
+      "tag": "AI",
+      "source": "https://analyticsindiamag.com/ai-news/openai-unveils-skydive-to-control-computers-through-voice-in-real-time",
+      "summary": "OpenAI launched Skydive, which sees your screen and clicks, types and switches apps by voice or text in real time, up to 17 times faster than ChatGPT's earlier computer-use feature. It's on the ChatGPT Mac app for Pro users outside Europe and Business Premium users globally, with weekly limits from 5 to 25 hours depending on plan. You can watch or take over anytime, and things like sending messages need your approval.",
+      "takeaway": "Packaging the same feature into hours per week by tier is a neat way to turn one product into an upgrade ladder."
+    },
+    {
+      "headline": "Claude Enterprise can now pick the right model for each chat on its own",
+      "date": "Dec 14",
+      "tag": "AI",
+      "source": "https://thenextweb.com/news/anthropic-auto-model-router-claude-enterprise",
+      "summary": "Anthropic launched Auto in beta for Claude Enterprise: when an admin turns it on, Claude reads the first message of each chat and picks Haiku, Sonnet or Opus plus an effort level. The router is free, and each chat is billed at the chosen model's rate; Anthropic says it was 'roughly cost neutral overall' in testing. A customer at Tourplan said it removes a decision that would otherwise have to be trained into every user.",
+      "takeaway": "Removing a confusing choice from the buyer is a feature in itself, and 'cost neutral' is the magic phrase that calms a finance team."
+    },
+    {
+      "headline": "Stripe helps AI companies catch people farming free credits",
+      "date": "Dec 14",
+      "tag": "Security",
+      "source": "https://stripe.com/blog/expanding-stripe-radar-to-protect-ai-companies-from-token-abuse",
+      "summary": "Stripe expanded its Radar fraud tool to fight 'token abuse,' where fraudsters grab free AI credits across many accounts or skip paying usage bills, then resell the access. Radar can now judge a customer's overall risk, flag multiple sign-ups and shared accounts, and block coordinated account farms when a card is added. Free trial abuse checks now work across all eligible payment methods.",
+      "takeaway": "Stripe spotted a pain that's unique to one booming industry and packaged a product just for it, which is vertical marketing at its finest."
+    },
+    {
+      "headline": "Doodle drops its Enterprise starting price by 27%",
+      "date": "Dec 14",
+      "tag": "Pricing",
+      "source": "https://pricingsaas.com/companies/doodle/diffs/2026W51",
+      "summary": "Scheduling tool Doodle cut the starting price of its custom Enterprise plan from $15,000 to $11,000 a year, about 27% lower. PricingSaaS spotted the change on December 13. It's still billed annually with custom quotes.",
+      "takeaway": "Lowering the 'starts at' number on your top plan can make more mid-sized companies willing to pick up the phone for a sales call."
+    }
+  ],
+  "sources": [
+    {"name": "The Next Web: Cloudflare's $8.6B CPU deal", "url": "https://thenextweb.com/news/cloudflare-8-6b-cpu-deal-unnamed-ai-company"},
+    {"name": "TechCrunch: Perplexity raises at $35B valuation", "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/"},
+    {"name": "Unite.AI: ClickHouse raises $500M Series E", "url": "https://www.unite.ai/clickhouse-raises-500m-series-e-at-25b-valuation-to-scale-data-platform/"},
+    {"name": "PricingSaaS Pulse: CodeRabbit pricing change", "url": "https://pricingsaas.com/companies/coderabbit/diffs/2026W51"},
+    {"name": "The Next Web: CMA orders Meta on WhatsApp AI agents", "url": "https://thenextweb.com/news/cma-orders-meta-whatsapp-rival-ai-agents-interim-measures"},
+    {"name": "SiliconANGLE: Google's new Gemini agent", "url": "https://siliconangle.com/2026/12/14/google-releases-new-gemini-agent-major-gemini-live-upgrade/"},
+    {"name": "Analytics India Magazine: OpenAI Skydive", "url": "https://analyticsindiamag.com/ai-news/openai-unveils-skydive-to-control-computers-through-voice-in-real-time"},
+    {"name": "The Next Web: Anthropic Auto router", "url": "https://thenextweb.com/news/anthropic-auto-model-router-claude-enterprise"},
+    {"name": "Stripe blog: Radar for AI token abuse", "url": "https://stripe.com/blog/expanding-stripe-radar-to-protect-ai-companies-from-token-abuse"},
+    {"name": "PricingSaaS Pulse: Doodle pricing change", "url": "https://pricingsaas.com/companies/doodle/diffs/2026W51"}
+  ]
+}
