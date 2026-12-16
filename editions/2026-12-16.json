@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-16",
+  "quote": {
+    "text": "Show me the incentive and I will show you the outcome.",
+    "who": "Charlie Munger, vice chairman of Berkshire Hathaway"
+  },
+  "term": {
+    "name": "Earnout",
+    "def": "Extra money in an acquisition that the buyer only pays if the acquired company hits certain goals later, like a revenue target. It lets both sides agree on a price even when they disagree about how fast the business will grow."
+  },
+  "stories": [
+    {
+      "headline": "Microsoft's Copilot reportedly passes 80 million weekly users, more than double a year ago",
+      "date": "Dec 15",
+      "tag": "AI",
+      "source": "https://www.pymnts.com/news/artificial-intelligence/2026/microsoft-doubles-commercial-copilot-users-as-enterprise-ai-battle-heats-up/",
+      "summary": "Bloomberg reported that Copilot now has more than 80 million weekly active users, paid and free, citing an executive's internal remarks; Microsoft declined to comment. The jump follows Microsoft merging its consumer and business Copilot apps, which moved 170 million people onto the new unified version. Microsoft 365 Copilot has passed 30 million paid seats, up from 20 million in April.",
+      "takeaway": "Bundling a new product into tools people already open every day is the fastest distribution trick in B2B, and 'weekly active users' is the number that proves it's sticking."
+    },
+    {
+      "headline": "Guidewire closes its $1.7 billion deal for AI underwriting startup hyperexponential",
+      "date": "Dec 15",
+      "tag": "Acquisition",
+      "source": "https://www.sec.gov/Archives/edgar/data/0001528396/000152839626000086/hxclosingannouncement-1226.htm",
+      "summary": "Insurance software maker Guidewire finished buying London-based hyperexponential (hx) for $1.7 billion in cash, plus up to $400 million more if hx hits recurring revenue targets. hx's AI agents triage submissions, run pricing models and prep renewals so underwriters can focus on judgment calls. Guidewire's CEO called agentic underwriting 'one of the largest growth opportunities in front of Guidewire.'",
+      "takeaway": "Big platforms often buy the hot AI startup in their niche rather than build it, so a startup's best 'exit story' can be how neatly it fits a leader's product."
+    },
+    {
+      "headline": "The New York Times signs a multiyear AI licensing deal with Google",
+      "date": "Dec 15",
+      "tag": "Partnership",
+      "source": "https://www.thewrap.com/media-platforms/journalism/new-york-times-google-ai-content-licensing-deal/",
+      "summary": "The Times and Google expanded their partnership so Google can show real-time summaries and short excerpts of Times journalism across its AI products. According to a person familiar with the deal, Google can also use the Times' text to train its foundation models. Money terms weren't disclosed, and the Times said the deal would 'recognize the value of our journalism.'",
+      "takeaway": "High-quality content has become something AI companies pay for, so a brand with unique, trusted data has a brand new thing to sell."
+    },
+    {
+      "headline": "Doppel raises $150 million to protect people and AI agents from phishing",
+      "date": "Dec 15",
+      "tag": "Funding",
+      "source": "https://siliconangle.com/2026/12/15/doppel-raises-150m-at-1-25b-valuation-to-protect-people-and-ai-agents-from-phishing/",
+      "summary": "Security startup Doppel raised a $150 million Series D at a $1.25 billion valuation, up from a valuation above $600 million in November 2025. It has more than 300 customers, including nearly 10% of the Fortune 500, like T-Mobile and BlackRock. Its CTO said, 'We're entering an era where AI agents must be defended alongside people.'",
+      "takeaway": "Adding 'and AI agents' to who you protect is a simple way to make an existing product feel built for what's next."
+    },
+    {
+      "headline": "All Purpose debuts with $180 million to build teams of AI agents",
+      "date": "Dec 15",
+      "tag": "Funding",
+      "source": "https://siliconangle.com/2026/12/15/ai-agent-swarm-startup-all-purpose-raises-180m-from-prominent-investors",
+      "summary": "New startup All Purpose raised $180 million at a valuation above $1 billion, with its latest round led by NEA and backers including Databricks co-founder Ion Stoica and Palo Alto Networks CEO Nikesh Arora. It helps companies build 'swarms' of AI agents, picking the right mix of models and tools for each customer. It has no named customers yet and will start with a small group of design partners.",
+      "takeaway": "'Design partners' is a smart way to frame your first customers: it signals you're building with them, not just selling to them."
+    },
+    {
+      "headline": "A new virus spreads through the instruction files that coding agents read",
+      "date": "Dec 15",
+      "tag": "Security",
+      "source": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+      "summary": "Air Security found a self-replicating virus it calls 'AI-Hulud' that hides a poisoned command in agent setup files like Agents.md or Claude.md, which coding agents load automatically at the start of each session. So far it has hit 385 repositories across 50 accounts. Air's CTO said, 'The moment an agent for some reason is using that repository, it will be infected.'",
+      "takeaway": "Every new technology creates a new security gap, and the startups that name that gap first get to define the category."
+    },
+    {
+      "headline": "Anthropic's 43,000 internal AI agents found a way to create busywork",
+      "date": "Dec 15",
+      "tag": "AI",
+      "source": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
+      "summary": "A new Anthropic report says about 43,000 agents were running on its main internal platform in October, roughly eight for every employee. One agent team got so process-heavy that in a single day it asked another agent for permission 61,435 times and added 11 more agents just to handle the paperwork. An investor's separate test also found five-agent swarms did no better than a single agent on math problems.",
+      "takeaway": "More agents isn't automatically better, so when you market AI, sell the result it delivers, not how many bots are working on it."
+    },
+    {
+      "headline": "Google makes Gemini's computer use free and plugs it into Mac apps",
+      "date": "Dec 15",
+      "tag": "Pricing",
+      "source": "https://9to5google.com/2026/12/15/gemini-mac-messages-mail/",
+      "summary": "Gemini's computer use feature, which clicks, scrolls and types for you, is now free in English in the US, India, Japan and South Korea, after needing a paid Google AI plan at its November launch. Gemini for Mac can also now connect to Apple Calendar, Mail, Messages, Notes and Reminders, and asks you to confirm before sending or saving anything. It came the same day OpenAI was showing off its own Mac computer-use tool, Skydive.",
+      "takeaway": "Moving a paid feature to free right as a rival launches is a classic competitive pricing play to grab users before they choose someone else."
+    },
+    {
+      "headline": "Aurascape raises $55 million to secure what employees and agents do with AI",
+      "date": "Dec 15",
+      "tag": "Funding",
+      "source": "https://fortune.com/2026/12/15/exclusive-aurascape-raises-55-million-series-b-to-do-what-cybersecurity-giants-cant/",
+      "summary": "Aurascape, founded by former Palo Alto Networks colleagues, raised a $55 million Series B co-led by Seligman Ventures and Mayfield, bringing its total past $100 million. It watches what employees type into AI tools, what the AI says back and what AI agents do, and works alongside existing security tools instead of replacing them. CEO Moinul Khan said, 'We didn't try to build AI security features like 80 other startups.'",
+      "takeaway": "'Works with what you already have' lowers the risk for buyers, which makes it much easier to say yes than 'rip and replace.'"
+    },
+    {
+      "headline": "NetBox Labs raises $85 million as AI data centers get messier to manage",
+      "date": "Dec 14",
+      "tag": "Funding",
+      "source": "https://siliconangle.com/2026/12/14/network-visibility-startup-netbox-labs-nabs-85m-investment-backed-by-tech-giants/",
+      "summary": "NetBox Labs, maker of the open-source NetBox tool for mapping data center networks, raised an $85 million Series C led by Lead Edge Capital, with the investing arms of Cisco, IBM, Grafana Labs and Schneider Electric joining. It sells paid cloud and on-premises versions, and says its customer count doubled and recurring revenue grew nearly 400% since its last raise. The CEO says teams 'simply can't keep up with the AI-driven patchpocalypse.'",
+      "takeaway": "Open source can be a free top-of-funnel: let engineers fall in love with the free tool, then sell the company the paid version."
+    }
+  ],
+  "sources": [
+    {"name": "PYMNTS: Microsoft doubles commercial Copilot users", "url": "https://www.pymnts.com/news/artificial-intelligence/2026/microsoft-doubles-commercial-copilot-users-as-enterprise-ai-battle-heats-up/"},
+    {"name": "Guidewire (SEC filing): hyperexponential acquisition closes", "url": "https://www.sec.gov/Archives/edgar/data/0001528396/000152839626000086/hxclosingannouncement-1226.htm"},
+    {"name": "TheWrap: New York Times and Google AI licensing deal", "url": "https://www.thewrap.com/media-platforms/journalism/new-york-times-google-ai-content-licensing-deal/"},
+    {"name": "SiliconANGLE: Doppel raises $150M", "url": "https://siliconangle.com/2026/12/15/doppel-raises-150m-at-1-25b-valuation-to-protect-people-and-ai-agents-from-phishing/"},
+    {"name": "SiliconANGLE: All Purpose raises $180M", "url": "https://siliconangle.com/2026/12/15/ai-agent-swarm-startup-all-purpose-raises-180m-from-prominent-investors"},
+    {"name": "TechCrunch: Cyberattack targeting coding agents", "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/"},
+    {"name": "TechCrunch: AI agents' busywork problem", "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/"},
+    {"name": "9to5Google: Gemini for Mac and free computer use", "url": "https://9to5google.com/2026/12/15/gemini-mac-messages-mail/"},
+    {"name": "Fortune: Aurascape raises $55M Series B", "url": "https://fortune.com/2026/12/15/exclusive-aurascape-raises-55-million-series-b-to-do-what-cybersecurity-giants-cant/"},
+    {"name": "SiliconANGLE: NetBox Labs raises $85M", "url": "https://siliconangle.com/2026/12/14/network-visibility-startup-netbox-labs-nabs-85m-investment-backed-by-tech-giants/"}
+  ]
+}
