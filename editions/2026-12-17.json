@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-17",
+  "quote": {
+    "text": "Pretend that every single person you meet has a sign around his or her neck that says, 'Make me feel important.' Not only will you succeed in sales, you will succeed in life.",
+    "who": "Mary Kay Ash, founder of Mary Kay Cosmetics (Mary Kay on People Management, 1984)"
+  },
+  "term": {
+    "name": "Account-based marketing (ABM)",
+    "def": "Picking a short list of specific companies you want as customers and building campaigns just for them, instead of casting a wide net and hoping the right people bite. Think sniper, not shotgun."
+  },
+  "stories": [
+    {
+      "headline": "Databricks raises $4 billion at a $236 billion valuation and passes $8 billion in run-rate revenue",
+      "date": "Dec 16",
+      "tag": "Funding",
+      "source": "https://www.databricks.com/company/newsroom/press-releases/databricks-surpasses-8-billion-revenue-run-rate-growing-70-year",
+      "summary": "Data and AI company Databricks raised $4 billion led by TPG, and said its revenue run rate crossed $8 billion, growing more than 70% from a year ago. It has more than 20,000 customers, including 70% of the Fortune 500, and will spend the money on Genie, an always-on AI agent for businesses, and Unity Ontology, a shared 'context layer' it's open-sourcing. CEO Ali Ghodsi said, 'Your data and how your business runs are now your most valuable IP.'",
+      "takeaway": "'Your data is your most valuable asset' is a message that makes a data platform feel essential in the AI era instead of just another tool."
+    },
+    {
+      "headline": "Ramp raises $3 billion at a $78 billion valuation as revenue more than doubles",
+      "date": "Dec 16",
+      "tag": "Funding",
+      "source": "https://www.prnewswire.com/news-releases/ramp-raises-3-billion-at-78-billion-valuation-to-help-businesses-save-more-money-and-get-more-done-302968806.html",
+      "summary": "Corporate card and finance software company Ramp raised $3 billion led by Coatue, and expects to end 2026 with over $2.5 billion in annualized revenue, more than double last year. It serves 100,000 businesses and says the median customer saved 7.5% on expenses in its first year. Ramp even shared that its own coding agent wrote 74% of the code changes merged at the company last month.",
+      "takeaway": "Ramp sells 'save money' with hard, specific proof points like 7.5% savings, which hit way harder than vague promises of 'efficiency.'"
+    },
+    {
+      "headline": "AppLovin offers about $1.5 billion in cash for ad-tech company Criteo",
+      "date": "Dec 16",
+      "tag": "Acquisition",
+      "source": "https://www.sec.gov/Archives/edgar/data/0001751008/000119312526498548/d175026dex991.htm",
+      "summary": "AppLovin made a binding offer of $27.50 a share for Paris-based Criteo, about 55% above where Criteo traded before deal rumors surfaced in July. The prize is Criteo's roughly 17,000 performance advertisers and a way to launch AppLovin's consumer ad product in the European Union. A final deal still needs French worker council talks and approvals, with closing expected in mid-2027.",
+      "takeaway": "Sometimes the fastest way into a new market is buying a company that already has the customers and the local foothold."
+    },
+    {
+      "headline": "You can now sign in to apps like Zapier and Airtable with your Claude account",
+      "date": "Dec 16",
+      "tag": "AI",
+      "source": "https://claude.com/resources/articles/connect-plugins-with-claude-account",
+      "summary": "Anthropic launched 'Sign in with Claude' in beta, so people can sign up for or log in to supported plugins, apps and websites using their Claude account. More than 20 companies support it at launch, including Airtable, monday.com, Vercel, Webflow, Zapier and Zoho, with HubSpot coming soon. It's for login only and doesn't hand out any Claude usage or credits.",
+      "takeaway": "Every extra sign-up step loses people, so letting users skip a form with an account they already have is a quiet but powerful growth lever."
+    },
+    {
+      "headline": "Cyera raises $1 billion at a $20 billion valuation to guard company data from AI",
+      "date": "Dec 16",
+      "tag": "Security",
+      "source": "https://www.forbes.com/sites/rashishrivastava/2026/12/16/meet-the-new-billionaires-guarding-corporate-secrets-from-ai/",
+      "summary": "Data security startup Cyera raised $1 billion led by Cyberstarts, bringing its total to $3.7 billion. It tracks where a company's sensitive data lives and which people or AI agents can reach it, and has more than 1,000 customers including AT&T. CEO Yotam Segev said, 'Our business had legs before AI, but with AI, it got wings.'",
+      "takeaway": "You don't always need a new product for a new trend: Cyera repositioned an existing need, protecting data, around the hottest worry in the room, AI agents."
+    },
+    {
+      "headline": "Adobe adds an off switch for generative AI in Photoshop and Lightroom",
+      "date": "Dec 16",
+      "tag": "AI",
+      "source": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+      "summary": "Adobe is rolling out one setting that turns off all generative AI tools, like Generative Fill, while regular helpers like Subject Select keep working. It follows complaints from photographers and a New York Times request that freelance photographers avoid the latest Photoshop because of its AI features. Illustrator and InDesign get the toggle in January, and Adobe plans controls for enterprise admins too.",
+      "takeaway": "Not every customer wants AI everywhere, and giving people control can build more trust than pushing a feature they never asked for."
+    },
+    {
+      "headline": "Google unveils Gemini Titanium, a cyber-defense model it won't release to the public",
+      "date": "Dec 16",
+      "tag": "Security",
+      "source": "https://venturebeat.com/security/google-unveils-gemini-titanium-a-cybersecurity-ai-model-that-found-more-than-100-critical-vulnerabilities-in-48-hours",
+      "summary": "Google DeepMind says its new security model helped five researchers find more than 100 previously unknown critical software flaws in 48 hours. Only a small group of vetted partners will get direct access through a stricter new program tier, while other companies get its powers inside products like Wiz Red Agent. Google hasn't published the list of flaws, so the claim can't be checked independently yet.",
+      "takeaway": "Making a product 'invite only' can signal both power and responsibility, which is a strong position when buyers worry about AI being misused."
+    },
+    {
+      "headline": "Freebuff raises $13.3 million betting ads can pay for free AI coding tools",
+      "date": "Dec 15",
+      "tag": "Pricing",
+      "source": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools",
+      "summary": "Y Combinator-backed Freebuff offers an AI assistant and coding agent that's paid for by small text ads instead of subscriptions. It has more than 1 million users and a $7.5 million annual revenue run rate, and it raised a $13.3 million Series A led by Standard Capital. Next up are 'agentic ads,' where a user can agree to let the agent take an action for an advertiser.",
+      "takeaway": "When everyone charges for something, 'free, paid by ads' can be a business model and a marketing message at the same time."
+    },
+    {
+      "headline": "Copley raises $5 million for AI agents that run B2B ad campaigns",
+      "date": "Dec 16",
+      "tag": "Funding",
+      "source": "https://pulse2.com/copley-raises-5-million-seed-round",
+      "summary": "Boston startup Copley raised a $5 million seed round led by Flybridge for what it calls 'Demand Engineering': marketers set the strategy and guardrails, and AI agents handle research, creative, launch and monitoring across LinkedIn, Google, Meta, ChatGPT and more. It ties campaigns to closed deals through HubSpot and Salesforce, and its new ABM Agent builds campaigns from a list of target accounts. CEO Lou Orfanos said, 'Demand Engineering is the top-of-funnel layer that hasn't been built yet.'",
+      "takeaway": "Coining a new category name like 'Demand Engineering' helps a tiny startup stand out from a crowded field of 'AI marketing tools.'"
+    },
+    {
+      "headline": "Oracle's cloud infrastructure sales jump 146%, but its backlog dips",
+      "date": "Dec 14",
+      "tag": "Earnings",
+      "source": "https://stockanalysis.com/news/orcl-q2-fy2027-earnings-beat/",
+      "summary": "Oracle's quarterly revenue rose 38% to $22.1 billion, beating forecasts, with cloud infrastructure more than doubling to about $10 billion. Its backlog of signed future revenue slipped from $664 billion to $638 billion, even after $42 billion in new cloud deals, and Oracle didn't explain the drop. It spent $30.8 billion on data centers in the quarter, leaving free cash flow at negative $24.4 billion.",
+      "takeaway": "Investors watch future signals like backlog as closely as today's sales, so the story you tell about what's coming matters as much as the results."
+    }
+  ],
+  "sources": [
+    {"name": "Databricks: $8B revenue run-rate and $4B funding", "url": "https://www.databricks.com/company/newsroom/press-releases/databricks-surpasses-8-billion-revenue-run-rate-growing-70-year"},
+    {"name": "PR Newswire: Ramp raises $3B at $78B valuation", "url": "https://www.prnewswire.com/news-releases/ramp-raises-3-billion-at-78-billion-valuation-to-help-businesses-save-more-money-and-get-more-done-302968806.html"},
+    {"name": "AppLovin (SEC filing): Offer for Criteo", "url": "https://www.sec.gov/Archives/edgar/data/0001751008/000119312526498548/d175026dex991.htm"},
+    {"name": "Claude: Connect plugins with your Claude account", "url": "https://claude.com/resources/articles/connect-plugins-with-claude-account"},
+    {"name": "Forbes: Cyera raises $1B", "url": "https://www.forbes.com/sites/rashishrivastava/2026/12/16/meet-the-new-billionaires-guarding-corporate-secrets-from-ai/"},
+    {"name": "TechCrunch: Adobe lets users turn off generative AI", "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/"},
+    {"name": "VentureBeat: Google unveils Gemini Titanium", "url": "https://venturebeat.com/security/google-unveils-gemini-titanium-a-cybersecurity-ai-model-that-found-more-than-100-critical-vulnerabilities-in-48-hours"},
+    {"name": "TechCrunch: Freebuff bets ads can pay for free AI", "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools"},
+    {"name": "Pulse 2.0: Copley raises $5M seed", "url": "https://pulse2.com/copley-raises-5-million-seed-round"},
+    {"name": "StockAnalysis: Oracle Q2 FY2027 earnings", "url": "https://stockanalysis.com/news/orcl-q2-fy2027-earnings-beat/"}
+  ]
+}
