@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-18",
+  "quote": {
+    "text": "I wish upon you ample doses of pain and suffering.",
+    "who": "Jensen Huang, co-founder and CEO of Nvidia (speaking to Stanford students, 2024)"
+  },
+  "term": {
+    "name": "Acquihire",
+    "def": "Buying a company mostly to get its people, not its product or revenue. The team is the prize, and the price tag often gets measured per employee."
+  },
+  "stories": [
+    {
+      "headline": "Google tells outside AI agents: get into Gmail and Drive through our door, or not at all",
+      "date": "Dec 16",
+      "tag": "AI",
+      "source": "https://www.androidauthority.com/google-ai-agent-rules-gmail-drive-mcp-30-day-limit-3747088/",
+      "summary": "Starting February 1, AI tools that read Gmail, Drive and other Workspace data must go through Google's own MCP servers or its Workspace CLI instead of calling regular APIs. They can't keep what they learn, like memories or embeddings, for more than 30 days, and can't use it to train models. A free tier allows 5,000 requests a day per project, and billing for heavier use starts April 1.",
+      "takeaway": "When a platform owns the data your product depends on, it can rewrite the rules overnight, so 'how we connect to your tools' belongs in your risk plan, not just your feature list."
+    },
+    {
+      "headline": "Chipmaker Renesas buys product software company Aras for $2.25 billion",
+      "date": "Dec 17",
+      "tag": "Acquisition",
+      "source": "https://startupfortune.com/renesas-agrees-to-buy-aras-the-plm-software-maker-from-gi-partners/",
+      "summary": "Japan's Renesas is paying $2.25 billion in cash to buy Aras, which makes software that tracks a product from first design all the way to the factory floor. Aras had $175 million in revenue in 2025 and more than 500 customers, and Renesas was already one of them. It pairs with Altium, the circuit board design software Renesas bought in 2024, and should close in the first half of 2027.",
+      "takeaway": "Hardware companies keep buying software because it brings stickier, recurring revenue, and 'we cover the whole lifecycle' is a much bigger story than 'we sell chips.'"
+    },
+    {
+      "headline": "Micron's sales jump 366% and its AI memory is sold out for all of 2027",
+      "date": "Dec 17",
+      "tag": "Earnings",
+      "source": "https://s25.q4cdn.com/621799436/files/doc_financials/2027/q1/Q1-27-Earnings-Deck.pdf",
+      "summary": "Memory maker Micron posted $63.6 billion in quarterly revenue, up 366% from a year ago, and expects about $68 billion next quarter. It says its high-bandwidth memory, the kind AI chips need, is sold out for calendar 2027 with prices and volumes already locked in. Micron expects that whole market to roughly triple next year to nearly $200 billion.",
+      "takeaway": "'Sold out with prices locked in' is the strongest proof of demand there is, and it gives a seller enormous pricing power."
+    },
+    {
+      "headline": "Replit buys open-source coding agent Cline for about $110 million",
+      "date": "Dec 16",
+      "tag": "Acquisition",
+      "source": "https://techstartups.com/2026/12/16/replit-acquires-ai-coding-rival-cline-for-around-110-million-paying-6-5-million-per-employee",
+      "summary": "AI coding company Replit bought rival Cline in a stock deal worth around $110 million, which works out to about $6.5 million for each of Cline's 17 engineers and researchers. Cline's code was already public, with more than 72,000 GitHub stars, so the real prize was the team and its enterprise relationships with customers like Salesforce and SAP. It also gives Replit an open-source option for big companies that are wary of closed tools.",
+      "takeaway": "An open-source product can be a powerful door-opener with enterprise buyers who worry about getting locked in to one vendor."
+    },
+    {
+      "headline": "Perplexity launches a coding agent that lets you swap AI models mid-task",
+      "date": "Dec 17",
+      "tag": "AI",
+      "source": "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering",
+      "summary": "Perplexity for Engineering is a coding agent that runs on your laptop, a remote server or the cloud, and lets engineers switch between AI models from different companies without losing their work. It comes included with Pro and Max plans, and enterprise teams talk to sales. Perplexity even offers to move over people's chats and settings from Claude Code or Codex.",
+      "takeaway": "Making it painless to switch from a competitor, by importing their settings, removes one of the biggest reasons buyers stay put."
+    },
+    {
+      "headline": "Launchpoint raises $45 million to make creator marketing work like buying ads",
+      "date": "Dec 16",
+      "tag": "Funding",
+      "source": "https://www.launchpointhq.com/fundraise-announcement",
+      "summary": "New York startup Launchpoint raised a $45 million Series A led by Lerer Hippeau, with Goodwater and Google Ventures joining. It wants to make paying creators to promote your product as easy and programmatic as running paid ads, and counts Unilever, Uber and Capital One as customers. CEO Tristan Rhee put it simply: 'People don't buy from companies. They buy from people.'",
+      "takeaway": "Even big brands are shifting budget toward real people talking about their product, because trust travels person to person."
+    },
+    {
+      "headline": "Pocket's AI note-taker hits 600,000 devices sold and a $200 million run rate",
+      "date": "Dec 17",
+      "tag": "AI",
+      "source": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
+      "summary": "Pocket, a credit-card-sized recorder that sticks to the back of your phone, has sold more than 600,000 units, almost five times its June number. Its annualized revenue doubled to $200 million, with software making up 30% to 40% of it, and over 1,000 teams use its team plan. Next up is an agent, to be shown at CES, that turns your notes into actions like drafting emails and sorting Slack messages.",
+      "takeaway": "A gadget can be the front door to a subscription business, and the move from consumer to teams to enterprise is a classic growth path."
+    },
+    {
+      "headline": "Meta opens its Muse voice model to developers at 2 cents a minute",
+      "date": "Dec 17",
+      "tag": "Pricing",
+      "source": "https://thenewstack.io/meta-muse-realtime-voice/",
+      "summary": "Meta made Muse Realtime Voice, the speech model behind its Muse assistant, available to developers through its API and on LiveKit and Pipecat. It costs $0.02 per minute, undercutting Google's Gemini Live 1 at up to $0.023 and OpenAI's voice models at $0.05. It scores a bit below Google's newest voice model on benchmarks and offers 200-plus voices.",
+      "takeaway": "When you're not the best on quality, being the cheapest good-enough option is a clear and honest position to win on."
+    },
+    {
+      "headline": "Vertical comes out of stealth with $15 million for 'AI teammates' for engineers",
+      "date": "Dec 17",
+      "tag": "Funding",
+      "source": "https://resiliencemedia.co/londons-vertical-exits-stealth-with-15m-to-build-ai-teammates-for-engineers/",
+      "summary": "London-based Vertical raised $15 million led by Founders Fund and Creandum to build an AI system that works alongside human engineers on design. It already has five customers in areas like nuclear energy, satellites and batteries. CEO Peter Dolan said, 'Engineers don't need more tools. They need teammates.'",
+      "takeaway": "Framing your product as a 'teammate' instead of a 'tool' changes how buyers value it, more like a hire than a software license."
+    },
+    {
+      "headline": "Crux raises $100 million to help finance the power AI needs",
+      "date": "Dec 17",
+      "tag": "Funding",
+      "source": "https://techcrunch.com/2026/12/17/crux-raises-100m-series-c-to-help-finance-energy-for-the-ai-buildout/",
+      "summary": "Energy finance platform Crux raised a $100 million Series C led by G2 Venture Partners and California's teachers' pension fund CalSTRS. It connects energy project developers with lenders and investors, and says deals on its platform close about 30% faster than the industry average. CEO Alfred Johnson said the world must build 'trillions of dollars of infrastructure' to keep up with rising power demand.",
+      "takeaway": "Riding a giant trend like the AI power crunch lets a niche fintech pitch itself as essential infrastructure, not a nice-to-have."
+    }
+  ],
+  "sources": [
+    {"name": "Android Authority: Google's new rules for AI agents in Workspace", "url": "https://www.androidauthority.com/google-ai-agent-rules-gmail-drive-mcp-30-day-limit-3747088/"},
+    {"name": "Startup Fortune: Renesas agrees to buy Aras", "url": "https://startupfortune.com/renesas-agrees-to-buy-aras-the-plm-software-maker-from-gi-partners/"},
+    {"name": "Micron: Fiscal Q1 2027 earnings deck", "url": "https://s25.q4cdn.com/621799436/files/doc_financials/2027/q1/Q1-27-Earnings-Deck.pdf"},
+    {"name": "Tech Startups: Replit acquires Cline", "url": "https://techstartups.com/2026/12/16/replit-acquires-ai-coding-rival-cline-for-around-110-million-paying-6-5-million-per-employee"},
+    {"name": "Perplexity: Introducing Perplexity for Engineering", "url": "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering"},
+    {"name": "Launchpoint: $45M Series A announcement", "url": "https://www.launchpointhq.com/fundraise-announcement"},
+    {"name": "TechCrunch: Pocket sells 600K devices", "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/"},
+    {"name": "The New Stack: Meta Muse Realtime Voice", "url": "https://thenewstack.io/meta-muse-realtime-voice/"},
+    {"name": "Resilience Media: Vertical raises $15M", "url": "https://resiliencemedia.co/londons-vertical-exits-stealth-with-15m-to-build-ai-teammates-for-engineers/"},
+    {"name": "TechCrunch: Crux raises $100M Series C", "url": "https://techcrunch.com/2026/12/17/crux-raises-100m-series-c-to-help-finance-energy-for-the-ai-buildout/"}
+  ]
+}
