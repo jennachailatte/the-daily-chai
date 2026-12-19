@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-19",
+  "quote": {
+    "text": "Make it simple. Make it memorable. Make it inviting to look at. Make it fun to read.",
+    "who": "Leo Burnett, founder of the Leo Burnett advertising agency"
+  },
+  "term": {
+    "name": "Zero data retention (ZDR)",
+    "def": "A promise that the AI provider keeps no copy of what you send it or what it sends back once the request is done. For banks, hospitals and law firms, it's often a must-have before they'll sign."
+  },
+  "stories": [
+    {
+      "headline": "Google launches Gemini Helium, a cheaper model for heavy AI workloads",
+      "date": "Dec 18",
+      "tag": "Pricing",
+      "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "summary": "Gemini Helium is Google's new model built for speed and big volumes of work, like coding and running lots of small AI helpers at once. It costs $1.50 per million input tokens and $7.50 per million output tokens, and Google says it matches its last model's top score while using over 40% fewer output tokens. It's rolling out to developers, businesses through Gemini and Workspace, and free users in the Gemini app.",
+      "takeaway": "'Same smarts, fewer tokens' is really a pricing story, because when customers pay per token, efficiency is the discount."
+    },
+    {
+      "headline": "Robinhood lets AI agents trade for you inside ChatGPT, Muse and Grok",
+      "date": "Dec 17",
+      "tag": "AI",
+      "source": "https://robinhood.com/newsroom/robinhood-muse-chatgpt-grokbot/",
+      "summary": "Robinhood customers can now connect ChatGPT, Meta's Muse or Grok Bot to a separate trading account to research stocks, review their portfolio and propose or place trades in stocks, options and crypto. Trades through ChatGPT and Muse need a human to approve them, while Grok users can choose to switch that off. Over 250,000 customers have opened an agent trading account since May, and agents make more than 100 million tool calls a day.",
+      "takeaway": "Showing up where customers already spend their time, even inside someone else's AI app, can matter as much as your own app."
+    },
+    {
+      "headline": "Alibaba's AI sales hit their yearly goal three months early",
+      "date": "Dec 18",
+      "tag": "Earnings",
+      "source": "https://www.scmp.com/tech/big-tech/article/3378573/alibabas-happywan-model-powers-ai-revenue-chinese-tech-giant-surpasses-growth-target",
+      "summary": "Alibaba's yearly recurring revenue from its AI models and apps passed 30 billion yuan, about $4.5 billion, beating its target for the financial year with three months to spare. A big boost came from HappyWan, a video model launched this month that can make 45-second clips in one go. Daily revenue from Alibaba's video models jumped 250% the week after it came out.",
+      "takeaway": "One standout launch can move a whole business line, so a single hero product is often worth more than a dozen small updates."
+    },
+    {
+      "headline": "Meta reportedly plans a business version of its Muse assistant",
+      "date": "Dec 17",
+      "tag": "AI",
+      "source": "https://cryptobriefing.com/meta-enterprise-version-muse-ai-assistant/",
+      "summary": "According to The Information, Meta wants to bring Muse, its personal AI agent, into the office with an enterprise version in the first half of 2027. Muse already costs $20 or $100 a month for consumers, and Meta started testing team access and business app connections for professional subscribers this month. It would sit under Meta's new Enterprise Platform, led by former MongoDB CEO CJ Desai.",
+      "takeaway": "Going from consumer favorite to workplace tool is a well-worn path, but the hard part is earning the trust IT buyers demand."
+    },
+    {
+      "headline": "Intranet maker Interact buys rival Haiilo to reach $100 million in recurring revenue",
+      "date": "Dec 17",
+      "tag": "Acquisition",
+      "source": "https://www.reworked.co/digital-workplace/interact-buys-haiilo/",
+      "summary": "UK-based Interact, which makes company intranets, agreed to buy Haiilo, a German company focused on employee communications and advocacy. Together they'll have about $100 million in contracted yearly revenue and more than 2,000 customers in at least 38 countries. Terms weren't shared, and the deal should close in early 2027.",
+      "takeaway": "In a crowded category, merging with a rival is a fast way to become 'the leader' and give buyers a safer-feeling choice."
+    },
+    {
+      "headline": "Tecsys agrees to go private in an $897 million (Canadian) deal",
+      "date": "Dec 15",
+      "tag": "Acquisition",
+      "source": "https://betakit.com/tsx-listed-supply-chain-software-firm-tecsys-to-go-private-in-897-million-deal/",
+      "summary": "Private equity firm Haveli Investments is buying Tecsys, which makes supply chain software mostly for hospitals and medical distributors, for $60 a share in cash. That's a 56% premium over its recent stock price. CEO Peter Brereton said going private gives 'greater flexibility to focus on our long-term strategy.'",
+      "takeaway": "Niche software with loyal customers in a critical industry like healthcare is exactly what investors love to pay up for."
+    },
+    {
+      "headline": "Anthropic lets apps built on Claude promise customers zero data retention",
+      "date": "Dec 17",
+      "tag": "AI",
+      "source": "https://www.unite.ai/anthropic-extends-zero-data-retention-beta-to-eligible-end-customers/",
+      "summary": "Approved companies building on Claude can now offer their own customers zero data retention, with prompts and answers stored only in storage the customer or provider controls. Anthropic and the cloud provider keep no copy. It's in public beta on Claude's own platform, AWS and Google Cloud, and testers include legal AI company Harvey.",
+      "takeaway": "A privacy guarantee can be a feature you sell, and as one tester's CTO put it, for banking customers it 'isn't optional.'"
+    },
+    {
+      "headline": "Ellipsis Health raises $70 million for an AI care manager, with Salesforce and CVS backing it",
+      "date": "Dec 17",
+      "tag": "Funding",
+      "source": "https://siliconangle.com/2026/12/17/healthcare-ai-startup-ellipsis-health-raises-70m-for-its-sage-care-manager/",
+      "summary": "Ellipsis Health's AI, called Sage, calls and texts patients to check on their needs and flag problems to the right clinician. The Series B was co-led by CVS Health Ventures and Salesforce, and CVS and Duke Health are customers. The company says it grew eightfold in the last 12 months.",
+      "takeaway": "When your customers also invest in you, that's powerful social proof to put in front of the next buyer."
+    },
+    {
+      "headline": "Savitar raises $45 million to be the 'AI operating system' for utilities",
+      "date": "Dec 18",
+      "tag": "Funding",
+      "source": "https://siliconangle.com/2026/12/18/savitar-enterprises-raises-45m-for-its-ai-operating-system-for-energy-and-utilities/",
+      "summary": "Savitar helps energy and utility companies inspect, maintain and protect things like pipelines and gas meters, using AI to decide which repairs come first. It already works with five of the top 10 US utility operators, and repeat customers make up 90% of its revenue. The money will go toward growing in the US and the Middle East.",
+      "takeaway": "'90% of revenue from repeat customers' is a proof point that tells buyers the product keeps delivering after the first sale."
+    },
+    {
+      "headline": "Google will pay $1 billion to settle claims over Gemini and kids",
+      "date": "Dec 16",
+      "tag": "Policy",
+      "source": "https://stockanalysis.com/news/google-1b-ftc-settlement-children-ai/",
+      "summary": "The FTC says Google offered Gemini to children under 13 without getting parents' permission first. Google agreed to pay $1 billion, reportedly the largest children's privacy settlement yet, and to let parents and schools pick a search mode with no AI answers. Parents can also switch Gemini off entirely.",
+      "takeaway": "Turning a new AI feature on by default can speed up adoption, but it can also backfire badly when the users can't really say yes."
+    }
+  ],
+  "sources": [
+    {"name": "Google: Introducing Gemini Helium", "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"},
+    {"name": "Robinhood: Agentic trading in Muse, ChatGPT and Grok Bot", "url": "https://robinhood.com/newsroom/robinhood-muse-chatgpt-grokbot/"},
+    {"name": "South China Morning Post: Alibaba's AI revenue passes its target", "url": "https://www.scmp.com/tech/big-tech/article/3378573/alibabas-happywan-model-powers-ai-revenue-chinese-tech-giant-surpasses-growth-target"},
+    {"name": "Crypto Briefing: Meta plans an enterprise Muse", "url": "https://cryptobriefing.com/meta-enterprise-version-muse-ai-assistant/"},
+    {"name": "Reworked: Interact buys Haiilo", "url": "https://www.reworked.co/digital-workplace/interact-buys-haiilo/"},
+    {"name": "BetaKit: Tecsys to go private", "url": "https://betakit.com/tsx-listed-supply-chain-software-firm-tecsys-to-go-private-in-897-million-deal/"},
+    {"name": "Unite.AI: Anthropic extends zero data retention beta", "url": "https://www.unite.ai/anthropic-extends-zero-data-retention-beta-to-eligible-end-customers/"},
+    {"name": "SiliconANGLE: Ellipsis Health raises $70M", "url": "https://siliconangle.com/2026/12/17/healthcare-ai-startup-ellipsis-health-raises-70m-for-its-sage-care-manager/"},
+    {"name": "SiliconANGLE: Savitar Enterprises raises $45M", "url": "https://siliconangle.com/2026/12/18/savitar-enterprises-raises-45m-for-its-ai-operating-system-for-energy-and-utilities/"},
+    {"name": "Stock Analysis: Google's $1B FTC settlement", "url": "https://stockanalysis.com/news/google-1b-ftc-settlement-children-ai/"}
+  ]
+}
