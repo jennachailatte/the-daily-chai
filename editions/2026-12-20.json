@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-20",
+  "quote": {
+    "text": "People do not buy goods and services. They buy relations, stories and magic.",
+    "who": "Seth Godin, marketer, author and founder of Yoyodyne"
+  },
+  "term": {
+    "name": "Surveillance pricing",
+    "def": "Charging different people different prices based on their personal data, like their browsing or shopping history. Regulators are starting to push back, so it's a word to know if you ever work on pricing."
+  },
+  "stories": [
+    {
+      "headline": "Anthropic will stop Claude from helping build rival AI models, and some users are mad",
+      "date": "Dec 18",
+      "tag": "AI",
+      "source": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "summary": "Starting with its next Opus model, Anthropic will block requests about core AI-building work like pretraining data, tokenizers, model designs and scaling, for every user by default. Blocked work falls back to an older Claude model automatically in its apps, and API developers can opt in to that. Some well-known AI figures answered with a #DeClaude campaign urging people to cancel.",
+      "takeaway": "When you take something away from customers, explain the why clearly and early, because the backlash will write its own story if you don't."
+    },
+    {
+      "headline": "CarMax says AI now answers every single inbound call",
+      "date": "Dec 17",
+      "tag": "AI",
+      "source": "https://aimmediahouse.com/retail/carmax-says-ai-handles-every-inbound-call-call-center-staff-is-down-to-900",
+      "summary": "On its earnings call, CarMax's CEO said AI handles 100% of inbound calls to its customer center and stores, plus 60% of first collection calls. Staff in that customer center fell from more than 3,000 to 900, and cost per car sold dropped 9%. The call transcript names Sierra and Salient as the AI vendors behind it.",
+      "takeaway": "A big-name customer saying '100%' on an earnings call is the kind of proof point AI vendors dream of putting in their pitch decks."
+    },
+    {
+      "headline": "Meta's Muse assistant will share your interests with Facebook and Instagram",
+      "date": "Dec 18",
+      "tag": "Privacy",
+      "source": "https://www.axios.com/2026/12/19/meta-muse-ai-ad-targeting-privacy",
+      "summary": "A new feature called 'Interests' lets Muse pass a summary of your interests and shopping preferences to Facebook and Instagram. It's on by default for new Muse users who have other Meta profiles, while existing users have to opt in, and Meta says it won't use the data to personalize ads before March 31. Meta also wouldn't promise that people who opt out get the same features, pricing or usage limits.",
+      "takeaway": "Chats with an AI assistant are becoming ad data, so expect buyers to ask hard questions about where their conversations end up."
+    },
+    {
+      "headline": "Palo Alto Networks buys Clutch Security to keep track of AI agents' logins",
+      "date": "Dec 17",
+      "tag": "Acquisition",
+      "source": "https://www.calcalistech.com/ctechnews/article/46krmv61s",
+      "summary": "Clutch maps the API keys, tokens and service accounts that AI agents and software use, so security teams can see what each agent can reach. Palo Alto didn't share a price, but Calcalist had reported talks at about $500 million. Clutch was founded in late 2023 and had raised about $28.5 million.",
+      "takeaway": "'Agent identity' barely existed as a category two years ago, which shows how fast a new problem can become a half-billion-dollar product."
+    },
+    {
+      "headline": "Inworld cuts its speech-to-text price to 10 cents an hour",
+      "date": "Dec 19",
+      "tag": "Pricing",
+      "source": "https://syncai.news/article/inworld-ai-releases-realtime-stt-1-5-58-ms-speech-to-text-at-0-10-an-hour-3a6f36",
+      "summary": "Inworld's new Realtime STT-1.5 turns speech into text for voice agents, and it dropped the price from $0.15 to $0.10 per audio hour on every self-serve plan. That's about a quarter of what some big rivals list, like Deepgram at $0.39 and AssemblyAI at $0.45. Inworld also says it makes 34% fewer mistakes than its last version.",
+      "takeaway": "Putting your price right next to your rivals' prices is a bold move, and it only works when the gap is big enough to grab attention."
+    },
+    {
+      "headline": "KIME raises €5.8 million to help brands get recommended by AI chatbots",
+      "date": "Dec 17",
+      "tag": "Funding",
+      "source": "https://tech.eu/2026/12/17/kime-raises-eur58m-to-help-companies-market-to-ai-agents/",
+      "summary": "KIME, based in Copenhagen and Stockholm, shows companies how ChatGPT, Claude and Gemini describe and recommend their brand. Then its AI agents do the work to improve that, both for free and through AI advertising. It has signed customers in more than 25 countries since launching in autumn 2025.",
+      "takeaway": "Marketing to AI agents is turning into its own job, so knowing how chatbots talk about your brand is a skill worth building now."
+    },
+    {
+      "headline": "Energy trading marketplace enmacc raises €75 million",
+      "date": "Dec 17",
+      "tag": "Funding",
+      "source": "https://www.thesaasnews.com/news/enmacc-raises-75m-series-c/",
+      "summary": "Munich-based enmacc runs a digital marketplace where utilities, trading houses and banks trade energy and environmental commodities directly. Sixth Street led the Series C. The money goes to growing across Europe, possibly buying other companies, and building AI agents that can help arrange trades.",
+      "takeaway": "Even old-school industries like energy trading now pitch 'agents' as the next step, so AI is becoming part of almost every growth story."
+    },
+    {
+      "headline": "New York's governor vetoes a statewide ban on surveillance pricing",
+      "date": "Dec 19",
+      "tag": "Policy",
+      "source": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/",
+      "summary": "Gov. Kathy Hochul said she'll veto a bill banning prices based on shoppers' personal data, saying she doesn't want to stop honest businesses from offering real savings. Oddly, that's good news for the ban's fans, because New York City's own ban, passed Dec 12, would have been overridden by the state law. The city's ban takes effect in December 2027.",
+      "takeaway": "Personalized pricing is getting regulated city by city, so pricing teams need to watch the local rules, not just the national ones."
+    },
+    {
+      "headline": "Tencent adds Alibaba's top model to its work agent, paying users first",
+      "date": "Dec 19",
+      "tag": "AI",
+      "source": "https://pandaily.com/tencent-workbuddy-integrates-alibaba-qwen4-max-model",
+      "summary": "Tencent's WorkBuddy, a desktop work assistant that lets you switch between AI models, now includes Alibaba's Qwen4-Max. Because computing power is limited, paying subscribers get it first, and everyone else gets it gradually. WorkBuddy already offered models from DeepSeek, MiniMax, Zhipu and Moonshot.",
+      "takeaway": "Early access for paying users turns a limit (not enough chips) into a reason to upgrade."
+    },
+    {
+      "headline": "ServiceNow patches a critical AI Platform flaw that hackers already used",
+      "date": "Dec 18",
+      "tag": "Security",
+      "source": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+      "summary": "The bug, rated 9.3 out of 10, let someone who wasn't logged in break out of ServiceNow's safety sandbox and run their own code. ServiceNow says it saw 'limited exploitation' before fixing it and contacted affected customers directly. Hosted customers are already patched, and self-hosted ones are told to update as soon as possible.",
+      "takeaway": "Contacting affected customers directly and quickly is how you keep their trust when the news is bad."
+    }
+  ],
+  "sources": [
+    {"name": "Anthropic: Expanding safeguards on AI research", "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"},
+    {"name": "AIM Media House: CarMax says AI handles every inbound call", "url": "https://aimmediahouse.com/retail/carmax-says-ai-handles-every-inbound-call-call-center-staff-is-down-to-900"},
+    {"name": "Axios: Meta's Muse and ad targeting", "url": "https://www.axios.com/2026/12/19/meta-muse-ai-ad-targeting-privacy"},
+    {"name": "Calcalist: Palo Alto Networks to buy Clutch Security", "url": "https://www.calcalistech.com/ctechnews/article/46krmv61s"},
+    {"name": "SyncAI News: Inworld Realtime STT-1.5", "url": "https://syncai.news/article/inworld-ai-releases-realtime-stt-1-5-58-ms-speech-to-text-at-0-10-an-hour-3a6f36"},
+    {"name": "Tech.eu: KIME raises €5.8M", "url": "https://tech.eu/2026/12/17/kime-raises-eur58m-to-help-companies-market-to-ai-agents/"},
+    {"name": "The SaaS News: enmacc raises €75M", "url": "https://www.thesaasnews.com/news/enmacc-raises-75m-series-c/"},
+    {"name": "TechCrunch: Hochul's veto and the NYC surveillance pricing ban", "url": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/"},
+    {"name": "Pandaily: Tencent WorkBuddy adds Qwen4-Max", "url": "https://pandaily.com/tencent-workbuddy-integrates-alibaba-qwen4-max-model"},
+    {"name": "The Hacker News: Critical ServiceNow AI Platform bug", "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html"}
+  ]
+}
