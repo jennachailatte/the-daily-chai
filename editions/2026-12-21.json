@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-21",
+  "quote": {
+    "text": "We're selling better organizations, better teams.",
+    "who": "Stewart Butterfield, co-founder and CEO of Slack (\"We Don't Sell Saddles Here\" memo, 2013)"
+  },
+  "term": {
+    "name": "Churn",
+    "def": "The share of customers who cancel or don't renew over a period of time. Lower churn means people stick around, which is why companies build loyalty perks and 'wait, don't go!' screens."
+  },
+  "stories": [
+    {
+      "headline": "Musk's rule for Grok Bot: pay enough to break even, or let it learn from you",
+      "date": "Dec 19",
+      "tag": "Pricing",
+      "source": "https://cellcog.ai/blog/grok-bot-break-even-training-data/",
+      "summary": "Explaining Grok Bot's usage limits, Elon Musk posted that 'either revenue must be at least break even' or 'the user must allow Grok to train on the data.' A day later he said training mostly means seeing failed tasks so the team knows what to fix. Grok Bot comes inside X subscriptions from $30 a month, with usage shown only as multiples like 4x or 50x, not real numbers.",
+      "takeaway": "Saying the quiet part out loud (we can't lose money AND learn nothing) makes your pricing logic easy to grasp, but expect people to ask what 'training on my data' really means."
+    },
+    {
+      "headline": "Anthropic joins the Nasdaq 100 this morning, about a month after going public",
+      "date": "Dec 21",
+      "tag": "Finance",
+      "source": "https://news.bloombergtax.com/artificial-intelligence/anthropic-to-join-nasdaq-100-at-annual-index-review",
+      "summary": "Anthropic was added to the Nasdaq 100 before the market opened today, as part of the index's yearly December reshuffle. A JPMorgan analyst estimated the move would create more than $12 billion in demand for its shares, since index funds have to buy in. Bloomberg noted the stock was up more than 45% when the change was announced.",
+      "takeaway": "Index funds buying your stock automatically is a reminder that sometimes distribution is the product: get into the default bundle and the buyers come to you."
+    },
+    {
+      "headline": "OpenAI is reportedly testing a loyalty program for ChatGPT subscribers",
+      "date": "Dec 20",
+      "tag": "AI",
+      "source": "https://cryptobriefing.com/openai-chatgpt-loyalty-program-plus-pro",
+      "summary": "A feature codenamed 'Persimmon' would give ChatGPT Plus and Pro subscribers bonuses as they hit membership milestones, according to TestingCatalog. The rewards look like extra usage credits, not discounts, and the cancel screen would show gifts you haven't earned yet. OpenAI hasn't commented, and the feature may change or never launch.",
+      "takeaway": "Rewarding loyalty with more of the product (credits) instead of discounts keeps your price intact, and showing those rewards at cancel time is a classic churn-saver."
+    },
+    {
+      "headline": "Physical Intelligence raises $1.5 billion at a $20.6 billion valuation and shows off π1",
+      "date": "Dec 17",
+      "tag": "Funding",
+      "source": "https://thenextweb.com/news/physical-intelligence-1-5bn-20-6bn-valuation-pi1",
+      "summary": "Forbes reported that the robot-brain startup raised $1.5 billion led by Avenir and Lux Capital, and Reuters put its total funding above $3.5 billion. It also unveiled π1, a model that turns plain-English instructions into robot movements and can work for nearly seven minutes on its own, up from 39 seconds for the last version. Partners can use its models through an API.",
+      "takeaway": "Turning '39 seconds' into 'almost seven minutes' is a before-and-after stat anyone can understand, which beats a wall of benchmark scores."
+    },
+    {
+      "headline": "STMicro signs a multibillion-dollar deal to sell lasers to AWS, and hands over warrants",
+      "date": "Dec 16",
+      "tag": "Partnership",
+      "source": "https://stockanalysis.com/news/stmicro-amazon-laser-chip-deal-warrants/",
+      "summary": "STMicroelectronics will supply AWS with lasers that move data between AI chips as light instead of through copper. As part of the deal, AWS gets warrants to buy up to 13.6 million ST shares at about $40.80 each, unlocked mostly as it pays for lasers. ST shares rose about 7.6% before the market opened.",
+      "takeaway": "Giving a giant customer a slice of upside in your company is a powerful way to lock in a long-term deal, as long as you're okay with them owning a bit of you."
+    },
+    {
+      "headline": "Mistral launches two open models and pitches Europe off Chinese AI",
+      "date": "Dec 17",
+      "tag": "AI",
+      "source": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+      "summary": "Mistral released Nano and Flash 5, two open-weight models it says are cheap to run. Flash 5 is said to match DeepSeek's V4.1 Flash while being about seven times smaller than Moonshot's Kimi. Mistral's science VP said most of its customers want to run models on their own servers so their data stays put, and that European companies no longer need Chinese open models.",
+      "takeaway": "When you can't be the biggest, sell what your buyers worry about most: here it's 'your data stays in your building, and in Europe.'"
+    },
+    {
+      "headline": "Deere paid $251 million for orchard-scanning AI startup Orchard AI",
+      "date": "Dec 21",
+      "tag": "Acquisition",
+      "source": "https://www.freshplaza.com/north-america/article/9904457/deere-acquires-u-s-orchard-ai-startup-for-us-251-million/",
+      "summary": "Deere's annual report revealed the price it paid for Orchard Robotics, which puts AI cameras on farm vehicles to count and size fruit on every tree and vine. The deal closed in November, and the startup had raised just over $25 million. It joins Deere's earlier robotics buys like Blue River and Bear Flag.",
+      "takeaway": "Big legacy brands often buy their AI story instead of building it, so a startup that fits neatly into their product line can be worth about 10x what it raised."
+    },
+    {
+      "headline": "Nitro repackages its PDF plans and bundles e-signatures into a $15 'Pro+' tier",
+      "date": "Dec 20",
+      "tag": "Pricing",
+      "source": "https://pricingsaas.com/companies/gonitro/diffs/2026W52",
+      "summary": "Nitro renamed its $15-per-user Standard plan to Pro+ and packed in e-signatures, smart redaction, automation tools and single sign-on. It also added a new $13 PDF Editor plan and split its pricing page into Individual and Business tabs. The list price didn't go up; what you get for it did.",
+      "takeaway": "Rebundling at the same price is a sneaky-good way to fight cheaper rivals and nudge people toward features they'd never have bought on their own."
+    },
+    {
+      "headline": "Deutsche Telekom and Bavaria plan a 'sovereign AI gigafactory' on an old US Army base",
+      "date": "Dec 21",
+      "tag": "Infrastructure",
+      "source": "https://dealroom.co/news/183786-deutsche-telekom-bavaria-plan-sovereign-ai-gigafactory-in-schweinfurt/",
+      "summary": "The two signed a memorandum of understanding for a roughly 220-megawatt AI data center near Schweinfurt, about the size of 17 football fields. A first, smaller phase is targeted to start running in 2027, and Telekom plans to bid for EU AI gigafactory funding by December 30. Nobody has said how much it will cost.",
+      "takeaway": "'Sovereign' has become a selling word in Europe, so if your buyers are there, be ready to answer exactly where their data lives."
+    },
+    {
+      "headline": "Sablefell raises $7 million to build Europe's own AI cyber defenders",
+      "date": "Dec 18",
+      "tag": "Security",
+      "source": "https://www.balderton.com/news/sablefell-raises-7m-to-build-europes-own-defences-against-a-rising-tide-of-ai-enabled-cyber-threats/",
+      "summary": "The London startup's pre-seed round was led by Balderton, with Seedcamp, Revent and Entrepreneurs First joining. It builds defensive AI models tailored to the systems each organization runs, aimed at critical infrastructure, big companies and governments. Its founders come from Palantir and Mimecast.",
+      "takeaway": "Naming a very specific buyer (power grids, governments) on day one makes a tiny startup sound focused, not small."
+    }
+  ],
+  "sources": [
+    {"name": "CellCog: Musk on Grok Bot break-even or training data", "url": "https://cellcog.ai/blog/grok-bot-break-even-training-data/"},
+    {"name": "Bloomberg: Anthropic to join Nasdaq 100", "url": "https://news.bloombergtax.com/artificial-intelligence/anthropic-to-join-nasdaq-100-at-annual-index-review"},
+    {"name": "Crypto Briefing: OpenAI tests a ChatGPT loyalty program", "url": "https://cryptobriefing.com/openai-chatgpt-loyalty-program-plus-pro"},
+    {"name": "TNW: Physical Intelligence raises $1.5bn, launches π1", "url": "https://thenextweb.com/news/physical-intelligence-1-5bn-20-6bn-valuation-pi1"},
+    {"name": "Stock Analysis: STMicro's laser deal with Amazon", "url": "https://stockanalysis.com/news/stmicro-amazon-laser-chip-deal-warrants/"},
+    {"name": "TechCrunch: Mistral's two new models", "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"},
+    {"name": "FreshPlaza: Deere buys Orchard AI", "url": "https://www.freshplaza.com/north-america/article/9904457/deere-acquires-u-s-orchard-ai-startup-for-us-251-million/"},
+    {"name": "PricingSaaS Pulse: Nitro's new plans", "url": "https://pricingsaas.com/companies/gonitro/diffs/2026W52"},
+    {"name": "Dealroom: Deutsche Telekom's AI gigafactory", "url": "https://dealroom.co/news/183786-deutsche-telekom-bavaria-plan-sovereign-ai-gigafactory-in-schweinfurt/"},
+    {"name": "Balderton: Sablefell raises $7M", "url": "https://www.balderton.com/news/sablefell-raises-7m-to-build-europes-own-defences-against-a-rising-tide-of-ai-enabled-cyber-threats/"}
+  ]
+}
