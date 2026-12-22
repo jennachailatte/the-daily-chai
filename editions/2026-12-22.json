@@ -1,0 +1,135 @@
+{
+  "date": "2026-12-22",
+  "quote": {
+    "text": "Ideas are easy. Execution is everything.",
+    "who": "John Doerr, investor and chairman of Kleiner Perkins (Measure What Matters, 2018)"
+  },
+  "term": {
+    "name": "Early access program",
+    "def": "Letting a small, hand-picked group of customers use a product before everyone else. You get feedback and glowing quotes, they get a head start, and everyone outside gets curious."
+  },
+  "stories": [
+    {
+      "headline": "SAP is in exclusive talks to buy AI planning startup Pigment, reportedly for $3 billion",
+      "date": "Dec 22",
+      "tag": "Acquisition",
+      "source": "https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html",
+      "summary": "Pigment makes software that helps finance teams plan budgets and get quick answers from their company data, including through Claude and ChatGPT. The price wasn't announced, but a source told CNBC it's $3 billion, which would be SAP's biggest deal since Qualtrics in 2019. Pigment's two founders would stay in charge, and the deal is expected to close in the first half of 2027.",
+      "takeaway": "When a giant buys a younger rival, the first thing customers want to know is 'what happens to my product?', so have that answer ready on day one, like Pigment did by saying its founders and products are staying."
+    },
+    {
+      "headline": "OpenAI launches ChatGPT for Marketing, and it wants to help write your campaign brief",
+      "date": "Dec 18",
+      "tag": "Product launch",
+      "source": "https://openai.com/index/market-beyond-your-means",
+      "summary": "A new Marketing plugin lets ChatGPT learn your brand guidelines, customer research and past campaigns, then help plan, create and measure the next one. Adweek reports it connects to nearly 50 tools, with names like HubSpot, Canva, Figma and Salesforce on the list. It's rolling out to paid plans from Plus up, but not to Free or Go.",
+      "takeaway": "The pitch, 'market beyond your means,' sells the feeling of having a bigger team instead of listing features. It's also a tool worth trying yourself, since product marketing briefs are one of its listed uses."
+    },
+    {
+      "headline": "OpenAI opens an invite-only club for its most advanced AI",
+      "date": "Dec 21",
+      "tag": "Go-to-market",
+      "source": "https://www.cio.com/article/4264271/openai-launches-invite-only-voyager-program-to-build-custom-ai-with-enterprises.html",
+      "summary": "The program is called Voyager, and it gives a small group of companies early access to unreleased models, starting with one named GPT-Ada. AMD and Shopify have already tested it, and a Shopify engineer said it got further on some of his hardest problems in two hours than earlier models had in days. OpenAI hasn't shared pricing or said when more people can get in.",
+      "takeaway": "A small invite-only launch creates buzz and gives you customer quotes before the big release. 'Two hours versus days' does more selling than any spec sheet."
+    },
+    {
+      "headline": "Microsoft's CEO says AI labs are selling the fix for a problem they made",
+      "date": "Dec 21",
+      "tag": "Security",
+      "source": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it",
+      "summary": "In a blog post, Satya Nadella warned against a world where every new AI model means businesses 'pay more, just to be as secure as it was the day before.' He borrowed Jamie Dimon's line about 'buying a fire extinguisher from the arsonists.' TechCrunch points out that Microsoft itself makes billions from OpenAI.",
+      "takeaway": "One vivid image travels further than a whole essay. If you sell by pointing at a scary problem, make sure nobody can say you caused it."
+    },
+    {
+      "headline": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6 without raising prices",
+      "date": "Dec 21",
+      "tag": "AI",
+      "source": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "summary": "Anthropic says both models are better at coding, analysis and design, and cost the same per token as the versions they replace. Sonnet 5.6 is now the default on the free plan, and eligible paid plans get up to double the usage through January 3. Anthropic also says its new safeguards are strict for now and may block some legitimate work.",
+      "takeaway": "'Better, same price' is one of the easiest upgrade stories to tell, and a holiday usage boost gives people a reason to try it this week instead of someday."
+    },
+    {
+      "headline": "Shopify's new Shell app lets AI agents build custom software for your shop",
+      "date": "Dec 21",
+      "tag": "Product launch",
+      "source": "https://www.shopify.com/news/introducing-shell",
+      "summary": "Shell is an experimental app where AI agents build store pages, business apps and automations around how each merchant works. Changes wait in a draft for review by default, and it's included with every Shopify plan. It's the first release from Shopify Labs, which cheerfully warns people to expect 'sharp edges.'",
+      "takeaway": "Putting an early product under a 'Labs' label sets expectations up front, so you can ship sooner without denting trust in the main brand."
+    },
+    {
+      "headline": "AI note-taker Plaud raises $73 million and expects to double its sales",
+      "date": "Dec 21",
+      "tag": "Funding",
+      "source": "https://www.inc.com/aaron-mok/this-note-taking-startup-is-eyeing-560-million-in-sales-its-biggest-hurdle-is-a-social-taboo/91435180",
+      "summary": "Plaud makes little gadgets that record and summarize conversations, and its CEO told Inc. it's now valued at over $1 billion. It projects $560 million in 2026 sales, up from $280 million last year, with about a third of revenue coming from software subscriptions. It started with individual buyers and now has more than 8,000 business customers.",
+      "takeaway": "Win over individuals first and they can carry you into the office. Your happiest personal users are often your best way into a company deal."
+    },
+    {
+      "headline": "Adobe helps stores sell to AI shoppers, not just human ones",
+      "date": "Dec 21",
+      "tag": "Product launch",
+      "source": "https://www.techfinitive.com/adobe-launches-tools-to-help-retailers-sell-through-ai-agents/",
+      "summary": "New Adobe tools show brands how much of their website traffic comes from personal AI agents and what those agents want. Right now, a helpful shopping agent can get mistaken for a bad bot or stuck on a cookie pop-up. Brands decide whether agents can actually buy or only browse.",
+      "takeaway": "Your website may soon have two audiences, people and their AI helpers, so clear product facts and prices matter as much as pretty copy."
+    },
+    {
+      "headline": "Vercel's holiday deal: $10 for a first month that renews at $25",
+      "date": "Dec 18",
+      "tag": "Pricing",
+      "source": "https://vercel.com/changelog/holiday-bundle-10-for-pro-and-token-pass",
+      "summary": "New customers of the web hosting company can get its Pro plan plus Token Pass, an AI usage subscription, for $10 in the first month. The bundle includes up to $100 in AI usage and $20 of hosting credit. It ends January 3, and after month one it renews at $25 unless you cancel.",
+      "takeaway": "A deadline plus a bundle is a smart way to introduce people to a new add-on. Showing the renewal price clearly keeps January from feeling like a trick."
+    },
+    {
+      "headline": "Dalpha raises $35 million to predict how customers will react before you launch",
+      "date": "Dec 21",
+      "tag": "Funding",
+      "source": "https://thecitingcompany.com/news/dalpha-raises-35m-series-a-ai-predicts-human-behavior",
+      "summary": "The Seoul startup is building AI meant to simulate how people respond to things like a price increase, a new product or a campaign. It says it has served more than 300 business customers, and game maker Krafton is one of its investors. It hasn't published accuracy numbers for its predictions in the materials reviewed.",
+      "takeaway": "Testing a price or message on simulated customers sounds dreamy, but keep talking to real ones, and always ask a vendor for proof that its predictions come true."
+    }
+  ],
+  "sources": [
+    {
+      "name": "CNBC: SAP in exclusive talks to buy Pigment",
+      "url": "https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html"
+    },
+    {
+      "name": "OpenAI: Market beyond your means",
+      "url": "https://openai.com/index/market-beyond-your-means"
+    },
+    {
+      "name": "CIO: OpenAI's Voyager program",
+      "url": "https://www.cio.com/article/4264271/openai-launches-invite-only-voyager-program-to-build-custom-ai-with-enterprises.html"
+    },
+    {
+      "name": "TechCrunch: Nadella on AI labs and cybersecurity",
+      "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it"
+    },
+    {
+      "name": "Anthropic: Claude Opus 5.6 and Sonnet 5.6",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+    },
+    {
+      "name": "Shopify: Meet Shell",
+      "url": "https://www.shopify.com/news/introducing-shell"
+    },
+    {
+      "name": "Inc.: Plaud raises $73 million",
+      "url": "https://www.inc.com/aaron-mok/this-note-taking-startup-is-eyeing-560-million-in-sales-its-biggest-hurdle-is-a-social-taboo/91435180"
+    },
+    {
+      "name": "TechFinitive: Adobe's tools for AI shopping agents",
+      "url": "https://www.techfinitive.com/adobe-launches-tools-to-help-retailers-sell-through-ai-agents/"
+    },
+    {
+      "name": "Vercel: Holiday Bundle",
+      "url": "https://vercel.com/changelog/holiday-bundle-10-for-pro-and-token-pass"
+    },
+    {
+      "name": "The Citing Company: Dalpha raises $35M",
+      "url": "https://thecitingcompany.com/news/dalpha-raises-35m-series-a-ai-predicts-human-behavior"
+    }
+  ]
+}
