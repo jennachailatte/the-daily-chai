@@ -1,0 +1,139 @@
+{
+  "date": "2026-12-23",
+  "quote": {
+    "text": "If you give a good idea to a mediocre team, they will screw it up. If you give a mediocre idea to a brilliant team, they will either fix it or throw it away and come up with something better.",
+    "who": "Ed Catmull, co-founder of Pixar (Creativity, Inc., 2014)"
+  },
+  "term": {
+    "name": "View-through conversion",
+    "def": "When someone sees your ad, doesn't click, but buys later anyway, and the ad gets some of the credit. Handy for ads people notice but rarely click, though it can't prove the ad caused the sale."
+  },
+  "stories": [
+    {
+      "headline": "Google is reportedly testing ads written right into its AI answers",
+      "date": "Dec 22",
+      "tag": "Advertising",
+      "source": "https://siliconangle.com/2026/12/22/google-reportedly-testing-new-advertising-features-in-ai-search-results/",
+      "summary": "The Wall Street Journal reports that Google is planning a confidential pilot called Intentional Discovery. It would add a 'Sponsored' section to AI answers, with Gemini explaining why a product fits what you asked. Google is also working on ways to credit an ad when someone sees it, doesn't click, and buys later.",
+      "takeaway": "If an AI is going to describe your product for you, it needs good material, so make your 'who it's for and why it fits' story clear enough for a robot to repeat."
+    },
+    {
+      "headline": "OpenAI gives its ChatGPT for finance pros a smarter brain and new tools",
+      "date": "Dec 22",
+      "tag": "Product launch",
+      "source": "https://openai.com/index/chatgpt-financial-services-updates/",
+      "summary": "ChatGPT for Financial Services now runs on GPT-6.3 Astra and can build shortlists of companies that match an investor's criteria. Bankers can also forward it two term sheets by email and get a side-by-side comparison back. OpenAI says it beat Claude Fable 5.2 on its own banking tests at about 70% lower cost per task, though Tech Times points to an outside test where Claude scored higher and cost less, using different settings.",
+      "takeaway": "Notice how each feature comes with a tiny story about a real job, like comparing term sheets. And when you brag about a test you ran yourself, expect someone to go find a different one."
+    },
+    {
+      "headline": "Palo Alto Networks is buying Terra Security, whose AI agents attack you on purpose",
+      "date": "Dec 23",
+      "tag": "Acquisition",
+      "source": "https://www.prnewswire.com/news-releases/palo-alto-networks-to-acquire-terra-security-bringing-agentic-offensive-security-to-defenders-302974155.html",
+      "summary": "Terra's AI agents act like real hackers to find the weak spots a company should fix first. Palo Alto will build it into its Cortex platform, but customers will also be able to buy it on its own or have experts run it for them. The company didn't share a price in its announcement, and it expects to close in its fiscal third quarter of 2027.",
+      "takeaway": "The announcement boils the product down to one question a buyer would lose sleep over: 'If we're attacked today, what could adversaries actually exploit?' Find the question your product answers and lead with it."
+    },
+    {
+      "headline": "Friend relaunches its AI necklace at a whopping $999 a month",
+      "date": "Dec 22",
+      "tag": "Pricing",
+      "source": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+      "summary": "After its AI companion pendant failed to catch on with mainstream shoppers, Friend is relaunching it as a helper that can browse the web and buy things for you. The founder says an active user costs $500 to $900 a month in AI computing. The chatbot alone is $199 a month after 50 free messages, and the company says it has 5,000 users today.",
+      "takeaway": "'This is what it costs us' explains a price but doesn't sell it. Customers pay for what they get, so a big price jump needs an equally big value story."
+    },
+    {
+      "headline": "Google deletes a blog post admitting AI search means 'far fewer people click'",
+      "date": "Dec 21",
+      "tag": "Messaging",
+      "source": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+      "summary": "Google's Cloud team wrote a post pitching tools that help websites serve AI bots, and used shrinking clicks as the reason to buy. That clashed with what Google's Search team has been saying, which is that total clicks have been 'relatively stable.' Google took it down and apologized for an 'editorial lapse.'",
+      "takeaway": "Before you publish a juicy problem statement, check that another team at your company isn't busy saying the problem doesn't exist."
+    },
+    {
+      "headline": "AI agents now use Slite's company docs more than people do",
+      "date": "Dec 22",
+      "tag": "AI",
+      "source": "https://thenextweb.com/news/slite-ai-agents-christophe-pasquier-interview",
+      "summary": "Slite makes software for storing company knowledge. In November, outside AI agents made 2.02 million calls to its docs, while people opened docs 1.35 million times. The CEO says agents are mostly adding to human reading so far, and Slite still charges per seat.",
+      "takeaway": "Your own usage data can be your best marketing. One surprising number earned a small company a full feature story, no ad budget needed."
+    },
+    {
+      "headline": "Grammarly's owner will pay at least $3 million for using experts' names without asking",
+      "date": "Dec 22",
+      "tag": "Legal",
+      "source": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+      "summary": "Grammarly's 'Expert Review' feature gave AI writing tips alongside the names of real writers and academics who never signed up for it. Parent company Superhuman agreed to pay $3 million to $3.5 million, which the plaintiffs' lawyer says is over 4.5 times what the feature earned. A judge still has to approve the deal.",
+      "takeaway": "Borrowed credibility only works with permission. Get a clear yes before you put anyone's name, quote or logo near your product."
+    },
+    {
+      "headline": "Unqork launches Lifeboat, a backup set of apps for when hackers knock you offline",
+      "date": "Dec 22",
+      "tag": "Product launch",
+      "source": "https://www.prnewswire.com/news-releases/unqork-launches-unqorkai-lifeboat-so-businesses-dont-have-to-shut-down-when-cyberattacks-strike-302973313.html",
+      "summary": "Lifeboat lets a company keep a second copy of its most important apps on a separate platform, ready to switch on if the main ones go down. It starts at $10,000 a month, and setup for the first app is included. Unqork's pitch is that it helps keep CEOs 'off the evening news.'",
+      "takeaway": "A great name does half the explaining. 'Lifeboat' tells you what it's for and when you'd need it before you've read a single feature."
+    },
+    {
+      "headline": "Earendil raises $25 million to help companies avoid getting stuck with one AI provider",
+      "date": "Dec 21",
+      "tag": "Funding",
+      "source": "https://www.eu-startups.com/2026/12/lord-of-the-rings-inspired-earendil-raises-e23-million-for-open-source-ai-agents/",
+      "summary": "The Vienna startup is behind Pi, a free, open-source tool for running AI agents with whichever model you like. It says companies including Adobe, Nvidia, Salesforce and Shopify use it. It also launched Pi Roam, for building and sharing AI apps on machines you control, and earns money from a paid add-on service called Radius.",
+      "takeaway": "Free gets you in the door and big logos build trust, but you still need a clear reason to upgrade. Know exactly where 'free' ends and 'worth paying for' begins."
+    },
+    {
+      "headline": "Petrichor raises €2.6 million so sales, marketing and support stop losing the plot",
+      "date": "Dec 22",
+      "tag": "Funding",
+      "source": "https://techfundingnews.com/petrichor-2-6m-pre-seed-launchub-day-one-capital-ai-gtm/",
+      "summary": "The Belgrade startup pulls customer details from emails, calls, meetings and sales records into one shared memory. If a prospect keeps raising the same objection, for example, that gets passed to marketing. The company says it reached $300,000 in annual recurring revenue within nine weeks of launch.",
+      "takeaway": "Those repeated objections are gold for product marketers. You don't need fancy software to start: ask sales for the top three they hear and write answers to them."
+    }
+  ],
+  "sources": [
+    {
+      "name": "SiliconANGLE: Google tests new ads in AI search",
+      "url": "https://siliconangle.com/2026/12/22/google-reportedly-testing-new-advertising-features-in-ai-search-results/"
+    },
+    {
+      "name": "OpenAI: ChatGPT for Financial Services updates",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates/"
+    },
+    {
+      "name": "Tech Times: Astra vs. Claude on finance tasks",
+      "url": "https://www.techtimes.com/articles/332910/20261223/chatgpt-financial-services-gets-astra-model-cost-edge-over-claude-depends-task.htm"
+    },
+    {
+      "name": "Palo Alto Networks: Terra Security acquisition",
+      "url": "https://www.prnewswire.com/news-releases/palo-alto-networks-to-acquire-terra-security-bringing-agentic-offensive-security-to-defenders-302974155.html"
+    },
+    {
+      "name": "TechCrunch: Friend's $999 a month pendant",
+      "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/"
+    },
+    {
+      "name": "TechCrunch: Google's deleted blog post",
+      "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/"
+    },
+    {
+      "name": "TNW: AI agents and Slite docs",
+      "url": "https://thenextweb.com/news/slite-ai-agents-christophe-pasquier-interview"
+    },
+    {
+      "name": "The Verge: Grammarly settlement",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement"
+    },
+    {
+      "name": "Unqork: UnqorkAI Lifeboat",
+      "url": "https://www.prnewswire.com/news-releases/unqork-launches-unqorkai-lifeboat-so-businesses-dont-have-to-shut-down-when-cyberattacks-strike-302973313.html"
+    },
+    {
+      "name": "EU-Startups: Earendil raises €23 million",
+      "url": "https://www.eu-startups.com/2026/12/lord-of-the-rings-inspired-earendil-raises-e23-million-for-open-source-ai-agents/"
+    },
+    {
+      "name": "Tech Funding News: Petrichor raises $2.8M",
+      "url": "https://techfundingnews.com/petrichor-2-6m-pre-seed-launchub-day-one-capital-ai-gtm/"
+    }
+  ]
+}
