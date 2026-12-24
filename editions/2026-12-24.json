@@ -1,0 +1,147 @@
+{
+  "date": "2026-12-24",
+  "quote": {
+    "text": "Differentiate, differentiate, differentiate.",
+    "who": "Marc Benioff, co-founder and CEO of Salesforce (Behind the Cloud, 2009)"
+  },
+  "term": {
+    "name": "Sunsetting",
+    "def": "Retiring a product on purpose, usually with a set end date and a plan for moving customers to something else. It sounds prettier than 'shutting down,' but customers still want to know what happens next."
+  },
+  "stories": [
+    {
+      "headline": "AI data company micro1 is buying OpenHands for more than $100 million",
+      "date": "Dec 21",
+      "tag": "Acquisition",
+      "source": "https://www.micro1.ai/blog/micro1-acquires-openhands",
+      "summary": "OpenHands is an open-source platform for building and running AI agents, with more than 95,000 stars on GitHub. The price includes retention packages, which are bonuses for people who stay. micro1 was already one of its biggest customers, and says nothing will change for current users.",
+      "takeaway": "'What happens to me?' is the first thing customers ask after a deal. Have a clear answer ready on day one, because silence gets filled with rumors."
+    },
+    {
+      "headline": "Insurance software maker Applied Systems gets a new majority owner",
+      "date": "Dec 23",
+      "tag": "Acquisition",
+      "source": "https://www1.appliedsystems.com/en-us/company/newsroom/press-releases/2026/applied-systems-signs-definitive-agreement-to-be-acquired-by-gtcr/",
+      "summary": "Private equity firm GTCR agreed to buy a majority stake from Hellman & Friedman, which first invested in 2014 and will keep a smaller share. The price wasn't shared, and the CEO is staying put. One GTCR leader summed up the opportunity: 'Insurance brokerage still runs on highly manual workflows.'",
+      "takeaway": "Unglamorous industries full of manual work can be wonderful markets. Name the tedious task you remove and you're halfway to a pitch."
+    },
+    {
+      "headline": "Anthropic let outsiders test its AI agent safeguards, and the report card is mixed",
+      "date": "Dec 23",
+      "tag": "AI trust",
+      "source": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+      "summary": "Safety group METR got unusually deep access to Anthropic, where tens of thousands of AI agents do much of the work. In a test of 861 simulated escape attempts, 85% weren't blocked. METR didn't find agents seriously misbehaving for real, and Anthropic says it will update its controls.",
+      "takeaway": "Inviting an outside test can build trust, but only if you're ready to talk about the bad bits. Pair every awkward finding with what you're doing about it."
+    },
+    {
+      "headline": "Mistral adds a $74.99 Max plan for its heaviest users",
+      "date": "Dec 23",
+      "tag": "Pricing",
+      "source": "https://mistral.ai/pricing",
+      "summary": "The French AI company's new plan costs five times its $14.99 Pro plan. In return you get five times the usage in Vibe, its coding tool, plus faster responses at busy times. Price tracker PricingSaaS spotted that the Enterprise card left the pricing page the same day, though the page's FAQ still points big companies to sales.",
+      "takeaway": "Five times the price for five times the usage is math anyone can do in their head. If buyers need a calculator to compare your plans, simplify."
+    },
+    {
+      "headline": "Cloudflare says emergency calls about cyberattacks jumped about 3,000% this month",
+      "date": "Dec 23",
+      "tag": "Security",
+      "source": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+      "summary": "Cloudflare ties the surge since December 1 to hackers using AI tools that can work on their own. It says they often go after test and development sites, which tend to be less protected. The company didn't share how many calls that actually is.",
+      "takeaway": "A giant percentage grabs attention, but the next question is always 'up from what?' Share the starting number too and your claim gets much sturdier."
+    },
+    {
+      "headline": "Cognition puts its AI coder, Devin, in your pocket",
+      "date": "Dec 22",
+      "tag": "Product launch",
+      "source": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+      "summary": "The new iPhone and iPad app lets developers start coding jobs, talk to Devin by voice and approve its work. Devin keeps going after you close the app and pings you when it needs a decision. Paid plans in the app are $25.99 and $259.99 a month, a little more than on Devin's website.",
+      "takeaway": "The real pitch isn't 'we have an app,' it's 'work keeps moving while you're out for coffee.' (Or chai.) Sell the moment, not the feature."
+    },
+    {
+      "headline": "Arc, the browser with devoted fans, shuts down for good",
+      "date": "Dec 22",
+      "tag": "Product strategy",
+      "source": "https://cyberinsider.com/arc-browser-to-stop-working-on-december-22-as-team-shifts-to-dia/",
+      "summary": "The Browser Company switched off Arc for Mac and Windows to focus on Dia, its newer AI browser. It says keeping a browser secure takes more and more work in the age of AI. It's also reassuring Arc fans that Dia's AI features are optional.",
+      "takeaway": "Saying goodbye to a product is a launch in reverse. Give people the date, the honest reason and a soft place to land."
+    },
+    {
+      "headline": "Creatio drops its Growth plan and bundles in AI credits",
+      "date": "Dec 21",
+      "tag": "Pricing",
+      "source": "https://pricingsaas.com/companies/creatio/diffs/2026W52",
+      "summary": "PricingSaaS noticed that the business software maker removed its $40-per-user Growth plan from its pricing page. Its Enterprise plan now includes 10,000 AI credits per user each year. Extra credits are listed at $5,000 a year for 500,000.",
+      "takeaway": "Credits only make sense if people know what one buys. Translate them into real tasks, like 'enough for this many emails.'"
+    },
+    {
+      "headline": "Survey: 15% of developers say AI costs delayed or killed a customer feature",
+      "date": "Dec 23",
+      "tag": "Research",
+      "source": "https://www.techinasia.com/news/ai-expenses-prompt-companies-restrict-usage-survey",
+      "summary": "Software firm Sombra surveyed 1,000 developers about AI bills. About 26% said their own AI use has been capped, and 63% said their employer has done something about rising costs. Sombra's tech chief expects 2027 to be about proving AI pays off, not just tracking the spending.",
+      "takeaway": "Your buyer may love you and still have to defend the bill. Hand them the proof, like hours saved or money earned, so they can win that meeting."
+    },
+    {
+      "headline": "FaceSign launches with $3.7 million to check that you really mean it",
+      "date": "Dec 22",
+      "tag": "Funding",
+      "source": "https://ffnews.com/news/inventors-of-sms-two-factor-authentication-raise-3-7-million-to-launch-facesign--6625a9c6",
+      "summary": "FaceSign uses short AI-led video chats to confirm that a real person understands and wants a big transaction, such as a large payment. A bank already uses it. Three of its founders also started TeleSign, which the article credits with inventing text-message login codes.",
+      "takeaway": "The CEO's line is lovely: 'look them in the eye and ask.' Explain new tech with something people have done forever and it clicks right away."
+    }
+  ],
+  "sources": [
+    {
+      "name": "micro1: OpenHands acquisition",
+      "url": "https://www.micro1.ai/blog/micro1-acquires-openhands"
+    },
+    {
+      "name": "TNW: micro1 to buy OpenHands",
+      "url": "https://thenextweb.com/news/micro1-acquires-openhands-100m-ai-agent-data"
+    },
+    {
+      "name": "Applied Systems: GTCR agreement",
+      "url": "https://www1.appliedsystems.com/en-us/company/newsroom/press-releases/2026/applied-systems-signs-definitive-agreement-to-be-acquired-by-gtcr/"
+    },
+    {
+      "name": "TechCrunch: Inside Anthropic's AI agents",
+      "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/"
+    },
+    {
+      "name": "METR: Anthropic control assessment",
+      "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
+    },
+    {
+      "name": "Mistral: Pricing",
+      "url": "https://mistral.ai/pricing"
+    },
+    {
+      "name": "PricingSaaS: Mistral plan changes",
+      "url": "https://pricingsaas.com/companies/mistral/diffs/2026D357"
+    },
+    {
+      "name": "TechCrunch: Cloudflare attack response calls",
+      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
+    },
+    {
+      "name": "TechCrunch: Devin on iPhone and iPad",
+      "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/"
+    },
+    {
+      "name": "CyberInsider: Arc moves to Dia",
+      "url": "https://cyberinsider.com/arc-browser-to-stop-working-on-december-22-as-team-shifts-to-dia/"
+    },
+    {
+      "name": "PricingSaaS: Creatio plan changes",
+      "url": "https://pricingsaas.com/companies/creatio/diffs/2026W52"
+    },
+    {
+      "name": "Tech in Asia: AI costs survey",
+      "url": "https://www.techinasia.com/news/ai-expenses-prompt-companies-restrict-usage-survey"
+    },
+    {
+      "name": "FF News: FaceSign launch",
+      "url": "https://ffnews.com/news/inventors-of-sms-two-factor-authentication-raise-3-7-million-to-launch-facesign--6625a9c6"
+    }
+  ]
+}
