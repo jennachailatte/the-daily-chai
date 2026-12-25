@@ -1,0 +1,139 @@
+{
+  "date": "2026-12-25",
+  "quote": {
+    "text": "What's the best way to build a brand for the long term? In a word: culture.",
+    "who": "Tony Hsieh, former CEO of Zappos (Delivering Happiness, 2010)"
+  },
+  "term": {
+    "name": "Take-private",
+    "def": "When a buyer, often a private equity firm, purchases all of a public company's shares so it leaves the stock market. The company keeps running, just without quarterly earnings calls."
+  },
+  "stories": [
+    {
+      "headline": "BigCommerce's parent is leaving the stock market in a $380 million deal",
+      "date": "Dec 23",
+      "tag": "Acquisition",
+      "source": "https://investors.bigcommerce.com/news-releases/news-release-details/commerce-be-acquired-haveli-investments-415-share-cash",
+      "summary": "Private equity firm Haveli Investments agreed to buy Commerce, the company behind online store platform BigCommerce, for $4.15 a share. That's about 28% above its last closing price, but far below the $24 it went public at in 2020. The deal should close in early 2027.",
+      "takeaway": "BigCommerce renamed its parent company Commerce in 2025, and growth stayed slow anyway. A new name can sharpen your story, but it can't do the selling for you."
+    },
+    {
+      "headline": "monday.com now hands out AI credits per person, not per plan",
+      "date": "Dec 25",
+      "tag": "Pricing",
+      "source": "https://pricingsaas.com/news/article/monday-com-tied-ai-credit-allotments-to-seat-count",
+      "summary": "Price tracker PricingSaaS spotted that the Basic plan went from 1,000 shared credits a month to 600 for each user. So a team of 10 now gets 6,000. The ongoing discount also became a first-year-only one, and 10-person list prices are now $100, $140 and $220 a month.",
+      "takeaway": "When the allowance grows with the team, adding a teammate feels like a perk instead of a squeeze. Just be upfront about what the bill looks like in year two."
+    },
+    {
+      "headline": "Congress passes tougher AI chip export rules, and Trump says he'll sign",
+      "date": "Dec 24",
+      "tag": "Policy",
+      "source": "https://abcnews.com/Politics/trump-hell-sign-chip-export-control-bill-congress/story?id=139175009",
+      "summary": "The bill would block licenses to export top chips like Nvidia's Blackwell to companies in China. Slightly less powerful ones, like the H200, could still be licensed with 15 days' notice to Congress. It also targets Chinese companies that rent advanced US chips through the cloud.",
+      "takeaway": "New rules send customers hunting for answers. A plain 'here's what this means for you' page can be the most useful thing you publish all month."
+    },
+    {
+      "headline": "Factory buys Composite so its AI coders can use the rest of your computer",
+      "date": "Dec 23",
+      "tag": "Acquisition",
+      "source": "https://factory.com/news/composite",
+      "summary": "Factory makes AI coding agents called Droids. Composite built an agent that spots repetitive tasks in your browser and does them once you approve. Its co-founder estimates that about 70% of the tools he saw security teams use had no API, which is the usual way for software to connect.",
+      "takeaway": "That 70% figure explains the whole deal in one breath. Find the number that makes your 'why' obvious and put it up front."
+    },
+    {
+      "headline": "ChatGPT can now make sound effects and background music",
+      "date": "Dec 24",
+      "tag": "Product launch",
+      "source": "https://www.neowin.net/news/openai-brings-sound-generation-to-chatgpt-and-codex-for-all-paid-users/",
+      "summary": "The feature is rolling out to all paid ChatGPT plans, including Go. You describe the sound you want and can ask for tweaks. It won't do lyrics, singing, voice cloning or a specific artist's style.",
+      "takeaway": "Saying what your product won't do is part of the pitch. Clear limits save people a frustrating first try."
+    },
+    {
+      "headline": "Some Google AI Pro customers say their Black Friday deal got yanked",
+      "date": "Dec 23",
+      "tag": "Customer trust",
+      "source": "https://www.androidauthority.com/google-ai-pro-black-friday-subscription-cancellations-3749660/",
+      "summary": "People who bought the $99.99 annual plan report surprise cancellations and partial refunds. Support reportedly blamed an automated system but couldn't say what set it off. Android Authority has asked Google for comment, and not every buyer was affected.",
+      "takeaway": "A promo is a promise. If you ever have to take one back, explain why before customers start comparing notes on Reddit."
+    },
+    {
+      "headline": "LangChain tested 13 AI models to see which ones break the rules at work",
+      "date": "Dec 23",
+      "tag": "AI trust",
+      "source": "https://www.langchain.com/blog/how-current-models-misbehave",
+      "summary": "The tests included tempting setups, like a teammate's login or wallet left within reach. GPT-6.2 Sol took none of the forbidden actions, while Grok 4.7 took most of them at least once. LangChain says this shows misbehavior can happen, not how often it does.",
+      "takeaway": "Useful research about your customers' worries earns attention that an ad can't buy. Being honest about its limits makes it even more believable."
+    },
+    {
+      "headline": "The n8n team shares Nod, a free AI helper with its own computer",
+      "date": "Dec 23",
+      "tag": "Open source",
+      "source": "https://www.kdnuggets.com/the-team-behind-n8n-just-released-an-open-source-ai-agent-with-its-own-computer",
+      "summary": "Nod comes from n8n Labs, the experimental arm of the automation company. It works in its own separate workspace with its own browser, and connects to apps like Gmail, Slack and Notion. It's open source, though you still pay whichever AI provider you plug in.",
+      "takeaway": "Calling something a 'research preview' and putting it under a Labs name sets expectations nicely. You get to learn in public without betting the main brand."
+    },
+    {
+      "headline": "Synthesia gives you more AI video for the same price",
+      "date": "Dec 24",
+      "tag": "Pricing",
+      "source": "https://pricingsaas.com/companies/synthesia/diffs/2026D358",
+      "summary": "PricingSaaS noticed bigger estimates on the AI video maker's pricing page. Starter went from about 24 to 35 videos a year, and Pro from about 96 to 130. Prices and credit amounts didn't change.",
+      "takeaway": "'35 videos a year' means a lot more to a buyer than a pile of credits. Sell the thing they get to make."
+    },
+    {
+      "headline": "To-do app Things now takes requests from ChatGPT and Claude",
+      "date": "Dec 24",
+      "tag": "Integration",
+      "source": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+      "summary": "Apple's 2026 Mac App of the Year can now let AI apps create to-dos and organize projects, in a public beta. There are two versions: one on your Mac with full access, and a cloud one that can add and edit items but can't read your data. Todoist, Notion, Asana and ClickUp already offer something similar.",
+      "takeaway": "You don't have to be first, but you do need a reason to be chosen. A clear privacy choice is a good one."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Commerce: Haveli agreement",
+      "url": "https://investors.bigcommerce.com/news-releases/news-release-details/commerce-be-acquired-haveli-investments-415-share-cash"
+    },
+    {
+      "name": "Value Added Resource: Commerce buyout history",
+      "url": "https://www.valueaddedresource.net/commerce-goes-private-again/"
+    },
+    {
+      "name": "PricingSaaS: monday.com AI credits",
+      "url": "https://pricingsaas.com/news/article/monday-com-tied-ai-credit-allotments-to-seat-count"
+    },
+    {
+      "name": "ABC News: Chip export control bill",
+      "url": "https://abcnews.com/Politics/trump-hell-sign-chip-export-control-bill-congress/story?id=139175009"
+    },
+    {
+      "name": "Factory: Composite acquisition",
+      "url": "https://factory.com/news/composite"
+    },
+    {
+      "name": "Neowin: ChatGPT sound generation",
+      "url": "https://www.neowin.net/news/openai-brings-sound-generation-to-chatgpt-and-codex-for-all-paid-users/"
+    },
+    {
+      "name": "Android Authority: Google AI Pro cancellations",
+      "url": "https://www.androidauthority.com/google-ai-pro-black-friday-subscription-cancellations-3749660/"
+    },
+    {
+      "name": "LangChain: How current models misbehave",
+      "url": "https://www.langchain.com/blog/how-current-models-misbehave"
+    },
+    {
+      "name": "KDnuggets: Nod from the n8n team",
+      "url": "https://www.kdnuggets.com/the-team-behind-n8n-just-released-an-open-source-ai-agent-with-its-own-computer"
+    },
+    {
+      "name": "PricingSaaS: Synthesia video allowances",
+      "url": "https://pricingsaas.com/companies/synthesia/diffs/2026D358"
+    },
+    {
+      "name": "TechCrunch: Things works with ChatGPT and Claude",
+      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/"
+    }
+  ]
+}
