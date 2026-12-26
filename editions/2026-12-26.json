@@ -1,0 +1,143 @@
+{
+  "date": "2026-12-26",
+  "quote": {
+    "text": "We have a strategic plan. It's called doing things.",
+    "who": "Herb Kelleher, co-founder and former CEO of Southwest Airlines"
+  },
+  "term": {
+    "name": "A/B test",
+    "def": "Showing two versions of the same thing, like a price or a headline, to different visitors at the same time to see which one works better. Change one thing at a time, or you won't know what made the difference."
+  },
+  "stories": [
+    {
+      "headline": "Nvidia's CEO says it will be a 'frontier AI model company' too",
+      "date": "Dec 24",
+      "tag": "Strategy",
+      "source": "https://news.sulat.com/2026/12/24/nvidia-frontier-models/",
+      "summary": "On the No Priors podcast, Jensen Huang said Nvidia plans to train an open base model that partners like Mistral, Perplexity and Cognition can fine-tune for specific jobs. There's a gap to close: Nvidia's top model scores 13 on one independent index, while the top five score 59 to 65. Its next big one, Nemotron 4 Super, is expected in early 2027.",
+      "takeaway": "A big claim invites people to check the scoreboard. Pair your ambition with the place you already win, so skeptics have something solid to hold on to."
+    },
+    {
+      "headline": "Court filing: Meta staff worried its AI answers pull readers away from websites",
+      "date": "Dec 24",
+      "tag": "AI search",
+      "source": "https://www.techcityauthority.com/2026/12/meta-entrepreneur-lawsuit-publisher-traffic.html",
+      "summary": "The filing comes from Entrepreneur Media's copyright lawsuit and quotes Meta employees saying they were 'disintermediating websites.' It also says only 0.24% of Meta AI's answers in one internal test linked to an outside source. Meta denies most of the allegations and argues its use of the material is fair use.",
+      "takeaway": "If AI answers rarely link out, clicks alone won't tell you whether people are finding you. Track whether your brand gets mentioned, too."
+    },
+    {
+      "headline": "Baidu shows off an AI coworker that keeps your tasks moving",
+      "date": "Dec 25",
+      "tag": "Product launch",
+      "source": "https://technode.com/2026/12/25/baidu-unveils-proactive-ai-assistant-as-its-enterprise-agent-platform-reaches-7000-companies/",
+      "summary": "Xiaoda tracks workplace tasks and pushes them forward by itself, and its desktop app is taking beta sign-ups. Baidu says its business AI agent platform, Dazi, now serves more than 7,000 companies. It also plans to train over 10,000 engineers in 2027 to help customers get set up.",
+      "takeaway": "Those 10,000 engineers are a message, too: 'we'll help you make this work.' For a complicated product, support can be a headline feature."
+    },
+    {
+      "headline": "Intercom shows some startups $30 a month and others $65",
+      "date": "Dec 25",
+      "tag": "Pricing",
+      "source": "https://pricingsaas.com/news/article/intercom-ran-an-early-stage-discount-price-test",
+      "summary": "PricingSaaS loaded Intercom's pricing page eight times in one day. Half the visits showed its Early Stage deal at $30 a month (96% off), and half showed $65 (93% off). The two prices have been trading places since late November, which looks like a live test.",
+      "takeaway": "Testing prices is a smart way to learn, but buyers compare screenshots. Decide what you'll say to the person who saw the higher number."
+    },
+    {
+      "headline": "SoftBank pauses plans to take its data center company public",
+      "date": "Dec 25",
+      "tag": "IPO",
+      "source": "https://econotimes.com/SoftBank-Pauses-SB-Energy-Listing-as-Ohio-Project-Seeks-Funding-1789723",
+      "summary": "The listing was meant to raise billions for SB Energy, which is behind a $500 billion data center project in Ohio. The pause could affect the project's financing. Nvidia has pledged up to $105 billion in credit guarantees, but those depend on SB Energy lining up funding and finishing construction.",
+      "takeaway": "Big announcements often come with big 'ifs.' Know which parts of your story are done and which are still a plan, and label them that way."
+    },
+    {
+      "headline": "PaperCut warns customers about AI-made attacks before a fix is ready",
+      "date": "Dec 24",
+      "tag": "Security",
+      "source": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+      "summary": "Attackers are using unpatched flaws to get into PaperCut print servers that are open to the internet. The company says to block public access now, and expects fixes on December 28. Anthropic's researchers spotted suspicious activity and used Claude to recreate the attacks in a lab.",
+      "takeaway": "In a crisis, tell people what to do right now, even if you don't have every answer. Clear steps and a date beat a polished statement that shows up late."
+    },
+    {
+      "headline": "AI services firm Straive files for a $323 million IPO in India",
+      "date": "Dec 25",
+      "tag": "IPO",
+      "source": "https://www.techinasia.com/news/eqtbacked-ai-firm-straive-files-323m-india-ipo",
+      "summary": "Straive helps finance, manufacturing and healthcare companies work AI into their everyday tasks. Its revenue grew from about $312 million to $375 million in the year ending March 2026. Existing shareholders are selling all the shares, so Straive itself won't receive any of the money.",
+      "takeaway": "Plenty of companies want AI but need a hand using it. 'We'll fit it into how you already work' is a strong pitch for a nervous buyer."
+    },
+    {
+      "headline": "Google opens a cheaper AI model just for cyber defenders",
+      "date": "Dec 23",
+      "tag": "Product launch",
+      "source": "https://mlq.ai/news/google-opens-gemini-helium-for-cyber-to-vetted-defenders-scoring-705/",
+      "summary": "Gemini Helium for cyber is available only to approved members of Google's Fairwind Program. In Google's own tests, it scored 70.5% on fixing security flaws, against 70.7% for its Gemini Neon model, which Google says costs twice as much. Nobody outside Google has confirmed those numbers yet.",
+      "takeaway": "'Nearly the same score for half the price' is a comparison anyone can repeat. Just say who ran the test, because security buyers will ask."
+    },
+    {
+      "headline": "Krea swaps vague plan perks for actual product names",
+      "date": "Dec 25",
+      "tag": "Packaging",
+      "source": "https://pricingsaas.com/news/article/krea-replaced-generic-plan-perks-with-named-ai-tools",
+      "summary": "The AI creative tool's pricing page used to list general 'model access.' Now each plan names what's inside, like Krea 3, Krea Agent and Krea Nodes, and shows that Krea Bots only comes with Pro and Max. The prices didn't change.",
+      "takeaway": "People can't want what they can't picture. Naming what's in each plan makes the upgrade easier to understand, with no discount needed."
+    },
+    {
+      "headline": "The Rabbit R1 is back, this time as a remote for your AI agents",
+      "date": "Dec 24",
+      "tag": "Repositioning",
+      "source": "https://emergent.sh/news/rabbit-r1-gets-os3-software-update",
+      "summary": "The $199 gadget got rough reviews when it came out in 2024. A new update called OS3 turns it into a voice remote for AI agents running on up to 20 of your devices. Rabbit's hosted AI models cost $20 a month, or you can plug in your own.",
+      "takeaway": "A rocky launch doesn't have to be the end. Sometimes the comeback is giving the same product a clearer job."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Sulat: Nvidia's frontier model plans",
+      "url": "https://news.sulat.com/2026/12/24/nvidia-frontier-models/"
+    },
+    {
+      "name": "Lapaas Voice: Huang's No Priors interview",
+      "url": "https://lapaasvoice.com/nvidia-plans-to-become-a-frontier-ai-model-company-jensen-huang-says"
+    },
+    {
+      "name": "Tech City Authority: Meta and Entrepreneur filing",
+      "url": "https://www.techcityauthority.com/2026/12/meta-entrepreneur-lawsuit-publisher-traffic.html"
+    },
+    {
+      "name": "TechNode: Baidu Xiaoda and Dazi",
+      "url": "https://technode.com/2026/12/25/baidu-unveils-proactive-ai-assistant-as-its-enterprise-agent-platform-reaches-7000-companies/"
+    },
+    {
+      "name": "PricingSaaS: Intercom price test",
+      "url": "https://pricingsaas.com/news/article/intercom-ran-an-early-stage-discount-price-test"
+    },
+    {
+      "name": "EconoTimes: SB Energy listing paused",
+      "url": "https://econotimes.com/SoftBank-Pauses-SB-Energy-Listing-as-Ohio-Project-Seeks-Funding-1789723"
+    },
+    {
+      "name": "The Hacker News: PaperCut attacks",
+      "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html"
+    },
+    {
+      "name": "Tech in Asia: Straive IPO",
+      "url": "https://www.techinasia.com/news/eqtbacked-ai-firm-straive-files-323m-india-ipo"
+    },
+    {
+      "name": "MLQ: Gemini Helium for cyber",
+      "url": "https://mlq.ai/news/google-opens-gemini-helium-for-cyber-to-vetted-defenders-scoring-705/"
+    },
+    {
+      "name": "PricingSaaS: Krea plan perks",
+      "url": "https://pricingsaas.com/news/article/krea-replaced-generic-plan-perks-with-named-ai-tools"
+    },
+    {
+      "name": "Emergent: Rabbit R1 OS3",
+      "url": "https://emergent.sh/news/rabbit-r1-gets-os3-software-update"
+    },
+    {
+      "name": "Chief Executive: Herb Kelleher quotes",
+      "url": "https://chiefexecutive.net/remembering-southwests-herb-kelleher-in-his-own-words/"
+    }
+  ]
+}
