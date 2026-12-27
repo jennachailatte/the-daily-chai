@@ -1,0 +1,147 @@
+{
+  "date": "2026-12-27",
+  "quote": {
+    "text": "Companies rarely die from moving too fast, and they frequently die from moving too slowly.",
+    "who": "Reed Hastings, co-founder of Netflix (note to customers, 2011)"
+  },
+  "term": {
+    "name": "Model routing",
+    "def": "Automatically sending each AI request to the model that fits it best. Easy questions go to a cheap, quick model and hard ones go to a powerful, pricier one, so you don't pay top dollar for simple stuff."
+  },
+  "stories": [
+    {
+      "headline": "Amazon is reportedly talking to OpenAI and Meta about letting their AI shoppers in",
+      "date": "Dec 25",
+      "tag": "Partnerships",
+      "source": "https://www.thekeyword.co/news/amazon-meta-openai-agent-talks",
+      "summary": "The Financial Times says Amazon is discussing deals to connect its store to OpenAI's Dots and Meta's Muse, which it blocks today. Talks are moving slowly, with customer data and fees still unsettled. Amazon earns billions from ads in its store, and an AI agent could skip right past them.",
+      "takeaway": "Before you partner, work out what you'd be giving up. For Amazon, the hard part isn't the tech, it's who gets the data, the fees and the customer's attention."
+    },
+    {
+      "headline": "Survey: 74% of people lose interest when a brand looks too AI-made",
+      "date": "Dec 26",
+      "tag": "Brand",
+      "source": "https://pivotnews.ai/five/canva-backed-poll-finds-74-of-consumers-tune-out-overly-ai",
+      "summary": "Canva and The Harris Poll surveyed 2,827 people in seven countries, and 79% said they're drawn to content that feels handcrafted. Inside companies, 96% of top executives are confident their AI content stays on-brand, but 58% of creative leaders say they rebuild things like logos and fonts by hand. Keep in mind that Canva sells AI design tools.",
+      "takeaway": "Let AI help with the first draft, then make it sound and look like you. 'Finished' and 'recognizably ours' are two different checks."
+    },
+    {
+      "headline": "Claude can now save your passwords and sign in to websites for you",
+      "date": "Dec 25",
+      "tag": "Product launch",
+      "source": "https://thenextweb.com/news/claude-saved-logins-passwords-sign-in-anthropic",
+      "summary": "Anthropic's beta is rolling out to paying US users on the web, iPhone and Mac. By default, Claude asks before every sign-in, and saved passwords expire after 90 days. Not everyone is on board: Spanish bank BBVA will bar customers from sharing passwords with AI agents starting February 24.",
+      "takeaway": "When a feature asks for a lot of trust, the safety settings are part of the pitch. Explain who's in control before you explain how handy it is."
+    },
+    {
+      "headline": "monday.com's prices drop back down, two weeks after going up",
+      "date": "Dec 26",
+      "tag": "Pricing",
+      "source": "https://pricingsaas.com/companies/monday/diffs/2026D360",
+      "summary": "For a team of 10 paying annually, PricingSaaS now shows Basic at $90 a month, Standard at $120 and Pro at $190. That's down from $100, $140 and $220, and matches the prices from before the early December increase. Standard and Pro carry a 'Special offer' banner, so this may not be permanent.",
+      "takeaway": "If your prices move around, buyers will wonder whether to wait. Give your sales team one simple line on what changed and how long it lasts."
+    },
+    {
+      "headline": "Meta spends over $100 million a year on news for its AI, a filing shows",
+      "date": "Dec 26",
+      "tag": "AI deals",
+      "source": "https://www.newsbytesapp.com/news/science/meta-spends-over-100m-year-on-news-licensing-for-ai/story",
+      "summary": "The number comes from Meta's licensing lead, in the same Entrepreneur Media copyright case we sipped on yesterday. One unnamed news publisher got a deal worth $11.2 million a year for real-time AI use, plus an option on its archive. Meta says its use of content is protected as fair use.",
+      "takeaway": "Fresh content and old archives were priced separately here. If you sell something with different uses, each use can have its own price tag."
+    },
+    {
+      "headline": "Venture mega-rounds hit a record $410 billion, and AI took two-thirds",
+      "date": "Dec 26",
+      "tag": "Funding",
+      "source": "https://www.newsbytesapp.com/news/business/ai-mega-rounds-hit-record-high-in-2026-report/story",
+      "summary": "S&P Global counted 82 rounds of $1 billion or more through November 30, up from 46 in all of 2025. AI companies raised about $273 billion of the total. OpenAI and Anthropic alone made up about 46% of all the money.",
+      "takeaway": "A giant total can hide a very small club. When you use a market stat in your messaging, check who's really behind it."
+    },
+    {
+      "headline": "Vercel will pick the right AI model for each request, with no extra routing fee",
+      "date": "Dec 26",
+      "tag": "Product launch",
+      "source": "https://vercel.com/changelog/auto-routing-now-available-on-ai-gateway",
+      "summary": "Auto Routing is in public beta. It sorts each request into one of four levels, from Light to Frontier, then sends it to a model that fits. Customers pay the normal rate for the model used, plus the small AI call that makes the decision.",
+      "takeaway": "'You don't have to choose' is a lovely benefit when there are too many options. Vercel also shows which model it picked, which makes the shortcut easier to trust."
+    },
+    {
+      "headline": "AI recorder maker Plaud shrinks in China, days after its $73 million raise",
+      "date": "Dec 26",
+      "tag": "Strategy",
+      "source": "https://technode.com/2026/12/26/ai-recorder-maker-plaud-denies-china-exit-amid-reports-of-sweeping-layoffs/",
+      "summary": "Chinese outlet Leiphone reported that more than 40 employees were told Plaud was leaving the market. Plaud denies a full exit and calls the changes 'strategic adjustments.' It says its official stores there are still open and customer service is running as usual.",
+      "takeaway": "Vague phrases leave room for other people to tell your story. Say plainly what's changing, what isn't and what customers should expect."
+    },
+    {
+      "headline": "SK hynix starts making its next AI memory chip ahead of schedule",
+      "date": "Dec 27",
+      "tag": "Chips",
+      "source": "https://www.koreaherald.com/article/10980844",
+      "summary": "The chip, called HBM4E, is at least 20% more power efficient than the last version. The Korea Herald calls it the first of its kind to reach mass production. Rival Samsung plans to start in the first half of 2027, and SK hynix hasn't named any customers yet.",
+      "takeaway": "Being first makes a great headline, but it fades fast. Line up a customer who can say why it matters before your rival catches up."
+    },
+    {
+      "headline": "Poll: most people in six countries don't trust AI companies to be responsible",
+      "date": "Dec 26",
+      "tag": "Trust",
+      "source": "https://thenextweb.com/news/distrust-ai-companies-yougov-poll-europe-us-regulation",
+      "summary": "YouGov asked people in the US, UK, France, Germany, Italy and Denmark. Between 62% and 80% had little or no confidence that AI companies will develop the technology responsibly. In every country, the most popular answer was to slow AI down, not stop it.",
+      "takeaway": "Don't assume 'AI-powered' lands as a compliment. Lead with the problem you solve, and have a clear answer ready on safety."
+    }
+  ],
+  "sources": [
+    {
+      "name": "The Keyword: Amazon, Meta and OpenAI talks",
+      "url": "https://www.thekeyword.co/news/amazon-meta-openai-agent-talks"
+    },
+    {
+      "name": "StockAnalysis: Amazon's AI agent talks",
+      "url": "https://stockanalysis.com/news/amazon-talks-meta-openai-ai-shopping-agents/"
+    },
+    {
+      "name": "Pivot News: Canva and Harris Poll survey",
+      "url": "https://pivotnews.ai/five/canva-backed-poll-finds-74-of-consumers-tune-out-overly-ai"
+    },
+    {
+      "name": "The Next Web: Claude saved logins",
+      "url": "https://thenextweb.com/news/claude-saved-logins-passwords-sign-in-anthropic"
+    },
+    {
+      "name": "PricingSaaS: monday.com price drop",
+      "url": "https://pricingsaas.com/companies/monday/diffs/2026D360"
+    },
+    {
+      "name": "PricingSaaS: monday.com's earlier increase",
+      "url": "https://pricingsaas.com/news/article/monday-com-raised-annual-prices-across-its-paid-plans"
+    },
+    {
+      "name": "NewsBytes: Meta's news licensing",
+      "url": "https://www.newsbytesapp.com/news/science/meta-spends-over-100m-year-on-news-licensing-for-ai/story"
+    },
+    {
+      "name": "NewsBytes: 2026 mega-rounds",
+      "url": "https://www.newsbytesapp.com/news/business/ai-mega-rounds-hit-record-high-in-2026-report/story"
+    },
+    {
+      "name": "AI Brief: S&P Global mega-round data",
+      "url": "https://dailyaibrief.com/news/ai-venture-mega-rounds-record-410-billion-2026-sp-global-7pdptqo3"
+    },
+    {
+      "name": "Vercel: Auto Routing",
+      "url": "https://vercel.com/changelog/auto-routing-now-available-on-ai-gateway"
+    },
+    {
+      "name": "TechNode: Plaud in China",
+      "url": "https://technode.com/2026/12/26/ai-recorder-maker-plaud-denies-china-exit-amid-reports-of-sweeping-layoffs/"
+    },
+    {
+      "name": "The Korea Herald: SK hynix HBM4E",
+      "url": "https://www.koreaherald.com/article/10980844"
+    },
+    {
+      "name": "The Next Web: YouGov AI trust poll",
+      "url": "https://thenextweb.com/news/distrust-ai-companies-yougov-poll-europe-us-regulation"
+    }
+  ]
+}
