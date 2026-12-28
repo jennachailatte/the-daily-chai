@@ -1,0 +1,143 @@
+{
+  "date": "2026-12-28",
+  "quote": {
+    "text": "Pain + Reflection = Progress",
+    "who": "Ray Dalio, founder of Bridgewater Associates (Principles, 2017)"
+  },
+  "term": {
+    "name": "Token",
+    "def": "The little chunk of text an AI model reads or writes, often just part of a word. AI companies charge by the token, so more (and longer) requests mean a bigger bill."
+  },
+  "stories": [
+    {
+      "headline": "Proofpoint closes its $6.3 billion purchase of data security company Varonis",
+      "date": "Dec 28",
+      "tag": "Acquisition",
+      "source": "https://www.globenewswire.com/news-release/2026/12/28/3427723/35374/en/proofpoint-completes-acquisition-of-varonis.html",
+      "summary": "The all-cash deal is done, and Varonis is now a private company. Proofpoint says the pair brings in about $3.5 billion in recurring revenue a year and serves more than 16,000 enterprises. The plan is one portfolio covering data security, AI security and collaboration security.",
+      "takeaway": "Closing a deal is the easy part to announce. The real product marketing job is explaining why two products are better together, in words a customer would use."
+    },
+    {
+      "headline": "McKinsey's finance chief is calling the firm's biggest AI users to ask them to cut back",
+      "date": "Dec 27",
+      "tag": "AI costs",
+      "source": "https://thenextweb.com/news/mckinsey-ai-spending-cfo-calls-top-users-ft",
+      "summary": "The Financial Times reported that the calls went to the top 1% of users. McKinsey's AI use grew about 30 times between January and September, and the bill grew about six times. There's no hard limit, but staff can see their own costs on a dashboard and are taught to pick cheaper models for simple tasks.",
+      "takeaway": "'Use more AI' is turning into 'use AI wisely.' If you sell an AI product, have a clear cost story ready for the finance person, not just the fans."
+    },
+    {
+      "headline": "Anthropic switches off a hidden device check in its Claude desktop app",
+      "date": "Dec 27",
+      "tag": "Trust",
+      "source": "https://startupfortune.com/anthropic-admits-running-a-device-check-inside-claude-desktop/",
+      "summary": "A user on X found a tool in the Windows app that they say built a 136-field report about a computer. Anthropic said it was a test to catch account farms and people reselling Claude access, that it didn't read chats, and that it's now off. It hasn't confirmed the user's full list of what was collected.",
+      "takeaway": "If your product collects something surprising, tell people before a stranger does. A good reason sounds a lot weaker when it comes after the screenshots."
+    },
+    {
+      "headline": "Tyk puts a price on its website: from $2,000 a month",
+      "date": "Dec 27",
+      "tag": "Pricing",
+      "source": "https://pricingsaas.com/companies/tyk/diffs/2026W53",
+      "summary": "Tyk helps companies manage the connections between their software, called APIs. Its paid plans had no public prices a week ago, and now Core and a new AI Studio Core plan both start at $2,000 a month, billed annually. Paid plans include unlimited requests and users, and Enterprise is still 'contact sales.'",
+      "takeaway": "A public starting price helps buyers work out if you're in their budget before a sales call. It also gives you something to compare: Tyk leans on 'unlimited requests' while others charge by use."
+    },
+    {
+      "headline": "Microsoft's CEO says to treat AI agents like a possible 'insider risk'",
+      "date": "Dec 27",
+      "tag": "AI agents",
+      "source": "https://startupfortune.com/satya-nadella-asks-if-ai-will-leave-people-better-off-and-wants-agent-brakes/",
+      "summary": "In a new essay, Satya Nadella argues that the controls on an AI agent should sit outside the AI itself. That means its own identity, limited access, a readable record of what it did and a way to stop it mid-task. Handily, Microsoft also sells Agent 365 at $15 per user a month.",
+      "takeaway": "This is thought leadership doing its job: name the worry, give buyers a checklist, and happen to sell something that fits it."
+    },
+    {
+      "headline": "Mistral told users about a break-in about 50 days after it happened",
+      "date": "Dec 28",
+      "tag": "Security",
+      "source": "https://www.trendingtopics.eu/mistral-cyberattack-vibe-sandbox-users/",
+      "summary": "Someone got into some cloud workspaces for Mistral's Vibe product in early November, and affected users heard about it on Christmas Eve. Code, files and saved passwords or keys could have been exposed, though Mistral can't confirm if anything was copied. It says the incident was contained within a few hours.",
+      "takeaway": "In a crisis message, people look for three things: what happened, what to do now, and why they're only hearing about it today. Don't skip the third one."
+    },
+    {
+      "headline": "'No AI' is becoming a selling point on YouTube",
+      "date": "Dec 27",
+      "tag": "Brand",
+      "source": "https://www.fastcompany.com/91661827/youtube-ambient-music-scene-ai-pushback",
+      "summary": "AI-made cozy videos have flooded YouTube, and some human creators are winning viewers by saying they don't use it. One 22-year-old illustrator's six 'no AI' videos have more than 868,000 views combined. Book publisher Faber & Faber is also stamping select titles 'Human Written.'",
+      "takeaway": "When everyone in your market makes the same claim, the opposite can stand out. Just make sure it's true and that your audience cares."
+    },
+    {
+      "headline": "AI-powered attacks hit more than 50 Chinese payment companies",
+      "date": "Dec 27",
+      "tag": "Security",
+      "source": "https://securityaffairs.com/206545/hacking/ai-powered-cyberattacks-hit-more-than-50-chinese-payment-firms.html",
+      "summary": "Chinese outlet Caixin reported that hackers got in through business software on December 24, then sent fake transfer requests to banks. One company reportedly lost several million yuan. Kingdee, whose software some victims reportedly used, suggested a second approval step and limits on transfers.",
+      "takeaway": "When your customers are nervous, useful beats salesy. A short list of what to do today builds more trust than a pitch about how secure you are."
+    },
+    {
+      "headline": "Linear moves an AI feature from 'included' to pay-as-you-go",
+      "date": "Dec 27",
+      "tag": "Pricing",
+      "source": "https://pricingsaas.com/companies/linear/diffs/2026W53",
+      "summary": "Linear makes software for planning and tracking product work. Its Code Intelligence feature, which answers questions using a company's code, was listed as included in the Business and Enterprise plans. The pricing page now shows it as usage-based, with Business still listed at $16.",
+      "takeaway": "AI features cost money every time someone uses them, so 'included' can be hard to keep up. If a perk becomes a paid extra, tell customers early and show what a typical month might cost."
+    },
+    {
+      "headline": "A free font underlines phrases that sound like AI wrote them",
+      "date": "Dec 27",
+      "tag": "Fun tools",
+      "source": "https://www.digitaltrends.com/computing/spellcheck-for-ai-slop-is-here-and-its-just-a-font/",
+      "summary": "Slop Sans was built by Michael Chomsky of startup Context.dev, and the announcement on X has about 1.4 million views. It carries a list of roughly 8,900 clichés and stock phrases. It isn't a lie detector, though: in one test it flagged 50 of 72 AI texts, plus 11 of 70 written by humans.",
+      "takeaway": "A small, clever free tool can earn more attention than a big campaign. It's also a nice nudge to swap stock phrases for something only you would say."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Proofpoint: Varonis deal closes",
+      "url": "https://www.globenewswire.com/news-release/2026/12/28/3427723/35374/en/proofpoint-completes-acquisition-of-varonis.html"
+    },
+    {
+      "name": "The Next Web: McKinsey's AI spending",
+      "url": "https://thenextweb.com/news/mckinsey-ai-spending-cfo-calls-top-users-ft"
+    },
+    {
+      "name": "Startup Fortune: Claude Desktop device check",
+      "url": "https://startupfortune.com/anthropic-admits-running-a-device-check-inside-claude-desktop/"
+    },
+    {
+      "name": "PricingSaaS: Tyk's new plans",
+      "url": "https://pricingsaas.com/companies/tyk/diffs/2026W53"
+    },
+    {
+      "name": "Tyk: pricing page",
+      "url": "https://tyk.io/pricing/"
+    },
+    {
+      "name": "Startup Fortune: Nadella's essay",
+      "url": "https://startupfortune.com/satya-nadella-asks-if-ai-will-leave-people-better-off-and-wants-agent-brakes/"
+    },
+    {
+      "name": "Trending Topics: Mistral break-in",
+      "url": "https://www.trendingtopics.eu/mistral-cyberattack-vibe-sandbox-users/"
+    },
+    {
+      "name": "Fast Company: YouTube's 'no AI' creators",
+      "url": "https://www.fastcompany.com/91661827/youtube-ambient-music-scene-ai-pushback"
+    },
+    {
+      "name": "Security Affairs: attacks on Chinese payment firms",
+      "url": "https://securityaffairs.com/206545/hacking/ai-powered-cyberattacks-hit-more-than-50-chinese-payment-firms.html"
+    },
+    {
+      "name": "PricingSaaS: Linear's pricing change",
+      "url": "https://pricingsaas.com/companies/linear/diffs/2026W53"
+    },
+    {
+      "name": "Linear: what Code Intelligence does",
+      "url": "https://linear.app/changelog/2026-05-14-code-intelligence"
+    },
+    {
+      "name": "Digital Trends: Slop Sans",
+      "url": "https://www.digitaltrends.com/computing/spellcheck-for-ai-slop-is-here-and-its-just-a-font/"
+    }
+  ]
+}
