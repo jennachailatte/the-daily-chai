@@ -1,0 +1,143 @@
+{
+  "date": "2026-12-29",
+  "quote": {
+    "text": "Marketing is not a department.",
+    "who": "Jason Fried, co-founder of 37signals (Rework, 2010, with David Heinemeier Hansson)"
+  },
+  "term": {
+    "name": "Packaging",
+    "def": "How a company decides what goes into each plan: which features, how much usage and for whom. The price can stay exactly the same while the packaging changes what you get for it."
+  },
+  "stories": [
+    {
+      "headline": "AI lab insiders tell a court that safety standards slipped to ship faster",
+      "date": "Dec 29",
+      "tag": "Trust",
+      "source": "https://thenextweb.com/news/openai-anthropic-researchers-safety-declarations",
+      "summary": "Seven current and former researchers from OpenAI, Anthropic and Meta gave sworn statements in a lawsuit brought by four state attorneys general. The states want advanced AI releases paused until an independent review finds them safe. Anthropic denies rushing and OpenAI says it's being mischaracterized. Reuters, which broke the story, couldn't independently verify the claims.",
+      "takeaway": "If 'safe' or 'trusted' is in your messaging, have the proof ready. Buyers will ask, and your own coworkers may be the toughest fact-checkers."
+    },
+    {
+      "headline": "Anthropic's stock is up about 90% since its IPO while OpenAI hunts for $20 billion",
+      "date": "Dec 28",
+      "tag": "Market",
+      "source": "https://finance.yahoo.com/technology/article/anthropic-stock-has-been-soaring-while-openai-has-a-20-billion-problem-154436873.html",
+      "summary": "Anthropic closed at a record $157.05 on December 24, up from its $83 IPO price in November. OpenAI is trying to raise up to $20 billion at a $1.25 trillion valuation and has reportedly struggled to get enough commitments. One analyst says OpenAI needs to pick a clearer lane, since Anthropic already has a strong spot with big companies.",
+      "takeaway": "That's a positioning lesson with a lot of zeros on it. Being known for one thing with one audience is easier to believe than being for everyone."
+    },
+    {
+      "headline": "Startups raised a record $800 billion-plus in 2026, and AI got most of it",
+      "date": "Dec 28",
+      "tag": "Funding",
+      "source": "https://news.crunchbase.com/startups/biggest-funding-round-venture-year-ipo-records-2026-data/",
+      "summary": "Crunchbase's year-end tally says AI companies raised over $600 billion, more than double the record set in 2025. OpenAI's $122 billion round in March was the largest startup investment ever. Defense tech also had a huge year, with more than $39 billion.",
+      "takeaway": "More funded startups means more companies shouting at the same buyers. A clear 'who it's for and why us' matters even more in a crowded room."
+    },
+    {
+      "headline": "Microsoft puts the newest OpenAI and Anthropic models side by side in Copilot",
+      "date": "Dec 28",
+      "tag": "Partnership",
+      "source": "https://dataconomy.com/2026/12/28/microsoft-adds-latest-openai-and-anthropic-models-to-its/",
+      "summary": "GPT-6.3 Astra, Claude Opus 5.6 and Claude Sonnet 5.6 are coming to Microsoft Foundry, GitHub Copilot and Microsoft Copilot for eligible users. They'll also support apps like Word, Excel and PowerPoint, with a gradual rollout in Copilot Chat. One bit of fine print: companies using Opus 5.6 generally have to authorize data retention.",
+      "takeaway": "Microsoft gets to sell choice instead of betting on one winner. When you pitch 'more options,' put the fine print where buyers can find it."
+    },
+    {
+      "headline": "4Degrees swaps 'ask us for a quote' for a public $1,500 price",
+      "date": "Dec 27",
+      "tag": "Pricing",
+      "source": "https://pricingsaas.com/companies/4degrees/diffs/2026W53",
+      "summary": "4Degrees makes software that helps investors and deal teams track their relationships. Its Standard plan is now listed at $1,500 per user a year, while Enterprise is still a custom quote. Both plans include unlimited use of its AI, with no credits or usage fees.",
+      "takeaway": "While others meter their AI, 4Degrees is selling peace of mind. 'No surprise bill' can be a feature all by itself."
+    },
+    {
+      "headline": "Twenty adds call recording to its plan cards and trims the AI allowance",
+      "date": "Dec 27",
+      "tag": "Packaging",
+      "source": "https://pricingsaas.com/companies/twenty/diffs/2026W53",
+      "summary": "Twenty is an open-source tool for keeping track of customers, also known as a CRM. Its $19 Organization plan went from about 500 AI tasks a week per person to 200, and from 4 monthly credits per user to 2. Call recording, LinkedIn messaging and spending controls now show up on its plan cards.",
+      "takeaway": "New goodies don't cancel out a smaller allowance. If you give and take in the same update, say both parts out loud before a customer does the math."
+    },
+    {
+      "headline": "DeepLumen only charges shops when an AI assistant helps make a sale",
+      "date": "Dec 28",
+      "tag": "AI shopping",
+      "source": "https://www.prnewswire.com/news-releases/deeplumen-reports-millions-in-aiattributed-sales-for-merchants-using-agentic-page-302975184.html",
+      "summary": "Its Shopify app tidies up product details so assistants like ChatGPT, Gemini and Claude can read them. DeepLumen says more than 3,000 merchants have installed it and together recorded 'millions of dollars' in AI-attributed sales, though it gave no exact figure. There's no monthly fee, and the first three orders are free.",
+      "takeaway": "'Pay only when it works' takes the fear out of trying something new. You just need a clear, fair way to show which sales you really caused."
+    },
+    {
+      "headline": "Everli wants your AI agent to do the grocery shopping",
+      "date": "Dec 29",
+      "tag": "AI agents",
+      "source": "https://www.globenewswire.com/news-release/2026/12/29/3428068/0/en/everli-is-building-autonomous-grocery-shopping-for-the-age-of-ai-agents.html",
+      "summary": "The Italian grocery delivery company says it's building a service where your AI agent makes the list, compares prices and places the order within your budget. Human shoppers would still pick and deliver the food. It also plans a version grocers can use on their own sites, but details on the first pilots are only due 'in the coming months.'",
+      "takeaway": "This is a vision announcement, not a launch. Those can build buzz, but be clear about what exists today so nobody shows up hungry."
+    },
+    {
+      "headline": "PlayStation told players months later that it can train AI on their data",
+      "date": "Dec 29",
+      "tag": "Privacy",
+      "source": "https://thenextweb.com/news/playstation-privacy-policy-ai-training-no-opt-out",
+      "summary": "Sony's updated privacy policy took effect on September 29, but its emails to players arrived around Christmas. The policy lists seven privacy choices, and none of them covers AI training. Sony hasn't said which data it would use or whether any training has started.",
+      "takeaway": "'No action is needed from you' isn't comforting when people wanted a choice. Tell customers early, say what's changing, and give them a way to say no."
+    },
+    {
+      "headline": "Robot brain startup Robbyant raises about $900 million",
+      "date": "Dec 29",
+      "tag": "Funding",
+      "source": "https://thenextweb.com/news/robbyant-funding-6-billion-yuan-ant-group-robot-ai",
+      "summary": "The company, founded by China's Ant Group, brought in 6 billion yuan from more than 20 investors. That's four times what it was reportedly looking for in August. Its robots are still in small early trials, and Reuters' sources put its value at more than 20 billion yuan, or about $3 billion.",
+      "takeaway": "Investors will fund a big story early, but customers want to see it work. One real trial with a real result is worth a dozen shiny demos."
+    }
+  ],
+  "sources": [
+    {
+      "name": "The Next Web: AI researchers' court statements",
+      "url": "https://thenextweb.com/news/openai-anthropic-researchers-safety-declarations"
+    },
+    {
+      "name": "Yahoo Finance: Anthropic and OpenAI",
+      "url": "https://finance.yahoo.com/technology/article/anthropic-stock-has-been-soaring-while-openai-has-a-20-billion-problem-154436873.html"
+    },
+    {
+      "name": "Crunchbase News: 2026 startup records",
+      "url": "https://news.crunchbase.com/startups/biggest-funding-round-venture-year-ipo-records-2026-data/"
+    },
+    {
+      "name": "Dataconomy: new models at Microsoft",
+      "url": "https://dataconomy.com/2026/12/28/microsoft-adds-latest-openai-and-anthropic-models-to-its/"
+    },
+    {
+      "name": "PricingSaaS: 4Degrees' public price",
+      "url": "https://pricingsaas.com/companies/4degrees/diffs/2026W53"
+    },
+    {
+      "name": "4Degrees: pricing page",
+      "url": "https://www.4degrees.ai/pricing"
+    },
+    {
+      "name": "PricingSaaS: Twenty's plan changes",
+      "url": "https://pricingsaas.com/companies/twenty/diffs/2026W53"
+    },
+    {
+      "name": "Twenty: pricing page",
+      "url": "https://twenty.com/pricing"
+    },
+    {
+      "name": "DeepLumen: Agentic Page results",
+      "url": "https://www.prnewswire.com/news-releases/deeplumen-reports-millions-in-aiattributed-sales-for-merchants-using-agentic-page-302975184.html"
+    },
+    {
+      "name": "Everli: AI grocery shopping plans",
+      "url": "https://www.globenewswire.com/news-release/2026/12/29/3428068/0/en/everli-is-building-autonomous-grocery-shopping-for-the-age-of-ai-agents.html"
+    },
+    {
+      "name": "The Next Web: PlayStation's privacy policy",
+      "url": "https://thenextweb.com/news/playstation-privacy-policy-ai-training-no-opt-out"
+    },
+    {
+      "name": "The Next Web: Robbyant's funding",
+      "url": "https://thenextweb.com/news/robbyant-funding-6-billion-yuan-ant-group-robot-ai"
+    }
+  ]
+}
