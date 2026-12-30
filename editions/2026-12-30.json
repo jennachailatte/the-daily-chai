@@ -1,0 +1,147 @@
+{
+  "date": "2026-12-30",
+  "quote": {
+    "text": "I never dreamed about success. I worked for it.",
+    "who": "Estée Lauder, co-founder of The Estée Lauder Companies"
+  },
+  "term": {
+    "name": "Commoditization",
+    "def": "When competing products start to feel so alike that buyers mostly choose on price. The way out is to stand for something the others can't easily copy, like your data, your service or how well you know one type of customer."
+  },
+  "stories": [
+    {
+      "headline": "Google says a hacker copied Gemini 4 code over Christmas",
+      "date": "Dec 29",
+      "tag": "Security",
+      "source": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "summary": "Someone got into a separate cloud testing area on December 24 and 25 through a weakness involving an employee credential. They copied code from two models, Gemini 4 Hydrogen and Gemini 4 Carbon. Google says it blocked the attacker and sees no sign that customer, user or training data was touched.",
+      "takeaway": "When the news is bad, answer the customer's first question fast: 'Am I affected?' Google covered what was taken and what wasn't in one post."
+    },
+    {
+      "headline": "Oracle is reportedly borrowing nearly $16 billion to buy OpenAI's own chips",
+      "date": "Dec 29",
+      "tag": "Market",
+      "source": "https://www.thestar.com.my/tech/tech-news/2026/12/30/oracle-borrowing-up-to-16-billion-to-buy-openai039s-jalapeo-chips-the-information-reports",
+      "summary": "The Information reports that Oracle lined up the loan to buy data center chips designed by OpenAI, nicknamed Jalapeño. The money is said to come from Broadcom, which helped OpenAI develop them. Reuters couldn't immediately verify the report.",
+      "takeaway": "Sometimes the thing blocking a big sale is the bill, not the product. Helping a customer pay can be part of the offer."
+    },
+    {
+      "headline": "Entrust buys PlainID to keep AI agents from wandering where they shouldn't",
+      "date": "Dec 29",
+      "tag": "Acquisition",
+      "source": "https://www.entrust.com/company/newsroom/entrust-acquires-plainid",
+      "summary": "PlainID's software decides, in the moment, what a person or AI agent is allowed to do. It will become a core part of what Entrust calls its Agentic Trust Layer. About 100 people are joining Entrust, and the price wasn't shared.",
+      "takeaway": "Entrust is naming a new category while buyers are still working out the problem. If you coin a term, explain it in everyday words right away."
+    },
+    {
+      "headline": "AI could get cheaper to use and pricier to build in 2027",
+      "date": "Dec 29",
+      "tag": "Trends",
+      "source": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+      "summary": "TechCrunch says use of tokens, the small chunks of text AI reads and writes, is up 89% since summer while total spending on them stayed flat. Investors it spoke with expect more companies to try cheaper open models. One says AI companies will have to 'move up the stack' into apps and everyday workflows.",
+      "takeaway": "If everyone can buy the same smart engine, 'powered by AI' won't set you apart. Sell the job you get done, not the engine under the hood."
+    },
+    {
+      "headline": "GitBook nearly doubles its middle plan and gives away a favorite perk",
+      "date": "Dec 27",
+      "tag": "Pricing",
+      "source": "https://pricingsaas.com/companies/gitbook/diffs/2026W53",
+      "summary": "GitBook helps companies publish product guides and help pages. Its Premium plan went from $65 to $125 a month per site when billed yearly, and now comes with $50 of AI credits instead of $20. Using your own web address is now included in the free plan.",
+      "takeaway": "A bigger price needs a bigger 'here's what you get' story. Moving a loved perk to free also gives new people an easy reason to start."
+    },
+    {
+      "headline": "Online stores expect AI agents to handle 13% of their digital sales within two years",
+      "date": "Dec 28",
+      "tag": "AI shopping",
+      "source": "https://www.pymnts.com/news/artificial-intelligence/2026/merchants-expect-ai-agents-capture-13percent-digital-sales-2028/",
+      "summary": "That's the average guess from a PYMNTS survey of 60 decision-makers at US consumer merchants, taken in August. About 80% think merchants will pay a fee or commission when an agent completes a purchase. Fewer than 17% of those with their own site or app have decided which products agents may buy.",
+      "takeaway": "Big expectations plus fuzzy plans is a golden spot for helpful content. Be the brand that hands people a simple first step."
+    },
+    {
+      "headline": "Zodiem launches AI agents that give software demos, no meeting needed",
+      "date": "Dec 28",
+      "tag": "Launch",
+      "source": "https://martechseries.com/predictive-ai/ai-platforms-machine-learning/zodiem-unveils-autonomous-ai-demo-agents-for-b2b-saas-sales/",
+      "summary": "The agents click around inside the real product and answer a buyer's questions as they go. Zodiem is starting with B2B software companies in North America. The idea is to let people see a product any time, so the sales team can focus on trickier deals.",
+      "takeaway": "Buyers love to peek before they talk to sales. A demo is only as good as its story, though, so decide which three things it must show."
+    },
+    {
+      "headline": "Bearly cuts its team price and moves security features down a plan",
+      "date": "Dec 27",
+      "tag": "Packaging",
+      "source": "https://pricingsaas.com/companies/bearly/diffs/2026W53",
+      "summary": "Bearly puts Claude, GPT, Gemini and Grok in one app. Its Business plan dropped from $30 to $25 per person a month, and company sign-in and activity logs moved there from the Enterprise plan. The catch is a 25-seat limit, and bigger teams have to ask for a quote.",
+      "takeaway": "Small teams have security checklists too. Use team size to split your plans, and the little guys won't feel punished for wanting the basics."
+    },
+    {
+      "headline": "A newsletter company says more B2B content doesn't mean more buyers",
+      "date": "Dec 29",
+      "tag": "Marketing",
+      "source": "https://prnewswire.com/news-releases/b2bs-creator-boom-exposes-a-marketing-blind-spot-more-content-does-not-mean-more-buyers-302975748.html",
+      "summary": "Breaker's CEO argues that 5,000 readers in the right niche can beat 50,000 followers who never buy. He suggests finding out where your buyers actually hang out before hiring more writers. Breaker sells a B2B newsletter platform, so it does have a horse in this race.",
+      "takeaway": "Before you ask 'what should we post?', ask 'who needs to see this, and where are they?' A small, right audience is a real asset."
+    },
+    {
+      "headline": "Wand AI buys a financial data company to feed its AI workers",
+      "date": "Dec 29",
+      "tag": "Acquisition",
+      "source": "https://www.prnewswire.com/news-releases/wand-ai-acquires-quantillium-to-accelerate-autonomous-financial-intelligence-and-expand-its-ai-workforce-capabilities-302975555.html",
+      "summary": "Quantillium gathers and tidies up financial data on more than 50,000 public companies in 58 countries. Wand plans to pair it with its AI agents for jobs like investment research and checking risk. The price wasn't disclosed.",
+      "takeaway": "Wand's CEO says the goal is 'not to replace' the systems finance teams already use. Telling buyers what you won't disrupt can calm nerves and speed up a yes."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Google: testing environment break-in",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+    },
+    {
+      "name": "Reuters via The Star: Oracle's chip loan",
+      "url": "https://www.thestar.com.my/tech/tech-news/2026/12/30/oracle-borrowing-up-to-16-billion-to-buy-openai039s-jalapeo-chips-the-information-reports"
+    },
+    {
+      "name": "The Information: Oracle and OpenAI's chips",
+      "url": "https://www.theinformation.com/articles/oracle-borrowing-16-billion-buy-openais-jalapeno-chips"
+    },
+    {
+      "name": "Entrust: PlainID acquisition",
+      "url": "https://www.entrust.com/company/newsroom/entrust-acquires-plainid"
+    },
+    {
+      "name": "TechCrunch: AI costs in 2027",
+      "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/"
+    },
+    {
+      "name": "PricingSaaS: GitBook's plan changes",
+      "url": "https://pricingsaas.com/companies/gitbook/diffs/2026W53"
+    },
+    {
+      "name": "GitBook: pricing page",
+      "url": "https://www.gitbook.com/pricing"
+    },
+    {
+      "name": "PYMNTS: merchants and AI agents",
+      "url": "https://www.pymnts.com/news/artificial-intelligence/2026/merchants-expect-ai-agents-capture-13percent-digital-sales-2028/"
+    },
+    {
+      "name": "MarTech Series: Zodiem's demo agents",
+      "url": "https://martechseries.com/predictive-ai/ai-platforms-machine-learning/zodiem-unveils-autonomous-ai-demo-agents-for-b2b-saas-sales/"
+    },
+    {
+      "name": "PricingSaaS: Bearly's plan changes",
+      "url": "https://pricingsaas.com/companies/bearly/diffs/2026W53"
+    },
+    {
+      "name": "Bearly: pricing page",
+      "url": "https://bearly.ai/pricing"
+    },
+    {
+      "name": "Breaker: B2B content and buyers",
+      "url": "https://prnewswire.com/news-releases/b2bs-creator-boom-exposes-a-marketing-blind-spot-more-content-does-not-mean-more-buyers-302975748.html"
+    },
+    {
+      "name": "Wand AI: Quantillium acquisition",
+      "url": "https://www.prnewswire.com/news-releases/wand-ai-acquires-quantillium-to-accelerate-autonomous-financial-intelligence-and-expand-its-ai-workforce-capabilities-302975555.html"
+    }
+  ]
+}
