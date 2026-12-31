@@ -1,0 +1,143 @@
+{
+  "date": "2026-12-31",
+  "quote": {
+    "text": "Growth and comfort do not coexist.",
+    "who": "Ginni Rometty, former chairman and CEO of IBM"
+  },
+  "term": {
+    "name": "Distillation",
+    "def": "Training one AI model on the answers of another, a bit like copying the smart kid's homework to learn faster. It's common in the industry, but most big AI companies ban it in their terms of service."
+  },
+  "stories": [
+    {
+      "headline": "SpaceX reportedly used Claude to train Grok, and Musk says the spat is settled",
+      "date": "Dec 30",
+      "tag": "AI rivals",
+      "source": "https://www.channelnewsasia.com/business/musk-says-he-cut-anthropic-spacex-tesla-over-tainted-data-dispute-6743541",
+      "summary": "The New York Times reported that SpaceX engineers used Anthropic's models to train their own competing AI, which led Anthropic to complain. Elon Musk says the fight was about 'tainted data' and that he restored access to Claude within a few days. He also says Tesla signed a long-term deal to use Anthropic's technology last week.",
+      "takeaway": "Your rival can also be your customer and your supplier. Before you write that spicy comparison page, check who's on the invoice."
+    },
+    {
+      "headline": "Tech chiefs put Anthropic ahead of Microsoft and OpenAI in a survey of top AI partners",
+      "date": "Dec 31",
+      "tag": "Market",
+      "source": "https://www.businessinsider.com/anthropic-challenges-microsoft-as-cios-shift-key-ai-deals-2026-12",
+      "summary": "Evercore ISI asked chief information officers to name their three most important AI partners, and Anthropic came out on top. Business Insider says big companies are drawn to its focus on partnerships. Going after large business customers is a classic Microsoft move, so this one probably stings a little.",
+      "takeaway": "'Buyers picked us' beats 'we think we're great.' A third-party survey is proof your sales team can actually use."
+    },
+    {
+      "headline": "Microsoft is ending flat-rate AI charges in its customer service software",
+      "date": "Dec 30",
+      "tag": "Pricing",
+      "source": "https://cxm.world/customer-experience/ai-customer-service-pricing-microsoft/",
+      "summary": "Today, each AI action in Dynamics 365 Customer Service uses a set number of credits. Between January 21 and February 28, that switches to charges that grow with the size of the task. By trade site CXM's math, checking 3,000 conversations a month could go from $90 to somewhere between $150 and $600.",
+      "takeaway": "If a price gets harder to predict, give people a calculator and real examples. Otherwise, someone else will do the math for them."
+    },
+    {
+      "headline": "Woolworths says cyberattacks cost it about A$1 billion in December sales",
+      "date": "Dec 31",
+      "tag": "Security",
+      "source": "https://www.woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/ASX-annoucement-31-dec-update-on-Woolworths-Group-cyber-incidents.html",
+      "summary": "The Australian supermarket giant says the hit came between December 8 and 30, and was worst in the week before Christmas. Shoppers can browse its website again, but online shopping in Australia isn't expected back until late January. The company will share the full profit impact by February.",
+      "takeaway": "'What does one bad month cost?' is a stronger story than a list of security features. Real numbers make a fuzzy risk feel real."
+    },
+    {
+      "headline": "Anthropic's newest Opus model comes with a data catch, and some customers are upset",
+      "date": "Dec 30",
+      "tag": "Trust",
+      "source": "https://thenextweb.com/news/anthropic-opus-5-6-data-retention-business-customers",
+      "summary": "Some companies had a promise that Anthropic wouldn't store what they send to Claude. With Opus 5.6, prompts and answers are kept for 30 days unless a company gets approved for an exception. Anthropic says it needs the data to spot attacks spread over many sessions, while OpenAI is using the issue to win customers over.",
+      "takeaway": "Your customers may have repeated your promise to their own customers. If it has to change, warn them early and spell out their options."
+    },
+    {
+      "headline": "Salesforce previews a guard that checks AI agents before they goof",
+      "date": "Dec 31",
+      "tag": "Messaging",
+      "source": "https://www.techtarget.com/news/salesforce-outlines-plans-for-agentic-ai-safety-testing/886591/",
+      "summary": "A2X Guard reads each message against the full chat and the company's own plain-language rules. It's meant to stop slip-ups like oversharing data or handing out wrong refunds, and Salesforce lists 17 kinds of risk. One analyst says its message has moved from 'this is so easy' to 'this is easy to get wrong, and here's how we handle it.'",
+      "takeaway": "Honest can be more convincing than easy. Once buyers have been burned, 'here's what could go wrong and how we handle it' lands better."
+    },
+    {
+      "headline": "Last call: Microsoft's $18 Copilot Business deal is set to end tonight",
+      "date": "Dec 31",
+      "tag": "Promotion",
+      "source": "https://www.microsoft.com/en-us/copilot/pricing/business",
+      "summary": "Microsoft's pricing page shows Copilot Business at $18 per person a month when paid yearly, down from $21. The offer terms say it runs through December 31. The lower price only covers the first year, and the plan renews automatically.",
+      "takeaway": "A deadline gives people a reason to decide. Put the year-two price right next to the deal so nobody feels tricked later."
+    },
+    {
+      "headline": "Firefox gained over 8 million users just because people got to choose",
+      "date": "Dec 29",
+      "tag": "Positioning",
+      "source": "https://fortune.com/2026/12/29/firefox-browser-revenue-ceo-anthony-enzor-demeo-interview/",
+      "summary": "European rules make device makers show a screen where people pick their own browser. Mozilla's CEO says that alone brought in more than 8 million Firefox users. The company made $783 million last year and is aiming for over $800 million next year.",
+      "takeaway": "You don't have to be the biggest to win. Know what you stand for (here, choice and privacy) and show up at the moment people decide."
+    },
+    {
+      "headline": "Factors.ai launches Pulse to tell sales teams why now is a good time to call",
+      "date": "Dec 30",
+      "tag": "Launch",
+      "source": "https://www.factors.ai/blog/introducing-pulse-know-when-to-reach-out-and-why",
+      "summary": "Pulse watches a company's target accounts for changes like new funding, hiring or a new leader. It then explains why the change matters, who to talk to and what to offer, with a date and source for each one. It runs every two weeks or once a month.",
+      "takeaway": "Peek at the launch post, which was written by a product marketer. It opens with three moments every seller knows before it names the product."
+    },
+    {
+      "headline": "Rerun reportedly raises €33 million to help robot makers see what went wrong",
+      "date": "Dec 30",
+      "tag": "Funding",
+      "source": "https://www.eu-startups.com/2026/12/physical-ai-startup-rerun-reportedly-raises-e33-million-as-valuation-nearly-triples/",
+      "summary": "The Stockholm startup helps teams replay what a robot saw and did, so they can figure out what went wrong. Swedish outlet Breakit reported the round and a €151 million valuation, which the company hasn't publicly confirmed. Its founder's pitch: if a robot hits a wall, you need to see the world through its eyes.",
+      "takeaway": "Steal this trick: explain a technical product with one tiny scene. 'A robot hits a wall' does more than 'multimodal data infrastructure' ever will."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Reuters via CNA: Musk on the Anthropic dispute",
+      "url": "https://www.channelnewsasia.com/business/musk-says-he-cut-anthropic-spacex-tesla-over-tainted-data-dispute-6743541"
+    },
+    {
+      "name": "The New York Times: SpaceX and Anthropic",
+      "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html"
+    },
+    {
+      "name": "Business Insider: Anthropic and Microsoft",
+      "url": "https://www.businessinsider.com/anthropic-challenges-microsoft-as-cios-shift-key-ai-deals-2026-12"
+    },
+    {
+      "name": "CXM: Microsoft's AI pricing change",
+      "url": "https://cxm.world/customer-experience/ai-customer-service-pricing-microsoft/"
+    },
+    {
+      "name": "Microsoft: Dynamics 365 billing update",
+      "url": "https://www.microsoft.com/en-us/licensing/news/d365agents-copilot-credits"
+    },
+    {
+      "name": "Woolworths Group: cyber update",
+      "url": "https://www.woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/ASX-annoucement-31-dec-update-on-Woolworths-Group-cyber-incidents.html"
+    },
+    {
+      "name": "The Next Web: Opus 5.6 data rule",
+      "url": "https://thenextweb.com/news/anthropic-opus-5-6-data-retention-business-customers"
+    },
+    {
+      "name": "TechTarget: Salesforce's AI safety plans",
+      "url": "https://www.techtarget.com/news/salesforce-outlines-plans-for-agentic-ai-safety-testing/886591/"
+    },
+    {
+      "name": "Microsoft: Copilot pricing",
+      "url": "https://www.microsoft.com/en-us/copilot/pricing/business"
+    },
+    {
+      "name": "Fortune: Firefox's comeback",
+      "url": "https://fortune.com/2026/12/29/firefox-browser-revenue-ceo-anthony-enzor-demeo-interview/"
+    },
+    {
+      "name": "Factors.ai: Pulse launch",
+      "url": "https://www.factors.ai/blog/introducing-pulse-know-when-to-reach-out-and-why"
+    },
+    {
+      "name": "EU-Startups: Rerun's funding",
+      "url": "https://www.eu-startups.com/2026/12/physical-ai-startup-rerun-reportedly-raises-e33-million-as-valuation-nearly-triples/"
+    }
+  ]
+}
