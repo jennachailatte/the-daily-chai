@@ -1,0 +1,135 @@
+{
+  "date": "2027-01-01",
+  "quote": {
+    "text": "The only way to win is to learn faster than anyone else.",
+    "who": "Eric Ries, co-founder of IMVU and founder of the Long-Term Stock Exchange (The Lean Startup, 2011)"
+  },
+  "term": {
+    "name": "Seat compression",
+    "def": "When a customer needs fewer paid logins because AI agents are doing some of the work. Bad news if you charge per person, and a big reason so many software companies are trying new pricing."
+  },
+  "stories": [
+    {
+      "headline": "18 big software companies lost about $512 billion in value in 2026",
+      "date": "Dec 30",
+      "tag": "Market",
+      "source": "https://techstartups.com/2026/12/30/the-great-wipeout-of-2026-top-saas-companies-lose-over-500-billion-as-ai-threatens-their-business-model/",
+      "summary": "TechStartups compared 20 public software companies from the end of 2025 to December 29, and 18 of them shrank. Salesforce lost the most in dollars (about $124 billion), while HubSpot fell the most by percentage (63%). The twist is that several were still growing, and interest rates and other factors played a part too, not just AI.",
+      "takeaway": "Good results don't help much if people doubt your future. Be ready to answer 'why will we still need you when AI can do this?'"
+    },
+    {
+      "headline": "Happy New Year: Google's Gemini Flash prices just doubled for developers",
+      "date": "Jan 1",
+      "tag": "Pricing",
+      "source": "https://aistudio.google.com/docs/pricing",
+      "summary": "As of today, Gemini 3.8 Flash and 3.6 Flash cost $1.50 per million tokens going in and $7.50 coming out, up from $0.75 and $3.75. The pricing page listed both the old and new prices along with the switch date. The free tier is still free.",
+      "takeaway": "Put the future price next to today's price, with a date. A doubling still stings, but at least nobody can say you hid it."
+    },
+    {
+      "headline": "Microsoft's Copilot credit packs go up 25% today",
+      "date": "Jan 1",
+      "tag": "Pricing",
+      "source": "https://techhelp.ca/microsoft-copilot-studio-credit-pack-price-increase/",
+      "summary": "A pack of 25,000 credits now costs $250 a month instead of $200, for new purchases and renewals. That works out to one cent per credit, the same as paying as you go. Unused credits still disappear at the end of each month.",
+      "takeaway": "A bundle needs a reason to exist. If buying ahead costs the same as paying as you go, you'd better have another perk to talk about."
+    },
+    {
+      "headline": "Anthropic apologizes for two privacy slip-ups and promises audits",
+      "date": "Dec 31",
+      "tag": "Trust",
+      "source": "https://www.unite.ai/anthropic-cto-apologizes-for-claude-privacy-lapses-and-launches-audits/",
+      "summary": "The company says it unintentionally sent Claude chat, project and artifact titles to a fraud-prevention vendor from June 2024 to December 2026, though not full conversations. It also apologized for a desktop test in December whose code went further than it needed to. Its tech chief promised vendor audits, less data collection and published privacy principles.",
+      "takeaway": "A good apology says what happened, who was affected and what changes next. Try to be the one who tells customers first, too."
+    },
+    {
+      "headline": "Google and OpenAI now show brands how they appear in AI answers",
+      "date": "Dec 30",
+      "tag": "AI search",
+      "source": "https://digiday.com/media-buying/openai-and-googles-ai-visibility-tools-cloud-geo-cottage-industrys-future/",
+      "summary": "Google's Search Console now reports traffic from its AI answers worldwide, and ChatGPT's Business Hub counts how often it mentions a brand. That's awkward for the startups selling this kind of tracking, including Profound, reportedly valued at $1.8 billion. Digiday notes the free data is limited, so outside tools still fill gaps.",
+      "takeaway": "When a giant gives away your basic feature, stop selling the basic feature. Sell what the free version can't do."
+    },
+    {
+      "headline": "monday.com gives automations and integrations their own monthly limits",
+      "date": "Dec 31",
+      "tag": "Packaging",
+      "source": "https://pricingsaas.com/companies/monday/diffs/2026D365",
+      "summary": "Price tracker PricingSaaS spotted the change on monday.com's pricing page. Standard customers used to share 250 monthly actions between the two, and now get 250 of each, while Pro goes from 25,000 shared to 25,000 of each. The tracker saw no change to the list prices.",
+      "takeaway": "You can make a plan feel more generous without touching the price. Just make sure customers notice, because a quiet upgrade wins you nothing."
+    },
+    {
+      "headline": "The US government gets the right to buy up to 10% of an AI startup it also pays",
+      "date": "Dec 31",
+      "tag": "Partnership",
+      "source": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/",
+      "summary": "The Federal Aviation Administration (FAA) got the option to take a stake in Air Space Intelligence, whose software helps manage air traffic. It paid nothing up front and doesn't have to use it. The FAA also gave the startup a 12-year contract worth roughly $875 million in June.",
+      "takeaway": "A famous customer is great proof, but a customer who might own part of you raises questions. Write those answers before someone asks."
+    },
+    {
+      "headline": "Rezolve Ai says its recurring revenue will more than double to about $500 million",
+      "date": "Dec 31",
+      "tag": "Growth",
+      "source": "https://finance.yahoo.com/technology/ai/articles/rezolve-ai-expects-exit-arr-150000227.html",
+      "summary": "The company sells AI shopping tools to retailers and banks, and says it was at $232.8 million a year ago. These are its own early numbers and could still change. It's also offering qualifying stores 20% lower running costs with no development fees up front.",
+      "takeaway": "Peek at the offer: a clear number (20% less) plus a fear removed (no upfront fees). That's easier to say yes to than 'AI-powered commerce.'"
+    },
+    {
+      "headline": "TechCrunch's AI graveyard is full of lessons, and a few more goodbyes",
+      "date": "Dec 31",
+      "tag": "Positioning",
+      "source": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it",
+      "summary": "The list rounds up AI products that closed or flopped. Note-taking app Mem shuts on January 15, and app builder Rocket was set to close on December 31. Zapier rival Relay also closed in 2026 after bigger platforms built similar automation into their own products.",
+      "takeaway": "Ask the scary question early: what if a big platform adds this for free? If you don't have an answer, your positioning isn't done."
+    },
+    {
+      "headline": "China opens its big draft AI law for public comment",
+      "date": "Dec 31",
+      "tag": "Regulation",
+      "source": "https://www.techbooky.com/china-opens-sweeping-draft-ai-law-for-public-comment/",
+      "summary": "The 81-article draft covers safety duties, transparency, personal data and reporting security incidents. Tougher oversight would apply to 'critical' AI systems. Nothing is final yet, and people can comment until January 29.",
+      "takeaway": "New rules become new buyer questions. A simple one-pager on how your product handles safety and data can save your sales team a lot of emails."
+    }
+  ],
+  "sources": [
+    {
+      "name": "TechStartups: software's rough 2026",
+      "url": "https://techstartups.com/2026/12/30/the-great-wipeout-of-2026-top-saas-companies-lose-over-500-billion-as-ai-threatens-their-business-model/"
+    },
+    {
+      "name": "Google: Gemini API pricing",
+      "url": "https://aistudio.google.com/docs/pricing"
+    },
+    {
+      "name": "Tech Help Canada: Copilot credit packs",
+      "url": "https://techhelp.ca/microsoft-copilot-studio-credit-pack-price-increase/"
+    },
+    {
+      "name": "Unite.AI: Anthropic's apology",
+      "url": "https://www.unite.ai/anthropic-cto-apologizes-for-claude-privacy-lapses-and-launches-audits/"
+    },
+    {
+      "name": "Digiday: AI visibility tools",
+      "url": "https://digiday.com/media-buying/openai-and-googles-ai-visibility-tools-cloud-geo-cottage-industrys-future/"
+    },
+    {
+      "name": "PricingSaaS: monday.com changes",
+      "url": "https://pricingsaas.com/companies/monday/diffs/2026D365"
+    },
+    {
+      "name": "TechCrunch: the FAA's startup stake",
+      "url": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/"
+    },
+    {
+      "name": "Rezolve Ai: year-end update",
+      "url": "https://finance.yahoo.com/technology/ai/articles/rezolve-ai-expects-exit-arr-150000227.html"
+    },
+    {
+      "name": "TechCrunch: the AI graveyard",
+      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it"
+    },
+    {
+      "name": "TechBooky: China's draft AI law",
+      "url": "https://www.techbooky.com/china-opens-sweeping-draft-ai-law-for-public-comment/"
+    }
+  ]
+}
